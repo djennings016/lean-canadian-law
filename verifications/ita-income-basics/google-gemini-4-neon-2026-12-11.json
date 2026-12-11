@@ -1,0 +1,4396 @@
+{
+  "block": "ita-income-basics",
+  "act": "Income Tax Act (I-3.3)",
+  "statementHash": "stmt-8a9bf759",
+  "date": "2026-12-11",
+  "layer": "cross-family-judge",
+  "layerNote": "True cross-family judge run: holder richardsondx drafted with Anthropic Claude; this independent blind bilingual run is Google Gemini (google/gemini-4-neon, contributed run, djennings016).",
+  "who": "lawyer agent, three independent blind bilingual (EN/FR) sittings (rules 1-28, 29-56, 57-84), Google Gemini (google/gemini-4-neon; contributed run, djennings016)",
+  "sourceVersion": "Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (lims:pit-date 2026-06-18, lims:current-date 2026-10-29), English and French",
+  "layer0_2": {
+    "blockChecker": "I-3.3 ita-income-basics: 84 rules (54 definitions), 28 override edges (9 resolved inside the block, 19 marked unencoded), 8 combination theorems; all quote, override-words and section checks pass",
+    "comparators": "2 formula rules, 0 unaccounted items (EN and FR)",
+    "kernel": "lake env lean CaLaw/Rules/IncomeBasics.lean and CaLaw/Rules/IncomeBasicsProperties.lean clean"
+  },
+  "summary": {
+    "rulesJudged": 84,
+    "fieldsJudged": 672,
+    "rulesAllOk": 35,
+    "anchorFailures": 0,
+    "tally": {
+      "ok": 587,
+      "wrong": 20,
+      "missing": 65,
+      "contestable": 0
+    },
+    "byField": {
+      "kind": {
+        "ok": 84,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "actor": {
+        "ok": 83,
+        "wrong": 0,
+        "missing": 1,
+        "contestable": 0
+      },
+      "statement": {
+        "ok": 64,
+        "wrong": 15,
+        "missing": 5,
+        "contestable": 0
+      },
+      "conditions": {
+        "ok": 65,
+        "wrong": 5,
+        "missing": 14,
+        "contestable": 0
+      },
+      "amounts": {
+        "ok": 78,
+        "wrong": 0,
+        "missing": 6,
+        "contestable": 0
+      },
+      "formula": {
+        "ok": 84,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "overrides": {
+        "ok": 72,
+        "wrong": 0,
+        "missing": 12,
+        "contestable": 0
+      },
+      "defLinks": {
+        "ok": 57,
+        "wrong": 0,
+        "missing": 27,
+        "contestable": 0
+      }
+    },
+    "bilingual": {
+      "agree": 73,
+      "diverge-shared-meaning": 9,
+      "diverge-escalate": 2
+    },
+    "escalationsCount": 2
+  },
+  "notChecked": [
+    "Case law and CRA administrative guidance on employment benefits, allowances, moving expenses, and child care expenses",
+    "Provisions outside the closure: unencoded paragraphs of ss. 6, 7, 8, 56, 60, and external ss. 13, 18, 54-55, 67.2, 110, 118.2, 118.3, 118.6, 122.6, 144, 146, 248(1) beyond the 3 encoded definitions",
+    "Income Tax Regulations prescribed amounts (e.g. s. 6(4) group term life insurance, s. 6(1)(k) per-km operating benefit rate)",
+    "Versions after the pinned Justice Canada XML date (lims:pit-date 2026-06-18, lims:current-date 2026-10-29)"
+  ],
+  "nonOkFindings": [
+    {
+      "id": "ITA-248-ER",
+      "provision": "248(1)",
+      "sitting": 1,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "Omits the statutory carve-out 'except if the taxpayer is absent from but resident in Canada' for the new work location being in Canada in para. (a)(i), and omits the second half of para. (b) requiring that the taxpayer ordinarily resided after the relocation at the new residence.",
+      "anchor": "to carry on a business or to be employed at a location (in section 62 and this definition referred to as “the new work location”) that is, except if the taxpayer is absent from but resident in Canada, in Canada",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-248-ER",
+      "provision": "248(1)",
+      "sitting": 1,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "Condition 1 omits the para. (a)(i) requirement that for business or employment relocations the new work location must be in Canada unless the taxpayer is absent from but resident in Canada (whereas para. (a)(ii) student relocations carry no in-Canada requirement for the educational institution).",
+      "anchor": "that is, except if the taxpayer is absent from but resident in Canada, in Canada",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-248-ER",
+      "provision": "248(1)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Para. (a)(i) relies on the defined concept of employment (and the French version explicitly uses the defined noun 'emploi' in 'd’occuper un emploi'), which resolves to encoded definition ITA-248-EMPL, but defLinks is empty.",
+      "anchor": "d’occuper un emploi",
+      "anchorLang": "fr"
+    },
+    {
+      "id": "ITA-248-OFFICE",
+      "provision": "248(1)",
+      "sitting": 1,
+      "field": "statement",
+      "verdict": "missing",
+      "reason": "The official French text expressly includes 'y compris un conseiller municipal et un commissaire d’école' in the definition of 'fonctionnaire ou cadre' ('officer'), which is absent from the statement (and from the English text).",
+      "anchor": "y compris un conseiller municipal et un commissaire d’école",
+      "anchorLang": "fr"
+    },
+    {
+      "id": "ITA-7-7-SEC",
+      "provision": "7(7)",
+      "sitting": 1,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "Restricts the scope of the definition to 'In s. 7,' and omits the other provisions listed in the chapeau of s. 7(7) (s. 47(3), para. 53(1)(j), s. 110(0.1), paras. 110(1)(d), (d.01) and (e), and ss. 110(1.1) to (1.9) and (2.1)), unlike sibling rule ITA-7-7-QP.",
+      "anchor": "The following definitions apply in this section and in subsection 47(3), paragraph 53(1)(j), subsection 110(0.1), paragraphs 110(1)(d), (d.01) and (e) and subsections 110(1.1) to (1.9) and (2.1).",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-62-3-ME",
+      "provision": "62(3)",
+      "sitting": 1,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "Paraphrases para. (g)(ii) as 'listed-for-sale period', which narrows the statutory text 'in which reasonable efforts are made to sell the old residence' (FR: 'des efforts sérieux sont faits en vue de vendre l’ancienne résidence') by implying a formal listing is required; also omits 'heating' from para. (g).",
+      "anchor": "in which reasonable efforts are made to sell the old residence",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-62-3-ME",
+      "provision": "62(3)",
+      "sitting": 1,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "The closing clause of s. 62(3) contains an explicit 'for greater certainty' ('il est toutefois entendu') exclusion for costs of acquiring the new residence other than para. 62(3)(f) costs, which requires a forGreaterCertainty override edge under rule-shape.md.",
+      "anchor": "for greater certainty, does not include costs (other than costs referred to in paragraph 62(3)(f)) incurred by the taxpayer in respect of the acquisition of the new residence",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-62-3-ME",
+      "provision": "62(3)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Uses 'the old residence' and 'the new residence' throughout paras. (a)–(h), both of which are defined for section 62 inside ITA-248-ER ('eligible relocation'), but defLinks is empty.",
+      "anchor": "from the old residence to the new residence",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-3-ACCEA",
+      "provision": "63(3)",
+      "sitting": 1,
+      "field": "amounts",
+      "verdict": "missing",
+      "reason": "Omits the statutory age threshold of 7 years in para. (b)(i) ('under 7 years of age at the end of the year'), whereas sibling rule ITA-63-3-ELIG records its age threshold (16) in amounts.",
+      "anchor": "if the child is under 7 years of age at the end of the year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-3-ACCEA",
+      "provision": "63(3)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Uses the encoded defined term 'eligible child' ('enfant admissible'), which resolves to ITA-63-3-ELIG, but defLinks is empty.",
+      "anchor": "in respect of an eligible child of a taxpayer for a taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-3-CCE",
+      "provision": "63(3)",
+      "sitting": 1,
+      "field": "amounts",
+      "verdict": "missing",
+      "reason": "Omits four statutory numeric thresholds in the definition: 3 consecutive weeks, 10 hours per week, 12 hours per month in para. (a)(v), and under 18 years of age in para. (b)(ii).",
+      "anchor": "of not less than three consecutive weeks duration that provides that each student in the program spend not less than(A)10 hours per week on courses or work in the program, or(B)12 hours per month on courses in the program",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-3-CCE",
+      "provision": "63(3)",
+      "sitting": 1,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Para. (d) contains an explicit 'for greater certainty' ('pour plus de précision') exclusion for s. 118.2(2) medical expenses and other non-child-care expenses, which requires a forGreaterCertainty override edge under rule-shape.md.",
+      "anchor": "for greater certainty, any expenses described in subsection 118.2(2) and any other expenses that are paid for medical or hospital care, clothing, transportation or education or for board and lodging, except as otherwise expressly provided in this definition",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-3-CCE",
+      "provision": "63(3)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Para. (a)(i) uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but neither is in defLinks.",
+      "anchor": "to perform the duties of an office or employment",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-3-EARN",
+      "provision": "63(3)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Para. (a) uses the encoded defined terms 'offices' and 'employments' ('charges' and 'emplois'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+      "anchor": "in respect of in the course of, or because of, offices and employments",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-3-PCCEA",
+      "provision": "63(3)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Uses the encoded defined term 'eligible child' ('enfant admissible'), which resolves to ITA-63-3-ELIG, but defLinks lists only ITA-63-3-ACCEA.",
+      "anchor": "in respect of an eligible child of a taxpayer for a taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-3-SUPP",
+      "provision": "63(3)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Uses the encoded defined term 'eligible child' ('enfant admissible'), which resolves to ITA-63-3-ELIG, but defLinks is empty.",
+      "anchor": "supporting person of an eligible child of a taxpayer for a taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-3",
+      "provision": "3",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Paras. (a) and (d) use the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+      "anchor": "the taxpayer’s income for the year from each office, employment, business and property",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1A",
+      "provision": "6(1)(a)",
+      "sitting": 1,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Subpara. (a)(v) contains an explicit exception edge referencing s. 6(11) ('except to the extent that the benefit is included under this paragraph because of subsection (11)'), and subpara. (a)(iv)(A) contains an exception referencing para. 18(1)(l), analogous to the exception edges encoded on ITA-6-1E1 and ITA-6-1L, yet overrides is empty.",
+      "anchor": "except to the extent that the benefit is included under this paragraph because of subsection (11)",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1B",
+      "provision": "6(1)(b)",
+      "sitting": 1,
+      "field": "conditions",
+      "verdict": "wrong",
+      "reason": "Condition 2 states 'the excepted allowances in subparagraphs (i) to (vii.1) are not included', erroneously omitting subparagraph (ix) (official-language schooling allowances for children living away from home).",
+      "anchor": "(ix)allowances (not in excess of reasonable amounts) received by an employee from the employee’s employer in respect of any child of the employee living away from the employee’s domestic establishment",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1B",
+      "provision": "6(1)(b)",
+      "sitting": 1,
+      "field": "amounts",
+      "verdict": "missing",
+      "reason": "Omits the two statutory numeric thresholds in subpara. (v.1): the $300 monthly maximum allowance and the under-21 age restriction.",
+      "anchor": "allowances for board and lodging of the taxpayer, to a maximum total of $300 for each month of the year, if(A)the taxpayer is, in that month, a registered participant with, or member of, a sports team or recreation program of the employer in respect of which membership or participation is restricted to persons under 21 years of age",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1B",
+      "provision": "6(1)(b)",
+      "sitting": 1,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "The closing deeming rule of para. 6(1)(b) (subparas. (x) and (xi)) explicitly deems certain motor vehicle allowances not to be reasonable allowances ('shall be deemed not to be a reasonable allowance' / 'est réputée ne pas être raisonnable'), which requires a deeming override edge under rule-shape.md.",
+      "anchor": "an allowance received in a taxation year by a taxpayer for the use of a motor vehicle in connection with or in the course of the taxpayer’s office or employment shall be deemed not to be a reasonable allowance",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1D",
+      "provision": "6(1)(d)",
+      "sitting": 1,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Contains an explicit exception phrase 'except subsection 144(4)' ('exception faite du paragraphe 144(4)'), which requires an exception override edge targeting 144(4) (targetEncoded: false).",
+      "anchor": "except subsection 144(4)",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1E",
+      "provision": "6(1)(e)",
+      "sitting": 1,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "Substitutes 'the person related to the taxpayer' for the statutory text 'the particular person who does not deal at arm’s length with the taxpayer' in subpara. (ii); under the ITA, non-arm's-length is broader than related because it includes factual non-arm's-length dealings.",
+      "anchor": "paid in the year by the taxpayer, or the particular person who does not deal at arm’s length with the taxpayer, to the employer for the use of the automobile",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1E",
+      "provision": "6(1)(e)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+      "anchor": "because of or as a consequence of a previous, the current or an intended office or employment of the taxpayer",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1F",
+      "provision": "6(1)(f)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+      "anchor": "in respect of the loss of all or any part of the taxpayer’s income from an office or employment",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1G",
+      "provision": "6(1)(g)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Subpara. (ii) uses the encoded defined term 'employee' ('employé'), which is defined in ITA-248-EMPL, but defLinks is empty.",
+      "anchor": "by the taxpayer or a deceased employee of whom the taxpayer is an heir or legal representative",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1J",
+      "provision": "6(1)(j)",
+      "sitting": 1,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Contains an explicit exception phrase referencing s. 8(1) ('except to the extent that the amounts so received ... are taken into account in computing the amount that is claimed under subsection 8(1)'), analogous to the exception edge encoded on ITA-6-1E1, yet overrides is empty.",
+      "anchor": "except to the extent that the amounts so received(i)are otherwise included in computing the income of the taxpayer for the year, or(ii)are taken into account in computing the amount that is claimed under subsection 8(1) by the taxpayer for the year or a preceding taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1K",
+      "provision": "6(1)(k)",
+      "sitting": 1,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "States 'Where (i) an amount is determined under para. 6(1)(e)' instead of 'subparagraph 6(1)(e)(i)'; para. 6(1)(e) is the net standby charge (which can be nil after reimbursements), whereas subpara. 6(1)(e)(i) is the gross reasonable standby charge. Also omits 'or a person who does not deal at arm’s length with the taxpayer' from the availability clause.",
+      "anchor": "an amount is determined under subparagraph 6(1)(e)(i) in respect of an automobile in computing the taxpayer’s income for the year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1K",
+      "provision": "6(1)(k)",
+      "sitting": 1,
+      "field": "conditions",
+      "verdict": "wrong",
+      "reason": "Condition 1 states 'an amount is determined under para. 6(1)(e) in respect of the automobile for the year' instead of 'subparagraph 6(1)(e)(i)', misstating the trigger condition when reimbursements reduce the net para. 6(1)(e) inclusion to zero.",
+      "anchor": "an amount is determined under subparagraph 6(1)(e)(i) in respect of an automobile in computing the taxpayer’s income for the year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1K",
+      "provision": "6(1)(k)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi') in subparas. (ii), (iv), and (v), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+      "anchor": "otherwise than in connection with or in the course of the taxpayer’s office or employment",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-1L",
+      "provision": "6(1)(l)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+      "anchor": "in respect of, in the course of or because of, the taxpayer’s office or employment",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-2",
+      "provision": "6(2)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "missing",
+      "reason": "The description of F omits limb (b) (insurance against liability resulting from the use or operation of the automobile) and omits 'to the lessor in respect of all or part of the cost to the lessor of insuring against'; the description of E also omits that lease amounts are limited to 'such of the total available days as are days when the automobile is leased to the employer'.",
+      "anchor": "liability resulting from the use or operation of the automobile.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-2",
+      "provision": "6(2)",
+      "sitting": 2,
+      "field": "amounts",
+      "verdict": "missing",
+      "reason": "The statutory 30-day divisor used in both B and D is omitted from amounts.",
+      "anchor": "by dividing the total available days by 30",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-2",
+      "provision": "6(2)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Subsection 6(2) uses the defined terms 'office' and 'employment' (both encoded in this slice as ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "otherwise than in connection with or in the course of the taxpayer’s office or employment",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-3",
+      "provision": "6(3)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "conditions is empty, omitting both the triggering conditions in paras. (a) and (b) and the statutory rebuttal carve-out ('unless it is established that...').",
+      "anchor": "unless it is established that, irrespective of when the agreement, if any, under which the amount was received was made or the form or legal effect thereof, it cannot reasonably be regarded as having been received",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-3",
+      "provision": "6(3)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Subsection 6(3) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "as consideration or partial consideration for accepting the office or entering into the contract of employment,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-4",
+      "provision": "6(4)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "conditions contains only a gap note about the Regulations and omits the statutory trigger that the taxpayer's life is insured under a group term life insurance policy at any time in the taxation year.",
+      "anchor": "Where at any time in a taxation year a taxpayer’s life is insured under a group term life insurance policy,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-4",
+      "provision": "6(4)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Subsection 6(4) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "there shall be included in computing the taxpayer’s income for the year from an office or employment the amount, if any, prescribed for the year in respect of the insurance.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-6",
+      "provision": "6(6)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The statement says 'ordinary residence' where para. 6(6)(a)(i) requires 'principal place of residence' (a distinct statutory concept), and omits the chapeau extent limit '(not in excess of a reasonable amount)' on allowances.",
+      "anchor": "if the taxpayer maintained at another location a self-contained domestic establishment as the taxpayer’s principal place of residence",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-6",
+      "provision": "6(6)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "Omits the chapeau extent limit '(not in excess of a reasonable amount)' on allowances and the 36-hour minimum period requirement.",
+      "anchor": "the value of, or an allowance (not in excess of a reasonable amount) in respect of expenses the taxpayer has incurred for,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-6",
+      "provision": "6(6)",
+      "sitting": 2,
+      "field": "amounts",
+      "verdict": "missing",
+      "reason": "Omits the statutory 36-hour minimum duration threshold in para. 6(6)(a).",
+      "anchor": "was not less than 36 hours;",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-6",
+      "provision": "6(6)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Subsection 6(6) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "in computing the income of a taxpayer for a taxation year from an office or employment,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-16",
+      "provision": "6(16)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The statement erroneously says the full list is in 'the s. 6(17) definitions, which are not encoded'; s. 6(17) explicitly applies only to s. 6(17) and s. 6(18) (insolvent insurer top-up disability payments), whereas s. 6(16) cross-references s. 118.3.",
+      "anchor": "The definitions in this subsection apply in this subsection and subsection 6(18).",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-16",
+      "provision": "6(16)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "conditions is empty, omitting the chapeau extent limit '(not in excess of a reasonable amount)' on allowances and the blindness, mobility-impairment, and s. 118.3 eligibility conditions.",
+      "anchor": "the value of a benefit relating to, or an allowance (not in excess of a reasonable amount) in respect of expenses incurred by the individual for,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-6-16",
+      "provision": "6(16)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Subsection 6(16) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "in computing an individual’s income for a taxation year from an office or employment,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-7-1",
+      "provision": "7(1)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "wrong",
+      "reason": "Lists 'the employee acquired securities under the agreement' as a general condition for all of s. 7(1), which applies only to para. (a) and excludes paras. (b), (b.1), (c), (d), (d.1), and (e) (transfers/dispositions of rights, non-arm's length vesting, and death).",
+      "anchor": "if the employee has transferred or otherwise disposed of rights under the agreement in respect of some or all of the securities",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-7-1",
+      "provision": "7(1)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Omits the exception edge in para. 7(1)(e) ('and paragraphs 7(1)(b), 7(1)(c) and 7(1)(d) do not apply') and omits the three second deeming edges in paras. 7(1)(c), (d), and (d.1) for cases where the employee was deceased.",
+      "anchor": "and paragraphs 7(1)(b), 7(1)(c) and 7(1)(d) do not apply.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-7-2",
+      "provision": "7(2)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "conditions is empty, omitting the statutory trigger that a security is held by a trustee in trust or otherwise, whether absolutely, conditionally or contingently, for an employee.",
+      "anchor": "If a security is held by a trustee in trust or otherwise, whether absolutely, conditionally or contingently, for an employee,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-7-2",
+      "provision": "7(2)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Subsection 7(2) contains two distinct deemings — para. (a) (deemed acquisition) and para. (b) (deemed exchange or disposition) — but only a single deeming edge is encoded, omitting the second deeming in para. (b).",
+      "anchor": "to have exchanged or disposed of the security at the time the trust exchanged it or disposed of it to any person other than the employee.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-7-3",
+      "provision": "7(3)",
+      "sitting": 2,
+      "field": "actor",
+      "verdict": "missing",
+      "reason": "actor names only 'an employee under a securities agreement', omitting 'any person' (such as the employer/issuer) whose income is governed by para. 7(3)(b).",
+      "anchor": "the income for a taxation year of any person is deemed to be not less than its income for the year would have been if a benefit had not been conferred on the employee by the sale or issue of the securities.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-7-3",
+      "provision": "7(3)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Omits the exception override edge for 'except as provided by this section,' in para. 7(3)(a).",
+      "anchor": "except as provided by this section, the employee is deemed to have neither received nor enjoyed any benefit under or because of the agreement;",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1B",
+      "provision": "8(1)(b)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "conditions is empty, omitting the statutory requirements that amounts be paid in the year as or on account of legal expenses incurred to collect or establish a right to an amount owed that would be included under Subdivision a.",
+      "anchor": "amounts paid by the taxpayer in the year as or on account of legal expenses incurred by the taxpayer to collect, or to establish a right to, an amount owed to the taxpayer that, if received by the taxpayer, would be required by this Subdivision to be included in computing the taxpayer’s income;",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1C",
+      "provision": "8(1)(c)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The statement says 'equal to the total of (iii) ... and (iv)', turning statutory alternatives ('or' / 'soit ... soit') into a sum; it also omits fair rental value of an owned residence in (iv) and omits the '(other than an amount deducted under this paragraph by the taxpayer)' carve-out in (iv)(B)(II).",
+      "anchor": "or(iv)rent and utilities paid by the taxpayer for the taxpayer’s principal place of residence (or other principal living accommodation), ordinarily occupied during the year by the taxpayer, or the fair rental value of such a residence (or other living accommodation), including utilities, owned by the taxpayer or the taxpayer’s spouse or common-law partner,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1C",
+      "provision": "8(1)(c)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Paragraph 8(1)(c) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "the amount, not exceeding the taxpayer’s remuneration for the year from the office or employment,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1F",
+      "provision": "8(1)(f)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The statement fabricates '(including amounts expended for travelling in the course of the office or employment and the motor vehicle and aircraft amounts the paragraph allows)' and calls subparas. (v) to (vii) 'detailed inclusions', whereas subparas. (v) to (vii) are exclusions (capital outlays except 8(1)(j), 18(1)(l) expenses, and 6(1)(e) standby charge reductions).",
+      "anchor": "to the extent that those amounts were not(v)outlays, losses or replacements of capital or payments on account of capital, except as described in paragraph 8(1)(j),",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1F",
+      "provision": "8(1)(f)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "Omits the statutory exclusions in subparas. 8(1)(f)(v) to (vii) (capital outlays except 8(1)(j), para. 18(1)(l) expenses, and amounts reducing a para. 6(1)(e) standby charge).",
+      "anchor": "to the extent that those amounts were not(v)outlays, losses or replacements of capital or payments on account of capital, except as described in paragraph 8(1)(j),",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1F",
+      "provision": "8(1)(f)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Omits the exception override edge for 'except as described in paragraph 8(1)(j),' pointing to encoded rule 8(1)(j).",
+      "anchor": "except as described in paragraph 8(1)(j),",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1F",
+      "provision": "8(1)(f)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Paragraph 8(1)(f) uses the defined term 'employment' (ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "amounts expended by the taxpayer in the year for the purpose of earning the income from the employment",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1H",
+      "provision": "8(1)(h)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Paragraph 8(1)(h) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "for travelling in the course of the office or employment,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1H1",
+      "provision": "8(1)(h.1)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Paragraph 8(1)(h.1) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "in respect of motor vehicle expenses incurred for travelling in the course of the office or employment,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1I",
+      "provision": "8(1)(i)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Paragraph 8(1)(i) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "the cost of supplies that were consumed directly in the performance of the duties of the office or employment",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1J",
+      "provision": "8(1)(j)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The statement says '(subject to the paragraph's interest cap)', but paragraph 8(1)(j) contains no interest cap (the passenger vehicle interest cap is in s. 67.2, outside s. 8(1)(j)).",
+      "anchor": "(i)any interest paid by the taxpayer in the year on borrowed money used for the purpose of acquiring, or on an amount payable for the acquisition of, property that is(A)a motor vehicle that is used, or(B)an aircraft that is required for usein the performance of the duties of the taxpayer’s office or employment,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1J",
+      "provision": "8(1)(j)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Paragraph 8(1)(j) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "in computing the taxpayer’s income from an office or employment for a taxation year,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-1S",
+      "provision": "8(1)(s)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Paragraph 8(1)(s) uses the defined term 'employment' (ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "be the taxpayer’s income for the taxation year from employment",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-2",
+      "provision": "8(2)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "missing",
+      "reason": "The named gap list of unencoded s. 8(1) paragraphs jumps from (l.2) to (o) to (r), silently omitting unencoded paragraphs (m.2), (n), and (n.1).",
+      "anchor": "Employee RCA contributions(m.2)",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-10",
+      "provision": "8(10)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Emits an exception edge only for 8(1)(c) and drops the four other encoded targets named in the same sentence: 8(1)(f), 8(1)(h), 8(1)(h.1), and 8(1)(i) (subparas. (1)(i)(ii) and (iii)).",
+      "anchor": "under paragraph (1)(c), (f), (h) or (h.1) or subparagraph (1)(i)(ii) or (iii) by a taxpayer shall not be deducted unless",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-13",
+      "provision": "8(13)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "missing",
+      "reason": "Omits the carryforward deeming rule in para. 8(13)(c) for work-space amounts disallowed solely because of para. 8(13)(b).",
+      "anchor": "shall be deemed to be an amount in respect of a work space that is otherwise deductible in computing the individual’s income for the year from that office or employment and that, subject to paragraph 8(13)(b), may be deducted",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-13",
+      "provision": "8(13)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "Omits the deeming edge and the subjectTo edge ('subject to paragraph 8(13)(b)') contained in para. 8(13)(c).",
+      "anchor": "shall be deemed to be an amount in respect of a work space that is otherwise deductible in computing the individual’s income for the year from that office or employment and that, subject to paragraph 8(13)(b), may be deducted",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-8-13",
+      "provision": "8(13)",
+      "sitting": 2,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Subsection 8(13) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+      "anchor": "no amount is deductible in computing an individual’s income for a taxation year from an office or employment in respect of any part",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-56-1A",
+      "provision": "56(1)(a)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "Erroneously states that subparas. 56(1)(a)(iii) to (viii) include 'amounts under registered plans' (registered plan inclusions are in other paragraphs such as (h), (i), (q), (q.1), (t), (z.3); (iii)-(viii) cover death benefits, EI, Auto Pact, prescribed government assistance, Quebec parental insurance, and Veterans Well-being benefits), and omits the exclusions in (i)(D)-(G) and (ii).",
+      "anchor": "(iii)a death benefit,(iv)a benefit under Part I, VII.1, VIII or VIII.1 of the Employment Insurance Act,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-56-1A",
+      "provision": "56(1)(a)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "Omits the statutory exclusions in subparas. 56(1)(a)(i)(D) to (G) ('but not including') and 56(1)(a)(ii) ('other than an amount received out of or under an employee benefit plan, a retirement compensation arrangement or a salary deferral arrangement') for the two branches encoded in substance.",
+      "anchor": "other than an amount received out of or under an employee benefit plan, a retirement compensation arrangement or a salary deferral arrangement,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-56-1A1",
+      "provision": "56(1)(a.1)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "conditions is empty, omitting the statutory requirements that the taxpayer be an estate arising on or as a consequence of an individual's death and that the CPP/provincial pension benefit be received after July 1997 and in the year in respect of that death.",
+      "anchor": "where the taxpayer is an estate that arose on or as a consequence of the death of an individual, each benefit received under section 71 of the Canada Pension Plan, or under a similar provision of a provincial pension plan as defined in section 3 of that Act, after July 1997 and in the year in respect of the death of the individual;",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-56-1U",
+      "provision": "56(1)(u)",
+      "sitting": 3,
+      "field": "conditions",
+      "verdict": "wrong",
+      "reason": "Condition 3 states 'the paragraph does not apply except to the extent that the payment is otherwise required to be included', which logically inverts the statutory anti-double-inclusion exclusion. Paragraph 56(1)(u) includes the social assistance payment except to the extent it is otherwise required to be included (so it does not apply to the extent otherwise included). Condition 4 also omits the co-residence requirement at the time the payment was received.",
+      "anchor": "except to the extent that the payment is otherwise required to be included in computing the income for a taxation year of the taxpayer or the taxpayer’s spouse or common-law partner;",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-56-2",
+      "provision": "56(2)",
+      "sitting": 3,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "The conditions list is empty, omitting the statutory extent limit ('to the extent that it would be if the payment or transfer had been made to the taxpayer') and the explicit CPP/QPP retirement pension assignment carve-out ('other than by an assignment of any portion of a retirement pension under section 65.1...'). Under rule-shape.md, extent limits and carve-outs written inside the provision's own text must be recorded in conditions.",
+      "anchor": "(other than by an assignment of any portion of a retirement pension under section 65.1 of the Canada Pension Plan or a comparable provision of a provincial pension plan as defined in section 3 of that Act) shall be included in computing the taxpayer’s income to the extent that it would be if the payment or transfer had been made to the taxpayer.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-56-4",
+      "provision": "56(4)",
+      "sitting": 3,
+      "field": "statement",
+      "verdict": "missing",
+      "reason": "The statement omits the core counterfactual requirement that the transferred or assigned right is the right to an amount 'that would, if the right had not been so transferred or assigned, be included in computing the taxpayer’s income for the taxation year'. Without this operative clause, the rule would include non-taxable amounts in income.",
+      "anchor": "that would, if the right had not been so transferred or assigned, be included in computing the taxpayer’s income for the taxation year,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-56-4",
+      "provision": "56(4)",
+      "sitting": 3,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "The conditions list omits the mandatory counterfactual condition that the amount would have been included in computing the taxpayer's income for the taxation year if the right had not been transferred or assigned.",
+      "anchor": "that would, if the right had not been so transferred or assigned, be included in computing the taxpayer’s income for the taxation year,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-56-6",
+      "provision": "56(6)",
+      "sitting": 3,
+      "field": "conditions",
+      "verdict": "wrong",
+      "reason": "Condition 2 ('branch (a)(ii)') erroneously states that 'the taxpayer's cohabiting spouse or common-law partner received the amount', whereas under paragraph 56(6)(a) the benefit is received by the taxpayer (receipt by the cohabiting spouse or common-law partner is paragraph 56(6)(b)). The conditions list also omits branch (a)(i) (no cohabiting spouse/partner at year-end and no s. 56(6.1) designation) and branch (c).",
+      "anchor": "(a)the taxpayer, if(i)the taxpayer does not have a cohabiting spouse or common-law partner (within the meaning assigned by section 122.6) at the end of the year and the taxpayer does not make a designation under subsection (6.1) for the taxation year, or(ii)the income, for the taxation year, of the person who is the taxpayer’s cohabiting spouse or common-law partner at the end of the taxation year is equal to or greater than the income of the taxpayer for the taxation year;",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-60-J",
+      "provision": "60(j)",
+      "sitting": 3,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "The conditions list (and statement) omits the mandatory anti-double-deduction extent limit at the end of paragraph 60(j): 'to the extent that the amount was not deducted in computing the taxpayer’s income for a preceding taxation year'.",
+      "anchor": "to the extent that the amount was not deducted in computing the taxpayer’s income for a preceding taxation year;",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-60-L",
+      "provision": "60(l)",
+      "sitting": 3,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The statement erroneously asserts 'The deduction limit itself is in s. 146 and is not encoded here.' Paragraph 60(l) governs rollovers of refunds of premiums and eligible death/transfer amounts and sets its own deduction cap internally in subparagraph 60(l)(v) (unlike ordinary RRSP contributions under s. 146(5), which enter via paragraph 60(i)).",
+      "anchor": "where that total(iv)is designated by the taxpayer in the taxpayer’s return of income under this Part for the year,(v)does not exceed the total of(A)the amount included in computing the taxpayer’s income for the year as a refund of premiums out of or under a registered retirement savings plan under which the taxpayer’s spouse or common-law partner was the annuitant,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-60-L",
+      "provision": "60(l)",
+      "sitting": 3,
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "The conditions list omits the mandatory statutory conditions in subparagraphs 60(l)(iv) (the total must be designated by the taxpayer in the return of income for the year), 60(l)(v) (capped at the listed rollover amounts), and 60(l)(vi) (not deducted in computing income for a preceding taxation year).",
+      "anchor": "where that total(iv)is designated by the taxpayer in the taxpayer’s return of income under this Part for the year,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-2",
+      "provision": "63(2)",
+      "sitting": 3,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The statement replaces the statutory student test in clause (i)(A) of C with 'qualifying student' (a defined term from s. 118.6(1) that does not appear in s. 63(2)), omits the requirement in clause (i)(B) that the supporting person's infirmity be 'certified in writing by a medical doctor or a nurse practitioner', and omits 'at the end of the year' and 'that began in the year' from the 90-day separation requirement in clause (i)(D).",
+      "anchor": "(A)a student in attendance at a designated educational institution or a secondary school and enrolled in a program of the institution or school of not less than 3 consecutive weeks duration that provides that each student in the program spend not less than 10 hours per week on courses or work in the program,(B)a person certified in writing by a medical doctor or a nurse practitioner to be a person who",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-2",
+      "provision": "63(2)",
+      "sitting": 3,
+      "field": "amounts",
+      "verdict": "missing",
+      "reason": "The amounts list is empty even though formula is null and subsection 63(2) contains numeric thresholds in the description of C (not less than 3 consecutive weeks, 10 hours per week, 12 hours in the month, 2 weeks infirmity confinement, 2 weeks prison confinement, and at least 90 days separation). In particular, the 3-week, 10-hour, and 12-hour thresholds are absent from statement, conditions, and amounts alike (contrast ITA-63-2.2, which encodes 3, 10, and 12 in amounts).",
+      "anchor": "enrolled in a program of the institution or school of not less than 3 consecutive weeks duration that provides that each student in the program spend not less than 10 hours per week on courses or work in the program,",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-2",
+      "provision": "63(2)",
+      "sitting": 3,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "Missing 'ITA-63-3-CCE' (child care expense), even though subsection 63(2) expressly uses 'child care expenses' three times in its operative text (in the main cap and in both subparagraphs (i) and (ii) of the description of C).",
+      "anchor": "the amount that may be deducted by the taxpayer under subsection 63(1) for the year as or on account of child care expenses shall not exceed the lesser of",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-2.2",
+      "provision": "63(2.2)",
+      "sitting": 3,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The statement conflates subparagraphs 63(2.2)(a)(i) and (ii) by saying 'at least 10 hours per week, or 12 hours per month, on courses or work in the program'. In both English and French, 'courses or work' ('aux cours ou aux travaux') applies only to the 10-hour weekly branch in (i); the 12-hour monthly branch in (ii) applies strictly to 'courses in the program' ('aux cours duquel'), not 'work'.",
+      "anchor": "(i)10 hours per week on courses or work in the program, or(ii)12 hours per month on courses in the program;",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-63-4",
+      "provision": "63(4)",
+      "sitting": 3,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The statement asserts that 'The s. 248(1) definition of \"child care expense\" on which this subsection operates is not encoded in this block; it is a named gap, distinct from the s. 63(3) definition encoded in this slice.' This follows only the defective English cross-reference to subsection 248(1) and misses the French version (amended by 2023, c. 26, s. 13(F)), which expressly refers to 'à la définition de frais de garde d’enfants au paragraphe (3) et résidant au Canada à l’alinéa b) de cette définition' — i.e., subsection 63(3), which IS encoded in this slice as ITA-63-3-CCE and is the only definition containing 'in Canada'/'au Canada' and para. (b) 'resident of Canada'/'résidant au Canada'.",
+      "anchor": "à la définition de frais de garde d’enfants au paragraphe (3) et résidant au Canada à l’alinéa b) de cette définition,",
+      "anchorLang": "fr"
+    }
+  ],
+  "bilingualNotes": [
+    {
+      "id": "ITA-248-ER",
+      "status": "agree",
+      "note": "EN and FR versions agree; FR uses the defined noun 'emploi' in 'd’occuper un emploi' where EN uses 'to be employed'.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-248-EMPL",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-248-OFFICE",
+      "status": "diverge-shared-meaning",
+      "note": "FR explicitly adds ', y compris un conseiller municipal et un commissaire d’école' to 'fonctionnaire ou cadre' ('officer'), whereas EN omits those examples. Because EN's definition of 'office' already covers any office elected by popular vote or in a representative capacity, the shared meaning includes municipal councillors and school commissioners, though FR states this expressly.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-7-7-QP",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-7-7-SEC",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-62-3-ME",
+      "status": "agree",
+      "note": "EN and FR versions agree (standard bilingual equivalents: 'household effects'/'meubles', 'reasonable efforts'/'efforts sérieux').",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-63-3-ACCEA",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-63-3-CCE",
+      "status": "diverge-escalate",
+      "note": "In para. (a)(v), EN says 'where the taxpayer is enrolled in a program', restricting enrolment to the taxpayer, whereas FR says 'où il est inscrit à un programme', where 'il' refers back to the chapeau ('au contribuable, ou à la personne assumant les frais d’entretien') as in subpara. (a)(iv). Under R. v. Daoust, the scope of para. (a)(v) when the supporting person (rather than the taxpayer) is the enrolled student is contestable and requires escalation.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-63-3-EARN",
+      "status": "diverge-shared-meaning",
+      "note": "In para. (d), FR specifies 'qu’il reçoit au cours de l’année' ('received in the year'), whereas EN says 'received by the taxpayer' without 'in the year'; read with s. 63(1)(e)(i) ('earned income for the year'), the shared meaning is amounts received in the year.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-63-3-ELIG",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-63-3-PCCEA",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-63-3-SUPP",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-3",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-5-1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-5-2",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1A",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1B",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1C",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1D",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1E",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1E1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1F",
+      "status": "agree",
+      "note": "EN and FR operative texts agree (only marginal notes differ: EN 'Employment insurance benefits' vs FR 'Prestations d’assurance contre la maladie, etc.').",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1G",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1H",
+      "status": "diverge-shared-meaning",
+      "note": "EN specifies 'allocated to the taxpayer for the year', whereas FR omits 'pour l’année'; read with the chapeau of s. 6(1) ('pour une année d’imposition'), the shared meaning is allocations for the taxation year.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1I",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1J",
+      "status": "diverge-shared-meaning",
+      "note": "In subpara. (ii), EN says 'claimed under subsection 8(1)', whereas FR says 'qu’il déduit en application du paragraphe 8(1)' ('deducted'); shared meaning aligns on amounts claimed/deducted under s. 8(1).",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1K",
+      "status": "agree",
+      "note": "EN and FR versions agree (structural numbering differs only for A's branches: EN (iv)/(v) vs FR (i)/(ii)).",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-1L",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "ITA-6-2",
+      "status": "diverge-shared-meaning",
+      "note": "FR explicitly adds 'ou la personne liée à celui-ci' / 'ou pour la personne qui lui est liée' in A(i), C, and E (though not D), whereas EN refers only to 'the employer' (defined broadly in s. 6(2) as the person making the automobile available). Shared meaning follows the defined 'employer' scope with related-person context.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-6-3",
+      "status": "agree",
+      "note": "EN and FR versions agree in substance.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-6-4",
+      "status": "agree",
+      "note": "EN 'the amount, if any, prescribed' and FR 'le montant déterminé par règlement' agree in substance.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-6-6",
+      "status": "agree",
+      "note": "EN and FR versions agree; both use 'principal place of residence' / 'lieu principal de résidence' and 'not less than 36 hours' / 'd’au moins 36 heures'.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-6-16",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-7-1",
+      "status": "diverge-shared-meaning",
+      "note": "In paras. (b.1) and (d.1), EN says 'the amount, if any, by which' whereas FR says 'l’excédent' without 'éventuel' (unlike paras. (a), (b), (c), (d), and (e)). Under R. v. Daoust, the shared meaning is the floored excess (no negative benefit).",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-7-1.1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-7-2",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-7-3",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-7-5",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1B",
+      "status": "agree",
+      "note": "EN 'legal expenses' and FR 'frais judiciaires ou extrajudiciaires' are standard statutory equivalents.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1C",
+      "status": "agree",
+      "note": "EN 'equal to (iii) ... or (iv)' and FR 'égal : (iii) soit ... (iv) soit' both unambiguously establish alternatives, not a sum.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1F",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1H",
+      "status": "diverge-shared-meaning",
+      "note": "FR refers to 'son emploi' in (i) and the operative clause while retaining 'sa charge ou de son emploi' in (ii); EN refers to 'office or employment' throughout. Shared meaning follows the s. 8(1) chapeau ('office or employment' / 'charge ou emploi').",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1H1",
+      "status": "diverge-shared-meaning",
+      "note": "FR numbers the two exception clauses (i) and (ii) rather than EN (iii) and (iv), and omits 'charge' in the first and operative clauses while retaining it in the contract-requirement clause; shared meaning is identical.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1I",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1J",
+      "status": "agree",
+      "note": "EN and FR versions agree; neither text contains an interest cap.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1M",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1S",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-1T",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-2",
+      "status": "agree",
+      "note": "EN 'Except as permitted by this section, no deductions shall be made' and FR 'Seuls les montants prévus au présent article sont déductibles' agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-10",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-8-13",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-9-3",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-56-1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-56-1A",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-56-1A1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-56-1B",
+      "status": "agree",
+      "note": "EN 'became receivable' and FR 'était tenue de verser' agree in operational meaning.",
+      "sitting": 2
+    },
+    {
+      "id": "ITA-56-1D",
+      "status": "agree",
+      "note": "EN and FR versions agree on annuity payment inclusion and all four exclusions.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-1H",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-1I",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-1N",
+      "status": "agree",
+      "note": "EN and FR versions agree (FR renders both 'scholarship' and 'bursary' as 'bourse d’études', standard federal drafting).",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-1O",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-1R",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-1U",
+      "status": "diverge-escalate",
+      "note": "EN says 'made on the basis of a means, needs or income test' (disjunctive 'or'), whereas FR says 'payée après examen des ressources, des besoins et du revenu' (conjunctive 'et'). Under R. v. Daoust, the literal narrower shared meaning would require all three tests cumulatively, creating a text-versus-purpose conflict with programs using any one test.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-1V",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-1X",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-2",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-4",
+      "status": "agree",
+      "note": "EN and FR versions agree (both contain the counterfactual inclusion requirement omitted from the encoding).",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-56-6",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60-A",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60-B",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60-I",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60-J",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60-L",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60-N",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60-O",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60-V1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-60-W",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-62-1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-62-2",
+      "status": "agree",
+      "note": "EN modifies 'both' to 'either or both' in para. (c) of the eligible relocation definition; FR replaces para. (c) in full ('l’ancienne résidence ou la nouvelle résidence est située au Canada'), yielding identical legal effect.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-63-1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-63-2",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-63-2.2",
+      "status": "agree",
+      "note": "EN and FR versions agree, including restricting the 12-hour/month branch in (a)(ii) strictly to 'courses' ('aux cours') without 'work' ('aux travaux').",
+      "sitting": 3
+    },
+    {
+      "id": "ITA-63-4",
+      "status": "diverge-shared-meaning",
+      "note": "EN refers to 'the definition child care expense in subsection 248(1)' (which does not contain 'in Canada' or para. (b) 'resident of Canada'), whereas FR (amended by 2023, c. 26, s. 13(F)) refers to 'la définition de frais de garde d’enfants au paragraphe (3) et résidant au Canada à l’alinéa b) de cette définition'. Under R. v. Daoust, the French text supplies the plain, coherent operative target: subsection 63(3), encoded in this slice as ITA-63-3-CCE.",
+      "sitting": 3
+    }
+  ],
+  "escalations": [
+    "ITA-63-3-CCE: Bilingual divergence in para. (a)(v) of the definition of 'child care expense' (s. 63(3)). Reading A (EN literal): 'to attend a designated educational institution or a secondary school, where the taxpayer is enrolled in a program...' restricts para. (a)(v) to cases where the taxpayer (not the supporting person) is enrolled. Reading B (FR text and statutory scheme): 'pour permettre au contribuable, ou à la personne assumant les frais d’entretien de l’enfant pour l’année ... (v) fréquenter un établissement d’enseignement agréé ou une école secondaire où il est inscrit à un programme...' uses 'il' referring to either the taxpayer or the supporting person (harmonizing with s. 63(2)(b)C(i)(A), which permits deduction by the higher-income taxpayer when the supporting person is a student). Adjudication is needed on whether the rule statement/conditions should reflect the FR/contextual reading or flag the EN limitation.",
+    "ITA-56-1U: Bilingual divergence between EN 'a means, needs or income test' (disjunctive) and FR 'après examen des ressources, des besoins et du revenu' (conjunctive). Reading A (EN / purposive): any one of a means, needs, or income test suffices. Reading B (FR literal / Daoust narrower shared meaning): all three elements ('ressources, besoins et revenu') are required cumulatively. Affects scope of social assistance payments included under s. 56(1)(u)."
+  ],
+  "rules": [
+    {
+      "id": "ITA-248-ER",
+      "provision": "248(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "Omits the statutory carve-out 'except if the taxpayer is absent from but resident in Canada' for the new work location being in Canada in para. (a)(i), and omits the second half of para. (b) requiring that the taxpayer ordinarily resided after the relocation at the new residence.",
+          "anchor": "to carry on a business or to be employed at a location (in section 62 and this definition referred to as “the new work location”) that is, except if the taxpayer is absent from but resident in Canada, in Canada",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "Condition 1 omits the para. (a)(i) requirement that for business or employment relocations the new work location must be in Canada unless the taxpayer is absent from but resident in Canada (whereas para. (a)(ii) student relocations carry no in-Canada requirement for the educational institution).",
+          "anchor": "that is, except if the taxpayer is absent from but resident in Canada, in Canada",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Para. (a)(i) relies on the defined concept of employment (and the French version explicitly uses the defined noun 'emploi' in 'd’occuper un emploi'), which resolves to encoded definition ITA-248-EMPL, but defLinks is empty.",
+          "anchor": "d’occuper un emploi",
+          "anchorLang": "fr"
+        }
+      }
+    },
+    {
+      "id": "ITA-248-EMPL",
+      "provision": "248(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-248-OFFICE",
+      "provision": "248(1)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "missing",
+          "reason": "The official French text expressly includes 'y compris un conseiller municipal et un commissaire d’école' in the definition of 'fonctionnaire ou cadre' ('officer'), which is absent from the statement (and from the English text).",
+          "anchor": "y compris un conseiller municipal et un commissaire d’école",
+          "anchorLang": "fr"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-7-7-QP",
+      "provision": "7(7)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-7-7-SEC",
+      "provision": "7(7)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "Restricts the scope of the definition to 'In s. 7,' and omits the other provisions listed in the chapeau of s. 7(7) (s. 47(3), para. 53(1)(j), s. 110(0.1), paras. 110(1)(d), (d.01) and (e), and ss. 110(1.1) to (1.9) and (2.1)), unlike sibling rule ITA-7-7-QP.",
+          "anchor": "The following definitions apply in this section and in subsection 47(3), paragraph 53(1)(j), subsection 110(0.1), paragraphs 110(1)(d), (d.01) and (e) and subsections 110(1.1) to (1.9) and (2.1).",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-62-3-ME",
+      "provision": "62(3)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "Paraphrases para. (g)(ii) as 'listed-for-sale period', which narrows the statutory text 'in which reasonable efforts are made to sell the old residence' (FR: 'des efforts sérieux sont faits en vue de vendre l’ancienne résidence') by implying a formal listing is required; also omits 'heating' from para. (g).",
+          "anchor": "in which reasonable efforts are made to sell the old residence",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "The closing clause of s. 62(3) contains an explicit 'for greater certainty' ('il est toutefois entendu') exclusion for costs of acquiring the new residence other than para. 62(3)(f) costs, which requires a forGreaterCertainty override edge under rule-shape.md.",
+          "anchor": "for greater certainty, does not include costs (other than costs referred to in paragraph 62(3)(f)) incurred by the taxpayer in respect of the acquisition of the new residence",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Uses 'the old residence' and 'the new residence' throughout paras. (a)–(h), both of which are defined for section 62 inside ITA-248-ER ('eligible relocation'), but defLinks is empty.",
+          "anchor": "from the old residence to the new residence",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-3-ACCEA",
+      "provision": "63(3)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "missing",
+          "reason": "Omits the statutory age threshold of 7 years in para. (b)(i) ('under 7 years of age at the end of the year'), whereas sibling rule ITA-63-3-ELIG records its age threshold (16) in amounts.",
+          "anchor": "if the child is under 7 years of age at the end of the year",
+          "anchorLang": "en"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Uses the encoded defined term 'eligible child' ('enfant admissible'), which resolves to ITA-63-3-ELIG, but defLinks is empty.",
+          "anchor": "in respect of an eligible child of a taxpayer for a taxation year",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-3-CCE",
+      "provision": "63(3)",
+      "sitting": 1,
+      "bilingual": "diverge-escalate",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "missing",
+          "reason": "Omits four statutory numeric thresholds in the definition: 3 consecutive weeks, 10 hours per week, 12 hours per month in para. (a)(v), and under 18 years of age in para. (b)(ii).",
+          "anchor": "of not less than three consecutive weeks duration that provides that each student in the program spend not less than(A)10 hours per week on courses or work in the program, or(B)12 hours per month on courses in the program",
+          "anchorLang": "en"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Para. (d) contains an explicit 'for greater certainty' ('pour plus de précision') exclusion for s. 118.2(2) medical expenses and other non-child-care expenses, which requires a forGreaterCertainty override edge under rule-shape.md.",
+          "anchor": "for greater certainty, any expenses described in subsection 118.2(2) and any other expenses that are paid for medical or hospital care, clothing, transportation or education or for board and lodging, except as otherwise expressly provided in this definition",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Para. (a)(i) uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but neither is in defLinks.",
+          "anchor": "to perform the duties of an office or employment",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-3-EARN",
+      "provision": "63(3)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Para. (a) uses the encoded defined terms 'offices' and 'employments' ('charges' and 'emplois'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+          "anchor": "in respect of in the course of, or because of, offices and employments",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-3-ELIG",
+      "provision": "63(3)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-3-PCCEA",
+      "provision": "63(3)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Uses the encoded defined term 'eligible child' ('enfant admissible'), which resolves to ITA-63-3-ELIG, but defLinks lists only ITA-63-3-ACCEA.",
+          "anchor": "in respect of an eligible child of a taxpayer for a taxation year",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-3-SUPP",
+      "provision": "63(3)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Uses the encoded defined term 'eligible child' ('enfant admissible'), which resolves to ITA-63-3-ELIG, but defLinks is empty.",
+          "anchor": "supporting person of an eligible child of a taxpayer for a taxation year",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-3",
+      "provision": "3",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Paras. (a) and (d) use the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+          "anchor": "the taxpayer’s income for the year from each office, employment, business and property",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-5-1",
+      "provision": "5(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-5-2",
+      "provision": "5(2)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1A",
+      "provision": "6(1)(a)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Subpara. (a)(v) contains an explicit exception edge referencing s. 6(11) ('except to the extent that the benefit is included under this paragraph because of subsection (11)'), and subpara. (a)(iv)(A) contains an exception referencing para. 18(1)(l), analogous to the exception edges encoded on ITA-6-1E1 and ITA-6-1L, yet overrides is empty.",
+          "anchor": "except to the extent that the benefit is included under this paragraph because of subsection (11)",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1B",
+      "provision": "6(1)(b)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "Condition 2 states 'the excepted allowances in subparagraphs (i) to (vii.1) are not included', erroneously omitting subparagraph (ix) (official-language schooling allowances for children living away from home).",
+          "anchor": "(ix)allowances (not in excess of reasonable amounts) received by an employee from the employee’s employer in respect of any child of the employee living away from the employee’s domestic establishment",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "missing",
+          "reason": "Omits the two statutory numeric thresholds in subpara. (v.1): the $300 monthly maximum allowance and the under-21 age restriction.",
+          "anchor": "allowances for board and lodging of the taxpayer, to a maximum total of $300 for each month of the year, if(A)the taxpayer is, in that month, a registered participant with, or member of, a sports team or recreation program of the employer in respect of which membership or participation is restricted to persons under 21 years of age",
+          "anchorLang": "en"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "The closing deeming rule of para. 6(1)(b) (subparas. (x) and (xi)) explicitly deems certain motor vehicle allowances not to be reasonable allowances ('shall be deemed not to be a reasonable allowance' / 'est réputée ne pas être raisonnable'), which requires a deeming override edge under rule-shape.md.",
+          "anchor": "an allowance received in a taxation year by a taxpayer for the use of a motor vehicle in connection with or in the course of the taxpayer’s office or employment shall be deemed not to be a reasonable allowance",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1C",
+      "provision": "6(1)(c)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1D",
+      "provision": "6(1)(d)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Contains an explicit exception phrase 'except subsection 144(4)' ('exception faite du paragraphe 144(4)'), which requires an exception override edge targeting 144(4) (targetEncoded: false).",
+          "anchor": "except subsection 144(4)",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1E",
+      "provision": "6(1)(e)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "Substitutes 'the person related to the taxpayer' for the statutory text 'the particular person who does not deal at arm’s length with the taxpayer' in subpara. (ii); under the ITA, non-arm's-length is broader than related because it includes factual non-arm's-length dealings.",
+          "anchor": "paid in the year by the taxpayer, or the particular person who does not deal at arm’s length with the taxpayer, to the employer for the use of the automobile",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+          "anchor": "because of or as a consequence of a previous, the current or an intended office or employment of the taxpayer",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1E1",
+      "provision": "6(1)(e.1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1F",
+      "provision": "6(1)(f)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+          "anchor": "in respect of the loss of all or any part of the taxpayer’s income from an office or employment",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1G",
+      "provision": "6(1)(g)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Subpara. (ii) uses the encoded defined term 'employee' ('employé'), which is defined in ITA-248-EMPL, but defLinks is empty.",
+          "anchor": "by the taxpayer or a deceased employee of whom the taxpayer is an heir or legal representative",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1H",
+      "provision": "6(1)(h)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1I",
+      "provision": "6(1)(i)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1J",
+      "provision": "6(1)(j)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Contains an explicit exception phrase referencing s. 8(1) ('except to the extent that the amounts so received ... are taken into account in computing the amount that is claimed under subsection 8(1)'), analogous to the exception edge encoded on ITA-6-1E1, yet overrides is empty.",
+          "anchor": "except to the extent that the amounts so received(i)are otherwise included in computing the income of the taxpayer for the year, or(ii)are taken into account in computing the amount that is claimed under subsection 8(1) by the taxpayer for the year or a preceding taxation year",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1K",
+      "provision": "6(1)(k)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "States 'Where (i) an amount is determined under para. 6(1)(e)' instead of 'subparagraph 6(1)(e)(i)'; para. 6(1)(e) is the net standby charge (which can be nil after reimbursements), whereas subpara. 6(1)(e)(i) is the gross reasonable standby charge. Also omits 'or a person who does not deal at arm’s length with the taxpayer' from the availability clause.",
+          "anchor": "an amount is determined under subparagraph 6(1)(e)(i) in respect of an automobile in computing the taxpayer’s income for the year",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "Condition 1 states 'an amount is determined under para. 6(1)(e) in respect of the automobile for the year' instead of 'subparagraph 6(1)(e)(i)', misstating the trigger condition when reimbursements reduce the net para. 6(1)(e) inclusion to zero.",
+          "anchor": "an amount is determined under subparagraph 6(1)(e)(i) in respect of an automobile in computing the taxpayer’s income for the year",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi') in subparas. (ii), (iv), and (v), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+          "anchor": "otherwise than in connection with or in the course of the taxpayer’s office or employment",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-1L",
+      "provision": "6(1)(l)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Uses the encoded defined terms 'office' and 'employment' ('charge' and 'emploi'), which resolve to ITA-248-OFFICE and ITA-248-EMPL, but defLinks is empty.",
+          "anchor": "in respect of, in the course of or because of, the taxpayer’s office or employment",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-2",
+      "provision": "6(2)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "missing",
+          "reason": "The description of F omits limb (b) (insurance against liability resulting from the use or operation of the automobile) and omits 'to the lessor in respect of all or part of the cost to the lessor of insuring against'; the description of E also omits that lease amounts are limited to 'such of the total available days as are days when the automobile is leased to the employer'.",
+          "anchor": "liability resulting from the use or operation of the automobile.",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "missing",
+          "reason": "The statutory 30-day divisor used in both B and D is omitted from amounts.",
+          "anchor": "by dividing the total available days by 30",
+          "anchorLang": "en"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Subsection 6(2) uses the defined terms 'office' and 'employment' (both encoded in this slice as ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "otherwise than in connection with or in the course of the taxpayer’s office or employment",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-3",
+      "provision": "6(3)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions is empty, omitting both the triggering conditions in paras. (a) and (b) and the statutory rebuttal carve-out ('unless it is established that...').",
+          "anchor": "unless it is established that, irrespective of when the agreement, if any, under which the amount was received was made or the form or legal effect thereof, it cannot reasonably be regarded as having been received",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Subsection 6(3) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "as consideration or partial consideration for accepting the office or entering into the contract of employment,",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-4",
+      "provision": "6(4)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions contains only a gap note about the Regulations and omits the statutory trigger that the taxpayer's life is insured under a group term life insurance policy at any time in the taxation year.",
+          "anchor": "Where at any time in a taxation year a taxpayer’s life is insured under a group term life insurance policy,",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Subsection 6(4) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "there shall be included in computing the taxpayer’s income for the year from an office or employment the amount, if any, prescribed for the year in respect of the insurance.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-6",
+      "provision": "6(6)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement says 'ordinary residence' where para. 6(6)(a)(i) requires 'principal place of residence' (a distinct statutory concept), and omits the chapeau extent limit '(not in excess of a reasonable amount)' on allowances.",
+          "anchor": "if the taxpayer maintained at another location a self-contained domestic establishment as the taxpayer’s principal place of residence",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "Omits the chapeau extent limit '(not in excess of a reasonable amount)' on allowances and the 36-hour minimum period requirement.",
+          "anchor": "the value of, or an allowance (not in excess of a reasonable amount) in respect of expenses the taxpayer has incurred for,",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "missing",
+          "reason": "Omits the statutory 36-hour minimum duration threshold in para. 6(6)(a).",
+          "anchor": "was not less than 36 hours;",
+          "anchorLang": "en"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Subsection 6(6) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "in computing the income of a taxpayer for a taxation year from an office or employment,",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-6-16",
+      "provision": "6(16)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement erroneously says the full list is in 'the s. 6(17) definitions, which are not encoded'; s. 6(17) explicitly applies only to s. 6(17) and s. 6(18) (insolvent insurer top-up disability payments), whereas s. 6(16) cross-references s. 118.3.",
+          "anchor": "The definitions in this subsection apply in this subsection and subsection 6(18).",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions is empty, omitting the chapeau extent limit '(not in excess of a reasonable amount)' on allowances and the blindness, mobility-impairment, and s. 118.3 eligibility conditions.",
+          "anchor": "the value of a benefit relating to, or an allowance (not in excess of a reasonable amount) in respect of expenses incurred by the individual for,",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Subsection 6(16) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "in computing an individual’s income for a taxation year from an office or employment,",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-7-1",
+      "provision": "7(1)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "Lists 'the employee acquired securities under the agreement' as a general condition for all of s. 7(1), which applies only to para. (a) and excludes paras. (b), (b.1), (c), (d), (d.1), and (e) (transfers/dispositions of rights, non-arm's length vesting, and death).",
+          "anchor": "if the employee has transferred or otherwise disposed of rights under the agreement in respect of some or all of the securities",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Omits the exception edge in para. 7(1)(e) ('and paragraphs 7(1)(b), 7(1)(c) and 7(1)(d) do not apply') and omits the three second deeming edges in paras. 7(1)(c), (d), and (d.1) for cases where the employee was deceased.",
+          "anchor": "and paragraphs 7(1)(b), 7(1)(c) and 7(1)(d) do not apply.",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-7-1.1",
+      "provision": "7(1.1)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-7-2",
+      "provision": "7(2)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions is empty, omitting the statutory trigger that a security is held by a trustee in trust or otherwise, whether absolutely, conditionally or contingently, for an employee.",
+          "anchor": "If a security is held by a trustee in trust or otherwise, whether absolutely, conditionally or contingently, for an employee,",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Subsection 7(2) contains two distinct deemings — para. (a) (deemed acquisition) and para. (b) (deemed exchange or disposition) — but only a single deeming edge is encoded, omitting the second deeming in para. (b).",
+          "anchor": "to have exchanged or disposed of the security at the time the trust exchanged it or disposed of it to any person other than the employee.",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-7-3",
+      "provision": "7(3)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "missing",
+          "reason": "actor names only 'an employee under a securities agreement', omitting 'any person' (such as the employer/issuer) whose income is governed by para. 7(3)(b).",
+          "anchor": "the income for a taxation year of any person is deemed to be not less than its income for the year would have been if a benefit had not been conferred on the employee by the sale or issue of the securities.",
+          "anchorLang": "en"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Omits the exception override edge for 'except as provided by this section,' in para. 7(3)(a).",
+          "anchor": "except as provided by this section, the employee is deemed to have neither received nor enjoyed any benefit under or because of the agreement;",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-7-5",
+      "provision": "7(5)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1B",
+      "provision": "8(1)(b)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions is empty, omitting the statutory requirements that amounts be paid in the year as or on account of legal expenses incurred to collect or establish a right to an amount owed that would be included under Subdivision a.",
+          "anchor": "amounts paid by the taxpayer in the year as or on account of legal expenses incurred by the taxpayer to collect, or to establish a right to, an amount owed to the taxpayer that, if received by the taxpayer, would be required by this Subdivision to be included in computing the taxpayer’s income;",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1C",
+      "provision": "8(1)(c)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement says 'equal to the total of (iii) ... and (iv)', turning statutory alternatives ('or' / 'soit ... soit') into a sum; it also omits fair rental value of an owned residence in (iv) and omits the '(other than an amount deducted under this paragraph by the taxpayer)' carve-out in (iv)(B)(II).",
+          "anchor": "or(iv)rent and utilities paid by the taxpayer for the taxpayer’s principal place of residence (or other principal living accommodation), ordinarily occupied during the year by the taxpayer, or the fair rental value of such a residence (or other living accommodation), including utilities, owned by the taxpayer or the taxpayer’s spouse or common-law partner,",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Paragraph 8(1)(c) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "the amount, not exceeding the taxpayer’s remuneration for the year from the office or employment,",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1F",
+      "provision": "8(1)(f)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement fabricates '(including amounts expended for travelling in the course of the office or employment and the motor vehicle and aircraft amounts the paragraph allows)' and calls subparas. (v) to (vii) 'detailed inclusions', whereas subparas. (v) to (vii) are exclusions (capital outlays except 8(1)(j), 18(1)(l) expenses, and 6(1)(e) standby charge reductions).",
+          "anchor": "to the extent that those amounts were not(v)outlays, losses or replacements of capital or payments on account of capital, except as described in paragraph 8(1)(j),",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "Omits the statutory exclusions in subparas. 8(1)(f)(v) to (vii) (capital outlays except 8(1)(j), para. 18(1)(l) expenses, and amounts reducing a para. 6(1)(e) standby charge).",
+          "anchor": "to the extent that those amounts were not(v)outlays, losses or replacements of capital or payments on account of capital, except as described in paragraph 8(1)(j),",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Omits the exception override edge for 'except as described in paragraph 8(1)(j),' pointing to encoded rule 8(1)(j).",
+          "anchor": "except as described in paragraph 8(1)(j),",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Paragraph 8(1)(f) uses the defined term 'employment' (ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "amounts expended by the taxpayer in the year for the purpose of earning the income from the employment",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1H",
+      "provision": "8(1)(h)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Paragraph 8(1)(h) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "for travelling in the course of the office or employment,",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1H1",
+      "provision": "8(1)(h.1)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Paragraph 8(1)(h.1) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "in respect of motor vehicle expenses incurred for travelling in the course of the office or employment,",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1I",
+      "provision": "8(1)(i)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Paragraph 8(1)(i) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "the cost of supplies that were consumed directly in the performance of the duties of the office or employment",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1J",
+      "provision": "8(1)(j)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement says '(subject to the paragraph's interest cap)', but paragraph 8(1)(j) contains no interest cap (the passenger vehicle interest cap is in s. 67.2, outside s. 8(1)(j)).",
+          "anchor": "(i)any interest paid by the taxpayer in the year on borrowed money used for the purpose of acquiring, or on an amount payable for the acquisition of, property that is(A)a motor vehicle that is used, or(B)an aircraft that is required for usein the performance of the duties of the taxpayer’s office or employment,",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Paragraph 8(1)(j) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "in computing the taxpayer’s income from an office or employment for a taxation year,",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1M",
+      "provision": "8(1)(m)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1S",
+      "provision": "8(1)(s)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Paragraph 8(1)(s) uses the defined term 'employment' (ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "be the taxpayer’s income for the taxation year from employment",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-1T",
+      "provision": "8(1)(t)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-2",
+      "provision": "8(2)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "missing",
+          "reason": "The named gap list of unencoded s. 8(1) paragraphs jumps from (l.2) to (o) to (r), silently omitting unencoded paragraphs (m.2), (n), and (n.1).",
+          "anchor": "Employee RCA contributions(m.2)",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-10",
+      "provision": "8(10)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Emits an exception edge only for 8(1)(c) and drops the four other encoded targets named in the same sentence: 8(1)(f), 8(1)(h), 8(1)(h.1), and 8(1)(i) (subparas. (1)(i)(ii) and (iii)).",
+          "anchor": "under paragraph (1)(c), (f), (h) or (h.1) or subparagraph (1)(i)(ii) or (iii) by a taxpayer shall not be deducted unless",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-8-13",
+      "provision": "8(13)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "missing",
+          "reason": "Omits the carryforward deeming rule in para. 8(13)(c) for work-space amounts disallowed solely because of para. 8(13)(b).",
+          "anchor": "shall be deemed to be an amount in respect of a work space that is otherwise deductible in computing the individual’s income for the year from that office or employment and that, subject to paragraph 8(13)(b), may be deducted",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Omits the deeming edge and the subjectTo edge ('subject to paragraph 8(13)(b)') contained in para. 8(13)(c).",
+          "anchor": "shall be deemed to be an amount in respect of a work space that is otherwise deductible in computing the individual’s income for the year from that office or employment and that, subject to paragraph 8(13)(b), may be deducted",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Subsection 8(13) uses the defined terms 'office' and 'employment' (ITA-248-OFFICE and ITA-248-EMPL), but defLinks is empty.",
+          "anchor": "no amount is deductible in computing an individual’s income for a taxation year from an office or employment in respect of any part",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-9-3",
+      "provision": "9(3)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1",
+      "provision": "56(1)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1A",
+      "provision": "56(1)(a)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "Erroneously states that subparas. 56(1)(a)(iii) to (viii) include 'amounts under registered plans' (registered plan inclusions are in other paragraphs such as (h), (i), (q), (q.1), (t), (z.3); (iii)-(viii) cover death benefits, EI, Auto Pact, prescribed government assistance, Quebec parental insurance, and Veterans Well-being benefits), and omits the exclusions in (i)(D)-(G) and (ii).",
+          "anchor": "(iii)a death benefit,(iv)a benefit under Part I, VII.1, VIII or VIII.1 of the Employment Insurance Act,",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "Omits the statutory exclusions in subparas. 56(1)(a)(i)(D) to (G) ('but not including') and 56(1)(a)(ii) ('other than an amount received out of or under an employee benefit plan, a retirement compensation arrangement or a salary deferral arrangement') for the two branches encoded in substance.",
+          "anchor": "other than an amount received out of or under an employee benefit plan, a retirement compensation arrangement or a salary deferral arrangement,",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1A1",
+      "provision": "56(1)(a.1)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions is empty, omitting the statutory requirements that the taxpayer be an estate arising on or as a consequence of an individual's death and that the CPP/provincial pension benefit be received after July 1997 and in the year in respect of that death.",
+          "anchor": "where the taxpayer is an estate that arose on or as a consequence of the death of an individual, each benefit received under section 71 of the Canada Pension Plan, or under a similar provision of a provincial pension plan as defined in section 3 of that Act, after July 1997 and in the year in respect of the death of the individual;",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1B",
+      "provision": "56(1)(b)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1D",
+      "provision": "56(1)(d)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1H",
+      "provision": "56(1)(h)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1I",
+      "provision": "56(1)(i)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1N",
+      "provision": "56(1)(n)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1O",
+      "provision": "56(1)(o)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1R",
+      "provision": "56(1)(r)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1U",
+      "provision": "56(1)(u)",
+      "sitting": 3,
+      "bilingual": "diverge-escalate",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "Condition 3 states 'the paragraph does not apply except to the extent that the payment is otherwise required to be included', which logically inverts the statutory anti-double-inclusion exclusion. Paragraph 56(1)(u) includes the social assistance payment except to the extent it is otherwise required to be included (so it does not apply to the extent otherwise included). Condition 4 also omits the co-residence requirement at the time the payment was received.",
+          "anchor": "except to the extent that the payment is otherwise required to be included in computing the income for a taxation year of the taxpayer or the taxpayer’s spouse or common-law partner;",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1V",
+      "provision": "56(1)(v)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-1X",
+      "provision": "56(1)(x)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-2",
+      "provision": "56(2)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "The conditions list is empty, omitting the statutory extent limit ('to the extent that it would be if the payment or transfer had been made to the taxpayer') and the explicit CPP/QPP retirement pension assignment carve-out ('other than by an assignment of any portion of a retirement pension under section 65.1...'). Under rule-shape.md, extent limits and carve-outs written inside the provision's own text must be recorded in conditions.",
+          "anchor": "(other than by an assignment of any portion of a retirement pension under section 65.1 of the Canada Pension Plan or a comparable provision of a provincial pension plan as defined in section 3 of that Act) shall be included in computing the taxpayer’s income to the extent that it would be if the payment or transfer had been made to the taxpayer.",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-4",
+      "provision": "56(4)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "missing",
+          "reason": "The statement omits the core counterfactual requirement that the transferred or assigned right is the right to an amount 'that would, if the right had not been so transferred or assigned, be included in computing the taxpayer’s income for the taxation year'. Without this operative clause, the rule would include non-taxable amounts in income.",
+          "anchor": "that would, if the right had not been so transferred or assigned, be included in computing the taxpayer’s income for the taxation year,",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "The conditions list omits the mandatory counterfactual condition that the amount would have been included in computing the taxpayer's income for the taxation year if the right had not been transferred or assigned.",
+          "anchor": "that would, if the right had not been so transferred or assigned, be included in computing the taxpayer’s income for the taxation year,",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-56-6",
+      "provision": "56(6)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "Condition 2 ('branch (a)(ii)') erroneously states that 'the taxpayer's cohabiting spouse or common-law partner received the amount', whereas under paragraph 56(6)(a) the benefit is received by the taxpayer (receipt by the cohabiting spouse or common-law partner is paragraph 56(6)(b)). The conditions list also omits branch (a)(i) (no cohabiting spouse/partner at year-end and no s. 56(6.1) designation) and branch (c).",
+          "anchor": "(a)the taxpayer, if(i)the taxpayer does not have a cohabiting spouse or common-law partner (within the meaning assigned by section 122.6) at the end of the year and the taxpayer does not make a designation under subsection (6.1) for the taxation year, or(ii)the income, for the taxation year, of the person who is the taxpayer’s cohabiting spouse or common-law partner at the end of the taxation year is equal to or greater than the income of the taxpayer for the taxation year;",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60",
+      "provision": "60",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60-A",
+      "provision": "60(a)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60-B",
+      "provision": "60(b)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60-I",
+      "provision": "60(i)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60-J",
+      "provision": "60(j)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "The conditions list (and statement) omits the mandatory anti-double-deduction extent limit at the end of paragraph 60(j): 'to the extent that the amount was not deducted in computing the taxpayer’s income for a preceding taxation year'.",
+          "anchor": "to the extent that the amount was not deducted in computing the taxpayer’s income for a preceding taxation year;",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60-L",
+      "provision": "60(l)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement erroneously asserts 'The deduction limit itself is in s. 146 and is not encoded here.' Paragraph 60(l) governs rollovers of refunds of premiums and eligible death/transfer amounts and sets its own deduction cap internally in subparagraph 60(l)(v) (unlike ordinary RRSP contributions under s. 146(5), which enter via paragraph 60(i)).",
+          "anchor": "where that total(iv)is designated by the taxpayer in the taxpayer’s return of income under this Part for the year,(v)does not exceed the total of(A)the amount included in computing the taxpayer’s income for the year as a refund of premiums out of or under a registered retirement savings plan under which the taxpayer’s spouse or common-law partner was the annuitant,",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "The conditions list omits the mandatory statutory conditions in subparagraphs 60(l)(iv) (the total must be designated by the taxpayer in the return of income for the year), 60(l)(v) (capped at the listed rollover amounts), and 60(l)(vi) (not deducted in computing income for a preceding taxation year).",
+          "anchor": "where that total(iv)is designated by the taxpayer in the taxpayer’s return of income under this Part for the year,",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60-N",
+      "provision": "60(n)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60-O",
+      "provision": "60(o)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60-V1",
+      "provision": "60(v.1)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-60-W",
+      "provision": "60(w)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-62-1",
+      "provision": "62(1)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-62-2",
+      "provision": "62(2)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-1",
+      "provision": "63(1)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-2",
+      "provision": "63(2)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement replaces the statutory student test in clause (i)(A) of C with 'qualifying student' (a defined term from s. 118.6(1) that does not appear in s. 63(2)), omits the requirement in clause (i)(B) that the supporting person's infirmity be 'certified in writing by a medical doctor or a nurse practitioner', and omits 'at the end of the year' and 'that began in the year' from the 90-day separation requirement in clause (i)(D).",
+          "anchor": "(A)a student in attendance at a designated educational institution or a secondary school and enrolled in a program of the institution or school of not less than 3 consecutive weeks duration that provides that each student in the program spend not less than 10 hours per week on courses or work in the program,(B)a person certified in writing by a medical doctor or a nurse practitioner to be a person who",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "missing",
+          "reason": "The amounts list is empty even though formula is null and subsection 63(2) contains numeric thresholds in the description of C (not less than 3 consecutive weeks, 10 hours per week, 12 hours in the month, 2 weeks infirmity confinement, 2 weeks prison confinement, and at least 90 days separation). In particular, the 3-week, 10-hour, and 12-hour thresholds are absent from statement, conditions, and amounts alike (contrast ITA-63-2.2, which encodes 3, 10, and 12 in amounts).",
+          "anchor": "enrolled in a program of the institution or school of not less than 3 consecutive weeks duration that provides that each student in the program spend not less than 10 hours per week on courses or work in the program,",
+          "anchorLang": "en"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "Missing 'ITA-63-3-CCE' (child care expense), even though subsection 63(2) expressly uses 'child care expenses' three times in its operative text (in the main cap and in both subparagraphs (i) and (ii) of the description of C).",
+          "anchor": "the amount that may be deducted by the taxpayer under subsection 63(1) for the year as or on account of child care expenses shall not exceed the lesser of",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-2.2",
+      "provision": "63(2.2)",
+      "sitting": 3,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement conflates subparagraphs 63(2.2)(a)(i) and (ii) by saying 'at least 10 hours per week, or 12 hours per month, on courses or work in the program'. In both English and French, 'courses or work' ('aux cours ou aux travaux') applies only to the 10-hour weekly branch in (i); the 12-hour monthly branch in (ii) applies strictly to 'courses in the program' ('aux cours duquel'), not 'work'.",
+          "anchor": "(i)10 hours per week on courses or work in the program, or(ii)12 hours per month on courses in the program;",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-63-4",
+      "provision": "63(4)",
+      "sitting": 3,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement asserts that 'The s. 248(1) definition of \"child care expense\" on which this subsection operates is not encoded in this block; it is a named gap, distinct from the s. 63(3) definition encoded in this slice.' This follows only the defective English cross-reference to subsection 248(1) and misses the French version (amended by 2023, c. 26, s. 13(F)), which expressly refers to 'à la définition de frais de garde d’enfants au paragraphe (3) et résidant au Canada à l’alinéa b) de cette définition' — i.e., subsection 63(3), which IS encoded in this slice as ITA-63-3-CCE and is the only definition containing 'in Canada'/'au Canada' and para. (b) 'resident of Canada'/'résidant au Canada'.",
+          "anchor": "à la définition de frais de garde d’enfants au paragraphe (3) et résidant au Canada à l’alinéa b) de cette définition,",
+          "anchorLang": "fr"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    }
+  ]
+}
