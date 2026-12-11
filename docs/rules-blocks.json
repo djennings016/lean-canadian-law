@@ -536,20 +536,39 @@
     },
     {
       "act": "Income Tax Act (I-3.3)",
-      "claimIssue": null,
-      "claimedOn": null,
-      "holder": null,
+      "claimIssue": 650,
+      "claimedOn": "2026-12-11",
+      "holder": "djennings016",
       "id": "ita-capital-gains-definitions",
       "landedOn": null,
-      "notes": "Roadmap: Individuals 5. Sub-block 3 of the remainder of the former block ita-capital-gains, split at landing of ita-capital-gains-core (PR #78, docs/block-sizing.md). Sized for one landing PR or a further split at claim.",
+      "notes": "Statement hash: stmt-4e9afa92, from claim issue 650. Design Plan v2 prose-encoded block (every prose condition in `conditions` is marked debt pending Stage 4a Cond lifting). 51 rules (39 definition, 6 applicationGate, 4 saving, 2 exemption) in CaLaw/Rules/CapitalGainsDefinitions.lean (data file tools/rules_ita-capital-gains-definitions.py; JSON results/ita-capital-gains-definitions-rules.json): 4 remaining active s. 54 definitions not in ita-capital-gains-core (exemption threshold, flow-through share class of property, fresh-start date, specified property; repealed tombstones disposition and eligible capital property carry no rule), s. 54.2, and s. 55(1)-(6) in full (9 definitions in s. 55(1), dividend recharacterization & stock dividends ss. 55(2)-(2.5), related-party & butterfly exemptions and anti-avoidance denials ss. 55(3)-(3.5), s. 55(4), safe-income computation & separate-dividend split s. 55(5)(a)-(f), and s. 55(6)). 63 override edges (13 resolved inside the block, 50 marked unencoded), 46 definition links, 8 typed formulas (ITA-54-ET, ITA-55-2.2, ITA-55-2.3-a, ITA-55-2.5, ITA-55-5-b, ITA-55-5-d, ITA-55-5-f-i, ITA-55-5-f-ii; division formulas in s. 55(1) distribution and permitted exchange recorded as named Expr gaps), 13 combination-edge theorems, 8 golden theorems, and 4 interaction theorems (2 worked fact patterns), all proved by decide. Independent blind bilingual (EN/FR) second reading on all 49 first-pass rules (392 fields) filed 15 findings (2 wrong self-targeting overrides on s. 55(3.2)(c)/(e), 8 missing overrides/defLinks, 5 contestable overrides); all 15 sustained and fixed (splitting s. 55(3.2)(c)/(d) and (e)/(f) into 4 rules -> 51 rules total). Definition closure: 13 definitions encoded inside this block, 3 core s. 54 definitions reused from ita-capital-gains-core, named external gaps for ss. 248(1), 66(15), 89(1), 110.6(1), 251, 256, and ITR ss. 5905(5.5)-(5.6). Comparator accounting (EN & FR): 8 formula rules, 1 item raised and ruled on (ITA-54-ET [en/C0] because s. 54 has bare Definition nodes without Subsection wrappers; formula A - B carries no literal threshold). Boundary suite tests/boundary/BoundaryCapitalGainsDefinitions.lean: 16 theorems over 8 formula rules, passing. Full-range properties in CaLaw/Rules/CapitalGainsDefinitionsProperties.lean (10 theorems, limits recorded for unconstrained subtraction in ITA-54-ET and ITA-55-5-b). Roadmap: Individuals 5.",
       "scope": "the s. 54 definitions not in ita-capital-gains-core (exemption threshold, flow-through share class of property, flow-through entity terms, specified property); s. 54.2; s. 55 (dividend stripping and safe income)",
-      "status": "unclaimed",
+      "status": "done",
       "title": "Capital gains: remaining definitions, s. 54.2 and s. 55",
-      "updated": "2026-12-10",
-      "verifications": [],
+      "updated": "2026-12-11",
+      "verifications": [
+        {
+          "layer": "second-reading",
+          "who": "independent blind bilingual (EN/FR) second reader subagent (Google Gemini, google/gemini-4-neon; same family as drafter), seeing only results/ita-capital-gains-definitions-rules.json, EN/FR I-3.3.xml ss. 54, 54.2, 55, and docs/rule-shape.md",
+          "date": "2026-12-11",
+          "sourceVersion": "Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (lims:pit-date 2026-06-18, lims:current-date 2026-10-29), English and French",
+          "scope": "49 of 49 first-pass rules (392 fields: kind, actor, statement, conditions, amounts, formula, overrides, defLinks), English and French",
+          "found": "15 findings (2 wrong, 8 missing, 5 contestable): overrides x13 (2 wrong self-targeting subjectTo edges on ITA-55-3.2-cd/ef; 6 missing deeming/exception edges on ITA-54-ET, ITA-55-3.01-bc, ITA-55-3.01-fgh, ITA-55-3.2-cd/ef, ITA-55-5-e; 5 contestable on ITA-55-2 deemings, ITA-55-2.1/2.4 applicationGate subjectTo edges, ITA-55-3.01-d false local target '54', ITA-55-5-d ITR 5905(5.6) exception), defLinks x2 (missing ITA-55-3.01-a on ITA-55-3-a and ITA-55-1-DIST on ITA-55-3.2-ab). All 15 findings sustained and fixed before commit (splitting s. 55(3.2)(c)/(d) and (e)/(f) into separate rules -> 51 rules total). Bilingual pass noted 3 diverge-shared-meaning items (ITA-54-ET, ITA-54-SP, ITA-55-3.4), 0 escalations.",
+          "artifact": "second-reading fix cycle recorded in PR body and docs/rules-blocks.json",
+          "notChecked": [
+            "Case law and CRA administrative guidance on s. 55 safe income and butterfly reorganizations",
+            "Provisions outside the closure (ss. 53, 66(15), 84, 87, 88, 89(1), 93, 110.6(1), 112, 116(6), 138(6), 248(1), 251, 256, ITR s. 5905)",
+            "Versions after the pinned Justice Canada XML date (lims:pit-date 2026-06-18, lims:current-date 2026-10-29)"
+          ]
+        }
+      ],
       "dependsOn": [
         "ita-capital-gains-core"
-      ]
+      ],
+      "comparators": "run-clean",
+      "boundary": "suite-passing",
+      "properties": "limits-recorded",
+      "propertiesNote": "Proved over the full input range in CaLaw/Rules/CapitalGainsDefinitionsProperties.lean (10 theorems): s. 55(2.2) stock dividend amount >= PUC increase and >= share FMV; s. 55(2.3)(a) stock-dividend safe-income carve-out <= dividend and <= safe income; s. 55(5)(d) foreign affiliate safe income <= tax-free surplus balance and <= share FMV; s. 55(5)(f)(i)-(ii) safe-income separate dividend <= taxablePart and <= safeIncome, excess separate dividend has a zero floor and is nil whenever taxablePart <= safeIncome. Limits recorded: s. 54 exemption threshold (A - B) and s. 55(5)(b) non-private corp safe income carry unconstrained subtraction/signed base income without a statutory zero floor and are verified by golden and boundary theorems."
     },
     {
       "act": "Income Tax Act (I-3.3)",
