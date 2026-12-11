@@ -1,0 +1,1955 @@
+{
+  "block": "ita-cwb",
+  "act": "Income Tax Act (I-3.3)",
+  "date": "2026-12-11",
+  "layer": "cross-family-judge",
+  "layerNote": "True cross-family judge run on the post-Dec-10 42-rule ita-cwb slice: maintainers drafted with Anthropic Claude; this independent blind bilingual run is Google Gemini (google/gemini-4-neon, contributed run, djennings016).",
+  "who": "lawyer agent, two independent blind bilingual (EN/FR) sittings (rules 1-21 and 22-42), Google Gemini (google/gemini-4-neon; contributed run, djennings016)",
+  "sourceVersion": "Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (lims:pit-date 2026-06-18, lims:current-date 2026-10-29), English and French",
+  "layer0_2": {
+    "blockChecker": "I-3.3 CWB regime: 42 rules, 36 override edges, 91 definition links, rendered CanadaWorkersBenefit.lean; all quote, override-words, section, defLink and formula checks pass",
+    "comparators": "8 formula rules, 0 unaccounted items (EN and FR)",
+    "kernel": "lake env lean CaLaw/Rules/CanadaWorkersBenefit.lean and CaLaw/Rules/CanadaWorkersBenefitProperties.lean clean"
+  },
+  "summary": {
+    "rulesJudged": 42,
+    "fieldsJudged": 336,
+    "rulesAllOk": 25,
+    "anchorFailures": 0,
+    "tally": {
+      "ok": 316,
+      "wrong": 7,
+      "missing": 2,
+      "contestable": 11
+    },
+    "byField": {
+      "kind": {
+        "ok": 34,
+        "wrong": 4,
+        "missing": 0,
+        "contestable": 4
+      },
+      "actor": {
+        "ok": 42,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "statement": {
+        "ok": 40,
+        "wrong": 2,
+        "missing": 0,
+        "contestable": 0
+      },
+      "conditions": {
+        "ok": 38,
+        "wrong": 1,
+        "missing": 0,
+        "contestable": 3
+      },
+      "amounts": {
+        "ok": 42,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "formula": {
+        "ok": 42,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "overrides": {
+        "ok": 36,
+        "wrong": 0,
+        "missing": 2,
+        "contestable": 4
+      },
+      "defLinks": {
+        "ok": 42,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      }
+    },
+    "bilingual": {
+      "agree": 34,
+      "diverge-escalate": 2,
+      "diverge-shared-meaning": 6
+    },
+    "escalationsCount": 3
+  },
+  "notChecked": [
+    "Case law and CRA administrative guidance on Canada Workers Benefit eligibility, disability supplement, and advance payments",
+    "Annual s. 117.1 indexation adjustments to base statutory dollar amounts and provincial reconfiguration agreements under s. 122.7(11)",
+    "Provisions outside the closure: s. 118.3(1) (disability tax credit), s. 118.6(1) (outside the two encoded definitions), s. 117.1, s. 56(1)(q.1), s. 56(6), s. 40(3.21), s. 79",
+    "Versions after the pinned Justice Canada XML date (lims:pit-date 2026-06-18, lims:current-date 2026-10-29)"
+  ],
+  "nonOkFindings": [
+    {
+      "id": "CWB-D-ANI",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "Paragraph (b) of the definition of adjusted net income excludes three distinct categories of inclusions (separated by a comma and a second 'in respect of' in EN, and by a comma and repeated 'au titre d’un gain' in FR): (1) amounts under paragraph 56(1)(q.1) or subsection 56(6), (2) amounts in respect of a section 79 disposition gain, and (3) amounts in respect of a subsection 40(3.21) gain. Dropping the comma and the second 'in respect of' fuses them into a single narrowed category ('under paragraph 56(1)(q.1) or subsection 56(6) in respect of a gain...'), distorting the exclusion.",
+      "anchor": "no amount were included under paragraph 56(1)(q.1) or subsection 56(6), in respect of any gain from a disposition of property to which section 79 applies or in respect of a gain described in subsection 40(3.21);",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-D-ANI",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "field": "conditions",
+      "verdict": "wrong",
+      "reason": "The second condition collapses three separate excluded inclusion categories in paragraph (b) into one narrowed condition ('inclusions under paragraph 56(1)(q.1) or subsection 56(6) in respect of a section 79 disposition gain or a subsection 40(3.21) gain'), whereas paragraph 56(1)(q.1)/subsection 56(6) inclusions, section 79 gains, and subsection 40(3.21) gains are three independent exclusions.",
+      "anchor": "no amount were included under paragraph 56(1)(q.1) or subsection 56(6), in respect of any gain from a disposition of property to which section 79 applies or in respect of a gain described in subsection 40(3.21);",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-D-IIND",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "field": "conditions",
+      "verdict": "contestable",
+      "reason": "Branch (b) exhibits a bilingual divergence under R. v. Daoust: EN says 'for a total of more than 13 weeks in the taxation year' (cumulative weeks across the year), whereas FR says 'pendant une période de plus de treize semaines comprise dans l’année' (singular 'une période', potentially a single continuous period). The encoded condition adopts the broader EN cumulative reading without flagging the narrower FR wording.",
+      "anchor": "pendant une période de plus de treize semaines comprise dans l’année",
+      "anchorLang": "fr"
+    },
+    {
+      "id": "CWB-122.7-2-single",
+      "provision": "122.7(2)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Subsection 122.7(2) imposes no duty on the eligible individual; it is a deeming and computation provision that deems the individual to have paid an amount on account of tax payable (delivering a refundable benefit). Under rule-shape.md, computation and deeming provisions carry kind 'definition', not 'duty'.",
+      "anchor": "an eligible individual for a taxation year who files a return of income for the taxation year is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.7-2-family",
+      "provision": "122.7(2)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Subsection 122.7(2) imposes no duty on the eligible individual; it is a deeming and computation provision that deems the individual to have paid an amount on account of tax payable (delivering a refundable benefit). Under rule-shape.md, computation and deeming provisions carry kind 'definition', not 'duty'.",
+      "anchor": "an eligible individual for a taxation year who files a return of income for the taxation year is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.7-3a",
+      "provision": "122.7(3)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Subsection 122.7(3) imposes no duty on the eligible individual; it is a deeming and computation provision that deems the individual to have paid the disability supplement on account of tax payable. Under rule-shape.md, computation and deeming provisions carry kind 'definition', not 'duty'.",
+      "anchor": "An eligible individual for a taxation year who files a return of income for the taxation year and who may deduct an amount under subsection 118.3(1) in computing tax payable under this Part for the taxation year is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.7-3b",
+      "provision": "122.7(3)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "contestable",
+      "reason": "Encoded as duty with the eligible individual as actor, but s. 122.7(3) imposes no duty on the individual; it is a deeming/benefit-entitlement provision (ordinarily carried as definition with a deeming edge under docs/rule-shape.md).",
+      "anchor": "is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.7-3b",
+      "provision": "122.7(3)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "contestable",
+      "reason": "Paragraphs (b) and (c) of the description of D in s. 122.7(3) literally overlap where an individual has both an eligible dependant and an eligible spouse entitled to deduct under s. 118.3(1); neither branch expressly excludes the other, and conditions does not note this overlap.",
+      "anchor": "if the individual had an eligible spouse for the taxation year who was not entitled to deduct an amount under subsection 118.3(1) for the taxation year, or had an eligible dependant for the taxation year, 15%",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.7-3c",
+      "provision": "122.7(3)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "contestable",
+      "reason": "Same classification tension as CWB-122.7-3b: s. 122.7(3) creates a deemed payment on account of tax (benefit entitlement), not a duty imposed on the eligible individual.",
+      "anchor": "is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.7-5a",
+      "provision": "122.7(5)(a)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "contestable",
+      "reason": "The exception edge uses a prose target ('122.7(2) eligibility of both spouses', targetEncoded: false) instead of the encoded provision designation '122.7(2)' (targetEncoded: true), whereas docs/rule-shape.md reserves prose targets for provisions outside the slice.",
+      "anchor": "both those individuals would be, but for this subsection, eligible individuals for the purposes of subsection (2) in respect of the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.7-5b",
+      "provision": "122.7(5)(b)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "contestable",
+      "reason": "Same as CWB-122.7-5a: the exception edge uses a prose target ('122.7(2) eligibility of both spouses', targetEncoded: false) instead of the encoded provision designation '122.7(2)'.",
+      "anchor": "both those individuals would be, but for this subsection, eligible individuals for the purposes of subsection (2) in respect of the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.7-10a",
+      "provision": "122.7(10)(a)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "contestable",
+      "reason": "The exception edge uses a prose target ('eligible dependant status under subsections (2) and (3)', targetEncoded: false) instead of resolved edges targeting the encoded provisions '122.7(2)' and '122.7(3)'.",
+      "anchor": "For the purpose of applying subsections (2) and (3)",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.7-10b",
+      "provision": "122.7(10)(b)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "contestable",
+      "reason": "Same as CWB-122.7-10a: the exception edge uses a prose target ('eligible dependant status under subsections (2) and (3)', targetEncoded: false) instead of resolved edges targeting '122.7(2)' and '122.7(3)'.",
+      "anchor": "For the purpose of applying subsections (2) and (3)",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.72-1",
+      "provision": "122.72(1)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "contestable",
+      "reason": "Same classification tension as CWB-122.7-3b/3c: s. 122.72(1) creates a deemed advance payment on account of tax rather than imposing a duty on the individual.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.72-2",
+      "provision": "122.72(2)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "overrides is empty ([]), omitting both the application-gate edge to the gated provision (122.72(3)) and the explicit disregard trigger 'if absent subsection (3)' (compare CWB-122.72-6, which encodes 'in the absence of subsection (5)' as an exception edge).",
+      "anchor": "Subsection (3) applies in respect of an individual in relation to a particular month specified for a taxation year, and each subsequent month specified for the taxation year, if absent subsection (3)",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.72-3a",
+      "provision": "122.72(3)(a)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "contestable",
+      "reason": "Same classification tension as CWB-122.72-1: s. 122.72(3)(a) deems consolidated advance payments to have been paid in the particular specified month rather than imposing a duty on the individual.",
+      "anchor": "is deemed to have been paid by the individual on account of their tax payable under this Part for the taxation year during the particular specified month for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.72-3b",
+      "provision": "122.72(3)(b)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as saving, but under docs/rule-shape.md a saving preserves a right, power, or liability from another rule. Subsection 122.72(3)(b)'s operative effect is a deeming/cancellation rule deeming subsequent-month subsection (1) payments not to have been paid to prevent double counting; only its parenthetical 'except for the purpose of this subsection' is a carve-out, already carried as an exception edge. It should be definition.",
+      "anchor": "is deemed, except for the purpose of this subsection, not to have been paid to the extent that it is included in an amount deemed to have been paid by this subsection.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.72-5",
+      "provision": "122.72(5)",
+      "sitting": 2,
+      "field": "conditions",
+      "verdict": "contestable",
+      "reason": "Bilingual divergence (R. v. Daoust) in paragraph (a): EN requires that the individual dies 'in the taxation year before the first day of July', whereas FR omits 'au cours de l’année d’imposition' and literally also captures an individual who died in the preceding taxation year (e.g., after June 30 of the preceding year, where s. 122.7(12) preserved eligibility). The encoded condition adopts EN without noting this divergence.",
+      "anchor": "décède avant le premier jour du mois de juillet de l’année d’imposition",
+      "anchorLang": "fr"
+    },
+    {
+      "id": "CWB-122.72-7",
+      "provision": "122.72(7)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "wrong",
+      "reason": "The concluding sentence 'The advance is therefore recomputed on a single-individual basis.' overstates the statutory text. Section 122.72(7) directs applying s. 122.7 'on the basis that the particular individual had no eligible spouse for the preceding taxation year'; if the individual also had an eligible dependant, they remain on the family/eligible-dependant schedule under ss. 122.7(2) and (3), not a single-individual basis.",
+      "anchor": "as if section 122.7 applied to the particular individual for the preceding taxation year on the basis that the particular individual had no eligible spouse for the preceding taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "CWB-122.72-7",
+      "provision": "122.72(7)",
+      "sitting": 2,
+      "field": "overrides",
+      "verdict": "missing",
+      "reason": "overrides carries only a deeming edge (targetEncoded: false) and omits an override/application-gate edge targeting '122.72(1)' (targetEncoded: true), even though the rule is classified as applicationGate and its text expressly modifies how 'Subsection (1) is to be applied'.",
+      "anchor": "Subsection (1) is to be applied to a particular individual in relation to a month specified for a taxation year",
+      "anchorLang": "en"
+    }
+  ],
+  "bilingualNotes": [
+    {
+      "id": "CWB-D-ANI",
+      "status": "agree",
+      "note": "Both EN and FR separate the three excluded inclusion categories in paragraph (b) with a comma and repeated preposition ('in respect of' / 'au titre d’un gain').",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-COHAB",
+      "status": "agree",
+      "note": "FR shortens the defined term to 'conjoint visé' in s. 122.7(1) while cross-referencing s. 122.6 ('époux ou conjoint de fait visé'); substantive meaning agrees.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-DEI",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-EDEP",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-EIND",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-ESPOUSE",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-IIND",
+      "status": "diverge-escalate",
+      "note": "In paragraph (b), EN requires enrolment 'for a total of more than 13 weeks in the taxation year' (cumulative), whereas FR reads 'pendant une période de plus de treize semaines comprise dans l’année' (singular 'une période'). Under R. v. Daoust, tension exists between the narrower literal FR reading (single continuous period) and the parliamentary purpose reflected in EN ('a total of').",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-ROI",
+      "status": "agree",
+      "note": "Minor phrasing difference in the parenthetical exclusion (EN 'filed' vs FR 'qui est à produire'); substantive meaning agrees.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-WI",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-COHAB-1226",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-DEI-1186",
+      "status": "diverge-shared-meaning",
+      "note": "In paragraph (b), EN 'leading to a degree' is narrower than FR 'qui conduisent à un diplôme'; shared meaning under R. v. Daoust is the narrower EN 'degree' (which the rule encodes). In paragraph (c), FR 'fasse régulièrement la navette' corresponds to EN 'commuted'.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-QSTUD-1186",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-CHILD-252",
+      "status": "diverge-shared-meaning",
+      "note": "In paragraph (e), EN explicitly reads 'a spouse or common-law partner of a child of the taxpayer', whereas FR retains 'le conjoint d’un enfant du contribuable'; shared modern statutory meaning aligns with EN.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-D-PARENT-252",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-122.7-1.1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-122.7-1.2",
+      "status": "agree",
+      "note": "EN 'shall not fail to qualify as a parent ... solely because of the receipt' and FR 'demeure le père ou la mère ... même si une prestation d’assistance sociale est versée' agree in substance.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-122.7-1.3a",
+      "status": "agree",
+      "note": "EN 'the amount, if any, by which ... exceeds the lesser of' and FR 'l’excédent éventuel ... sur le moins élevé des montants suivants' agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-122.7-1.3b",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-122.7-2-single",
+      "status": "agree",
+      "note": "EN 'the amount, if any' / 'the lesser of $1,395 and 27% of the amount, if any, by which ... exceeds' and FR 'la somme positive' / '27 % de l’excédent ... jusqu’à concurrence de 1 395 $' agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-122.7-2-family",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-122.7-3a",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 1
+    },
+    {
+      "id": "CWB-122.7-3b",
+      "status": "agree",
+      "note": "EN and FR versions agree; FR 'somme positive' and 'excédent' confirm the zero floors.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-3c",
+      "status": "diverge-shared-meaning",
+      "note": "FR includes redundant 'et, le cas échéant,' before 'de son conjoint admissible' whereas EN omits 'if applicable'; shared meaning is identical because branch (c) requires an eligible spouse.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-5a",
+      "status": "agree",
+      "note": "Minor article difference (EN 'an eligible individual' vs FR 'le particulier admissible'); same exclusivity rule.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-5b",
+      "status": "agree",
+      "note": "Minor article difference (EN 'the eligible individual' vs FR 'un particulier admissible'); same exclusivity rule.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-10a",
+      "status": "diverge-shared-meaning",
+      "note": "FR drafting slip omits 'à charge' in 'l’enfant est réputé n’être une personne admissible que du particulier suivant'; shared meaning is 'eligible dependant' / 'personne à charge admissible' per EN and the opening clause of FR s. 122.7(10).",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-10b",
+      "status": "diverge-shared-meaning",
+      "note": "Same FR drafting slip in the chapeau of s. 122.7(10) omitting 'à charge'; shared meaning is 'eligible dependant'.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-11a",
+      "status": "agree",
+      "note": "EN 'is deemed to be a reference to' and FR 'vaut mention de' agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-11b",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-12a",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-12b",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-12c",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.7-12d",
+      "status": "agree",
+      "note": "EN 'a legal representative' and FR 'le représentant légal' agree in substance.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.71",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.72-1",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.72-2",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.72-3a",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.72-3b",
+      "status": "diverge-shared-meaning",
+      "note": "EN refers to 'the eligible individual' while FR refers to 'le particulier'; shared meaning is the individual deemed to have paid under s. 122.72(1).",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.72-4",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.72-5",
+      "status": "diverge-escalate",
+      "note": "In paragraph (a), EN disqualifies an individual who 'dies in the taxation year before the first day of July', whereas FR ('décède avant le premier jour du mois de juillet de l’année d’imposition') omits 'au cours de l’année d’imposition' and literally also disqualifies an individual who died in the preceding taxation year (after June 30, covered by s. 122.7(12)). Escalated under R. v. Daoust.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.72-6",
+      "status": "agree",
+      "note": "EN 'would be deemed' and FR 'est réputé' under 'in the absence of subsection (5)' / 'en l’absence du paragraphe (5)' agree.",
+      "sitting": 2
+    },
+    {
+      "id": "CWB-122.72-7",
+      "status": "agree",
+      "note": "EN and FR versions agree.",
+      "sitting": 2
+    }
+  ],
+  "escalations": [
+    "CWB-D-IIND: Bilingual divergence in s. 122.7(1) definition of 'ineligible individual' paragraph (b) — Reading A (EN: 'for a total of more than 13 weeks in the taxation year') aggregates non-consecutive periods of full-time enrolment in the year; Reading B (FR: 'pendant une période de plus de treize semaines comprise dans l’année') refers to a singular period of more than 13 weeks. Under R. v. Daoust, adjudicate whether the narrower literal FR reading yields to the cumulative EN reading on purposive analysis.",
+    "CWB-122.7-3b / CWB-122.7-3c: Statutory overlap in description of D in s. 122.7(3) where an individual has both an eligible dependant and an eligible spouse entitled to deduct under s. 118.3(1) — both paragraph (b) (15% phase-out) and paragraph (c) (7.5% phase-out) are literally satisfied without an express priority rule.",
+    "CWB-122.72-5: Bilingual divergence in s. 122.72(5)(a) under R. v. Daoust — EN ('dies in the taxation year before the first day of July') applies only to deaths in the current taxation year, whereas FR ('décède avant le premier jour du mois de juillet de l’année d’imposition') also captures deaths in the preceding taxation year (e.g., after June 30 of the preceding year, where s. 122.7(12) preserved eligibility for that year)."
+  ],
+  "rules": [
+    {
+      "id": "CWB-D-ANI",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "Paragraph (b) of the definition of adjusted net income excludes three distinct categories of inclusions (separated by a comma and a second 'in respect of' in EN, and by a comma and repeated 'au titre d’un gain' in FR): (1) amounts under paragraph 56(1)(q.1) or subsection 56(6), (2) amounts in respect of a section 79 disposition gain, and (3) amounts in respect of a subsection 40(3.21) gain. Dropping the comma and the second 'in respect of' fuses them into a single narrowed category ('under paragraph 56(1)(q.1) or subsection 56(6) in respect of a gain...'), distorting the exclusion.",
+          "anchor": "no amount were included under paragraph 56(1)(q.1) or subsection 56(6), in respect of any gain from a disposition of property to which section 79 applies or in respect of a gain described in subsection 40(3.21);",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "The second condition collapses three separate excluded inclusion categories in paragraph (b) into one narrowed condition ('inclusions under paragraph 56(1)(q.1) or subsection 56(6) in respect of a section 79 disposition gain or a subsection 40(3.21) gain'), whereas paragraph 56(1)(q.1)/subsection 56(6) inclusions, section 79 gains, and subsection 40(3.21) gains are three independent exclusions.",
+          "anchor": "no amount were included under paragraph 56(1)(q.1) or subsection 56(6), in respect of any gain from a disposition of property to which section 79 applies or in respect of a gain described in subsection 40(3.21);",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-COHAB",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-DEI",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-EDEP",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-EIND",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-ESPOUSE",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-IIND",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "bilingual": "diverge-escalate",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Branch (b) exhibits a bilingual divergence under R. v. Daoust: EN says 'for a total of more than 13 weeks in the taxation year' (cumulative weeks across the year), whereas FR says 'pendant une période de plus de treize semaines comprise dans l’année' (singular 'une période', potentially a single continuous period). The encoded condition adopts the broader EN cumulative reading without flagging the narrower FR wording.",
+          "anchor": "pendant une période de plus de treize semaines comprise dans l’année",
+          "anchorLang": "fr"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-ROI",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-WI",
+      "provision": "122.7(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-COHAB-1226",
+      "provision": "122.6",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-DEI-1186",
+      "provision": "118.6(1)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-QSTUD-1186",
+      "provision": "118.6(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-CHILD-252",
+      "provision": "252(1)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-D-PARENT-252",
+      "provision": "252(2)(a)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-1.1",
+      "provision": "122.7(1.1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-1.2",
+      "provision": "122.7(1.2)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-1.3a",
+      "provision": "122.7(1.3)(a)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-1.3b",
+      "provision": "122.7(1.3)(b)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-2-single",
+      "provision": "122.7(2)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Subsection 122.7(2) imposes no duty on the eligible individual; it is a deeming and computation provision that deems the individual to have paid an amount on account of tax payable (delivering a refundable benefit). Under rule-shape.md, computation and deeming provisions carry kind 'definition', not 'duty'.",
+          "anchor": "an eligible individual for a taxation year who files a return of income for the taxation year is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-2-family",
+      "provision": "122.7(2)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Subsection 122.7(2) imposes no duty on the eligible individual; it is a deeming and computation provision that deems the individual to have paid an amount on account of tax payable (delivering a refundable benefit). Under rule-shape.md, computation and deeming provisions carry kind 'definition', not 'duty'.",
+          "anchor": "an eligible individual for a taxation year who files a return of income for the taxation year is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-3a",
+      "provision": "122.7(3)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Subsection 122.7(3) imposes no duty on the eligible individual; it is a deeming and computation provision that deems the individual to have paid the disability supplement on account of tax payable. Under rule-shape.md, computation and deeming provisions carry kind 'definition', not 'duty'.",
+          "anchor": "An eligible individual for a taxation year who files a return of income for the taxation year and who may deduct an amount under subsection 118.3(1) in computing tax payable under this Part for the taxation year is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-3b",
+      "provision": "122.7(3)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Encoded as duty with the eligible individual as actor, but s. 122.7(3) imposes no duty on the individual; it is a deeming/benefit-entitlement provision (ordinarily carried as definition with a deeming edge under docs/rule-shape.md).",
+          "anchor": "is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Paragraphs (b) and (c) of the description of D in s. 122.7(3) literally overlap where an individual has both an eligible dependant and an eligible spouse entitled to deduct under s. 118.3(1); neither branch expressly excludes the other, and conditions does not note this overlap.",
+          "anchor": "if the individual had an eligible spouse for the taxation year who was not entitled to deduct an amount under subsection 118.3(1) for the taxation year, or had an eligible dependant for the taxation year, 15%",
+          "anchorLang": "en"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-3c",
+      "provision": "122.7(3)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Same classification tension as CWB-122.7-3b: s. 122.7(3) creates a deemed payment on account of tax (benefit entitlement), not a duty imposed on the eligible individual.",
+          "anchor": "is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount equal to the amount, if any, determined by the formula",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-5a",
+      "provision": "122.7(5)(a)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "The exception edge uses a prose target ('122.7(2) eligibility of both spouses', targetEncoded: false) instead of the encoded provision designation '122.7(2)' (targetEncoded: true), whereas docs/rule-shape.md reserves prose targets for provisions outside the slice.",
+          "anchor": "both those individuals would be, but for this subsection, eligible individuals for the purposes of subsection (2) in respect of the taxation year",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-5b",
+      "provision": "122.7(5)(b)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Same as CWB-122.7-5a: the exception edge uses a prose target ('122.7(2) eligibility of both spouses', targetEncoded: false) instead of the encoded provision designation '122.7(2)'.",
+          "anchor": "both those individuals would be, but for this subsection, eligible individuals for the purposes of subsection (2) in respect of the taxation year",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-10a",
+      "provision": "122.7(10)(a)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "The exception edge uses a prose target ('eligible dependant status under subsections (2) and (3)', targetEncoded: false) instead of resolved edges targeting the encoded provisions '122.7(2)' and '122.7(3)'.",
+          "anchor": "For the purpose of applying subsections (2) and (3)",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-10b",
+      "provision": "122.7(10)(b)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Same as CWB-122.7-10a: the exception edge uses a prose target ('eligible dependant status under subsections (2) and (3)', targetEncoded: false) instead of resolved edges targeting '122.7(2)' and '122.7(3)'.",
+          "anchor": "For the purpose of applying subsections (2) and (3)",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-11a",
+      "provision": "122.7(11)(a)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-11b",
+      "provision": "122.7(11)(b)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-12a",
+      "provision": "122.7(12)(a)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-12b",
+      "provision": "122.7(12)(b)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-12c",
+      "provision": "122.7(12)(c)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.7-12d",
+      "provision": "122.7(12)(d)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.71",
+      "provision": "122.71",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.72-1",
+      "provision": "122.72(1)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Same classification tension as CWB-122.7-3b/3c: s. 122.72(1) creates a deemed advance payment on account of tax rather than imposing a duty on the individual.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.72-2",
+      "provision": "122.72(2)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "overrides is empty ([]), omitting both the application-gate edge to the gated provision (122.72(3)) and the explicit disregard trigger 'if absent subsection (3)' (compare CWB-122.72-6, which encodes 'in the absence of subsection (5)' as an exception edge).",
+          "anchor": "Subsection (3) applies in respect of an individual in relation to a particular month specified for a taxation year, and each subsequent month specified for the taxation year, if absent subsection (3)",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.72-3a",
+      "provision": "122.72(3)(a)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Same classification tension as CWB-122.72-1: s. 122.72(3)(a) deems consolidated advance payments to have been paid in the particular specified month rather than imposing a duty on the individual.",
+          "anchor": "is deemed to have been paid by the individual on account of their tax payable under this Part for the taxation year during the particular specified month for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.72-3b",
+      "provision": "122.72(3)(b)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as saving, but under docs/rule-shape.md a saving preserves a right, power, or liability from another rule. Subsection 122.72(3)(b)'s operative effect is a deeming/cancellation rule deeming subsequent-month subsection (1) payments not to have been paid to prevent double counting; only its parenthetical 'except for the purpose of this subsection' is a carve-out, already carried as an exception edge. It should be definition.",
+          "anchor": "is deemed, except for the purpose of this subsection, not to have been paid to the extent that it is included in an amount deemed to have been paid by this subsection.",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.72-4",
+      "provision": "122.72(4)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.72-5",
+      "provision": "122.72(5)",
+      "sitting": 2,
+      "bilingual": "diverge-escalate",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Bilingual divergence (R. v. Daoust) in paragraph (a): EN requires that the individual dies 'in the taxation year before the first day of July', whereas FR omits 'au cours de l’année d’imposition' and literally also captures an individual who died in the preceding taxation year (e.g., after June 30 of the preceding year, where s. 122.7(12) preserved eligibility). The encoded condition adopts EN without noting this divergence.",
+          "anchor": "décède avant le premier jour du mois de juillet de l’année d’imposition",
+          "anchorLang": "fr"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.72-6",
+      "provision": "122.72(6)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "CWB-122.72-7",
+      "provision": "122.72(7)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The concluding sentence 'The advance is therefore recomputed on a single-individual basis.' overstates the statutory text. Section 122.72(7) directs applying s. 122.7 'on the basis that the particular individual had no eligible spouse for the preceding taxation year'; if the individual also had an eligible dependant, they remain on the family/eligible-dependant schedule under ss. 122.7(2) and (3), not a single-individual basis.",
+          "anchor": "as if section 122.7 applied to the particular individual for the preceding taxation year on the basis that the particular individual had no eligible spouse for the preceding taxation year",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "overrides carries only a deeming edge (targetEncoded: false) and omits an override/application-gate edge targeting '122.72(1)' (targetEncoded: true), even though the rule is classified as applicationGate and its text expressly modifies how 'Subsection (1) is to be applied'.",
+          "anchor": "Subsection (1) is to be applied to a particular individual in relation to a month specified for a taxation year",
+          "anchorLang": "en"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    }
+  ]
+}
