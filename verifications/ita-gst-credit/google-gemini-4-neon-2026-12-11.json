@@ -1,0 +1,2396 @@
+{
+  "block": "ita-gst-credit",
+  "act": "Income Tax Act (I-3.3)",
+  "date": "2026-12-11",
+  "layer": "cross-family-judge",
+  "layerNote": "True cross-family judge run: holder jfparent drafted with Anthropic Claude; this independent blind bilingual run is Google Gemini (google/gemini-4-neon, contributed run, djennings016).",
+  "who": "lawyer agent, two independent blind bilingual (EN/FR) sittings (rules 1-25 and 26-51), Google Gemini (google/gemini-4-neon; contributed run, djennings016)",
+  "sourceVersion": "Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (lims:pit-date 2026-06-18, lims:current-date 2026-10-29), English and French",
+  "layer0_2": {
+    "blockChecker": "I-3.3 GST/HST credit block: 51 rules, 40 override edges, 188 definition links, rendered GstHstCredit.lean; all quote, override-words, section, defLink and formula checks pass",
+    "comparators": "25 formula rules, 0 EN flags, 30 FR C1 formatting flags (spaced thousands / FR phrase table)",
+    "kernel": "lake build CaLaw and GstHstCredit.lean clean"
+  },
+  "summary": {
+    "rulesJudged": 51,
+    "fieldsJudged": 408,
+    "rulesAllOk": 27,
+    "anchorFailures": 0,
+    "tally": {
+      "ok": 360,
+      "wrong": 20,
+      "missing": 13,
+      "contestable": 15
+    },
+    "byField": {
+      "kind": {
+        "ok": 31,
+        "wrong": 20,
+        "missing": 0,
+        "contestable": 0
+      },
+      "actor": {
+        "ok": 51,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "statement": {
+        "ok": 48,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 3
+      },
+      "conditions": {
+        "ok": 51,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "amounts": {
+        "ok": 51,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "formula": {
+        "ok": 39,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 12
+      },
+      "overrides": {
+        "ok": 51,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "defLinks": {
+        "ok": 38,
+        "wrong": 0,
+        "missing": 13,
+        "contestable": 0
+      }
+    },
+    "bilingual": {
+      "agree": 44,
+      "diverge-shared-meaning": 7
+    },
+    "escalationsCount": 3
+  },
+  "notChecked": [
+    "Case law and CRA administrative guidance on GST/HST credit eligibility, shared custody, and advance-payment consolidation",
+    "Annual s. 117.1 indexation adjustments to base statutory dollar amounts",
+    "Provisions outside the closure: s. 122.6 (outside the two encoded definitions), s. 252(2)(a), s. 117.1, s. 150, s. 164",
+    "Versions after the pinned Justice Canada XML date (lims:pit-date 2026-06-18, lims:current-date 2026-10-29)"
+  ],
+  "nonOkFindings": [
+    {
+      "id": "ITA-122.5-1-AI",
+      "provision": "122.5(1)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The typed formula takes inputs `inc` and `incQR` (the individual's and qualified relation's incomes for the taxation year), but `defLinks` omits `ITA-122.5-6.2` (which deems a non-resident or part-year resident's income for the purpose of section 122.5) and `ITA-122.5-7` (which includes pre-bankruptcy income in an individual's income for the purpose of section 122.5).",
+      "anchor": "means the total of the individual’s income for the taxation year and the income for the taxation year of the individual’s qualified relation, if any, in relation to the specified month",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3-single",
+      "provision": "122.5(3)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3) imposes no obligation on anyone; it is a deeming and computation provision deeming an eligible individual who files a return to have paid an amount on account of Part I tax. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3-couple",
+      "provision": "122.5(3)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3) imposes no obligation on anyone; it is a deeming and computation provision deeming an eligible individual who files a return to have paid an amount on account of Part I tax. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3-parent",
+      "provision": "122.5(3)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3) imposes no obligation on anyone; it is a deeming and computation provision deeming an eligible individual who files a return to have paid an amount on account of Part I tax. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.001-single",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.001) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.001-single",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.001) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formulaA − B − C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.001-single",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-single`).",
+      "anchor": "the total amount that the eligible individual is deemed to have paid under subsection (3) on account of their tax payable for the specified months of July 2019, October 2019, January 2020 and April 2020.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.001-couple",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.001) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.001-couple",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.001) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formulaA − B − C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.001-couple",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-couple`).",
+      "anchor": "the total amount that the eligible individual is deemed to have paid under subsection (3) on account of their tax payable for the specified months of July 2019, October 2019, January 2020 and April 2020.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.001-parent",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.001) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.001-parent",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.001) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formulaA − B − C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.001-parent",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-parent`).",
+      "anchor": "the total amount that the eligible individual is deemed to have paid under subsection (3) on account of their tax payable for the specified months of July 2019, October 2019, January 2020 and April 2020.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.002-single",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.002) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.002-single",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.002) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formula0.25 × (A – B) – C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.002-single",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-single`).",
+      "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.002-couple",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.002) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.002-couple",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.002) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formula0.25 × (A – B) – C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.002-couple",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-couple`).",
+      "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.002-parent",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.002) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.002-parent",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.002) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formula0.25 × (A – B) – C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.002-parent",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-parent`).",
+      "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.003-single",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.003) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.003-single",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.003) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.003-single",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-single`).",
+      "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.003-couple",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.003) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.003-couple",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.003) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.003-couple",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-couple`).",
+      "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.003-parent",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.003) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.003-parent",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.003) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.003-parent",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-parent`).",
+      "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.004-single",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.004) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.004-single",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.004) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.004-single",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-single`).",
+      "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.004-couple",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.004) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.004-couple",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.004) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.004-couple",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-couple`).",
+      "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.004-parent",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.004) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.004-parent",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "field": "formula",
+      "verdict": "contestable",
+      "reason": "Subsection 122.5(3.004) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+      "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.004-parent",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "field": "defLinks",
+      "verdict": "missing",
+      "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-parent`).",
+      "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.005-single",
+      "provision": "122.5(3.005)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Subsection 122.5(3.005) imposes no duty on the eligible individual; it is a deeming and computation rule that deems a payment on account of tax. Under docs/rule-shape.md, computation and deeming provisions are carried as kind 'definition' (not 'duty').",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.005-couple",
+      "provision": "122.5(3.005)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Subsection 122.5(3.005) imposes no duty on the eligible individual; it is a deeming and computation rule that deems a payment on account of tax. Under docs/rule-shape.md, computation and deeming provisions are carried as kind 'definition' (not 'duty').",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.005-parent",
+      "provision": "122.5(3.005)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Subsection 122.5(3.005) imposes no duty on the eligible individual; it is a deeming and computation rule that deems a payment on account of tax. Under docs/rule-shape.md, computation and deeming provisions are carried as kind 'definition' (not 'duty').",
+      "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.01",
+      "provision": "122.5(3.01)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "The statement repeats the literal statutory text defining A and B as 'the amount determined by the formula in subsection 122.5(3)' without flagging the text-versus-purpose conflict: the formula in s. 122.5(3) is literally 'A - B' (the annual amount), while the 1/4 multiplier sits outside the formula; reading A and B literally would yield four times the quarterly credit, whereas the purposive reading treats A and B as the quarterly deemed payment (1/4 of A - B).",
+      "anchor": "the amount determined by the formula in subsection (3), calculated without reference to this subsection",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.06",
+      "provision": "122.5(3.06)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "The statement repeats the literal statutory text defining A and B as 'the amount determined by the formula in subsection 122.5(3.005)' without flagging the text-versus-purpose conflict: the formula in s. 122.5(3.005) is literally 'A − B' (the annual amount), while the 1/4 multiplier sits outside the formula; reading A and B literally would yield four times the quarterly credit, whereas the purposive reading treats A and B as the quarterly deemed payment (1/4 of A − B).",
+      "anchor": "the amount determined by the formula in subsection (3.005), calculated without reference to this subsection",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.1",
+      "provision": "122.5(3.1)",
+      "sitting": 2,
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "As the statement transparently notes, both the English ('that subsection') and French ('ce paragraphe') texts literally refer back to subsection (3.2), creating a circular test against the consolidated amount rather than the underlying monthly amounts under subsections (3) and (3.005). This is a genuine text-versus-purpose conflict requiring Layer 6 adjudication.",
+      "anchor": "the amount deemed by that subsection to have been paid by the eligible individual during the particular month specified for the taxation year is less than $50",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-3.2A",
+      "provision": "122.5(3.2)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Subsection 122.5(3.2) imposes no duty on the eligible individual; it deems the consolidated total of monthly payments to have been paid in the particular specified month. Under docs/rule-shape.md, deeming rules are carried as kind 'definition' (not 'duty').",
+      "anchor": "is deemed to have been paid by the eligible individual on account of their tax payable under this Part for the taxation year during the particular specified month for the taxation year",
+      "anchorLang": "en"
+    },
+    {
+      "id": "ITA-122.5-5",
+      "provision": "122.5(5)",
+      "sitting": 2,
+      "field": "kind",
+      "verdict": "wrong",
+      "reason": "Subsection 122.5(5) is not an application gate fixing when another rule applies; it narrows the definition of 'eligible individual' in s. 122.5(1) to one spouse/partner per couple and authorizes Ministerial designation. It should be kind 'definition' (matching s. 122.5(6)(c)) rather than 'applicationGate'.",
+      "anchor": "only the individual that the Minister designates is the eligible individual in relation to the specified month",
+      "anchorLang": "en"
+    }
+  ],
+  "bilingualNotes": [
+    {
+      "id": "ITA-252-1-CHILD",
+      "status": "diverge-shared-meaning",
+      "sitting": 1,
+      "note": "EN para (e) reads 'a spouse or common-law partner of a child of the taxpayer', while FR para e) reads 'le conjoint d’un enfant du contribuable' (contrast FR para c) 'époux ou conjoint de fait'). Under R. v. Daoust, the shared meaning in context covers both spouse and common-law partner of the taxpayer's child."
+    },
+    {
+      "id": "ITA-122.5-3-single",
+      "status": "diverge-shared-meaning",
+      "sitting": 1,
+      "note": "EN says 'an amount equal to ¼ of the amount, if any, determined by the formula A - B' (explicit zero floor), whereas FR says 'un montant égal au quart du montant obtenu par la formule suivante : A - B' (omitting 'éventuel'). Under R. v. Daoust, the shared meaning is the narrower EN floored reading (encoded via `excess`)."
+    },
+    {
+      "id": "ITA-122.5-3-couple",
+      "status": "diverge-shared-meaning",
+      "sitting": 1,
+      "note": "Same EN/FR divergence on 'if any' in s. 122.5(3); shared meaning is the EN zero-floored reading."
+    },
+    {
+      "id": "ITA-122.5-3-parent",
+      "status": "diverge-shared-meaning",
+      "sitting": 1,
+      "note": "Same EN/FR divergence on 'if any' in s. 122.5(3); shared meaning is the EN zero-floored reading."
+    },
+    {
+      "id": "ITA-122.5-3.005-single",
+      "status": "diverge-shared-meaning",
+      "sitting": 2,
+      "note": "EN explicitly floors the outer formula at zero ('the amount, if any, determined by the formula A − B'), whereas FR omits 'éventuel' on the outer formula ('au quart du montant obtenu par la formule suivante : A − B'). Shared meaning is the non-negative floored amount encoded via outer excess."
+    },
+    {
+      "id": "ITA-122.5-3.005-couple",
+      "status": "diverge-shared-meaning",
+      "sitting": 2,
+      "note": "Same EN/FR outer-floor divergence as ITA-122.5-3.005-single."
+    },
+    {
+      "id": "ITA-122.5-3.005-parent",
+      "status": "diverge-shared-meaning",
+      "sitting": 2,
+      "note": "Same EN/FR outer-floor divergence as ITA-122.5-3.005-single."
+    }
+  ],
+  "escalations": [
+    "ITA-122.5-3.001 / 3.002 / 3.003 / 3.004 (single/couple/parent, formula): Literal unfloored `sub` (omitting 'if any' in EN and 'éventuel' in FR) vs contextual zero-floored `excess` (a taxpayer cannot be deemed to have paid a negative amount under an 'additional deemed payment' provision).",
+    "ITA-122.5-3.01 & ITA-122.5-3.06 (statement): Text-versus-purpose conflict in shared-custody formulas — literal reference to 'the formula in subsection (3) [or (3.005)]' points to annual 'A - B' rather than quarterly 1/4 × (A - B), a 4x difference.",
+    "ITA-122.5-3.1 (statement): Circular literal back-reference ('that subsection' / 'ce paragraphe') to subsection (3.2) vs purposive reference to underlying monthly payments under ss. 122.5(3) and (3.005)."
+  ],
+  "rules": [
+    {
+      "id": "ITA-122.5-1-AI",
+      "provision": "122.5(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The typed formula takes inputs `inc` and `incQR` (the individual's and qualified relation's incomes for the taxation year), but `defLinks` omits `ITA-122.5-6.2` (which deems a non-resident or part-year resident's income for the purpose of section 122.5) and `ITA-122.5-7` (which includes pre-bankruptcy income in an individual's income for the purpose of section 122.5).",
+          "anchor": "means the total of the individual’s income for the taxation year and the income for the taxation year of the individual’s qualified relation, if any, in relation to the specified month",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-1-COHAB",
+      "provision": "122.5(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-1-EI",
+      "provision": "122.5(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-1-QD",
+      "provision": "122.5(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-1-QR",
+      "provision": "122.5(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-1-ROI",
+      "provision": "122.5(1)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.6-COHAB",
+      "provision": "122.6",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.6-SCP",
+      "provision": "122.6",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-252-1-CHILD",
+      "provision": "252(1)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-2",
+      "provision": "122.5(2)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3-single",
+      "provision": "122.5(3)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3) imposes no obligation on anyone; it is a deeming and computation provision deeming an eligible individual who files a return to have paid an amount on account of Part I tax. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3-couple",
+      "provision": "122.5(3)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3) imposes no obligation on anyone; it is a deeming and computation provision deeming an eligible individual who files a return to have paid an amount on account of Part I tax. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3-parent",
+      "provision": "122.5(3)",
+      "sitting": 1,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3) imposes no obligation on anyone; it is a deeming and computation provision deeming an eligible individual who files a return to have paid an amount on account of Part I tax. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.001-single",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.001) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.001) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formulaA − B − C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-single`).",
+          "anchor": "the total amount that the eligible individual is deemed to have paid under subsection (3) on account of their tax payable for the specified months of July 2019, October 2019, January 2020 and April 2020.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.001-couple",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.001) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.001) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formulaA − B − C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-couple`).",
+          "anchor": "the total amount that the eligible individual is deemed to have paid under subsection (3) on account of their tax payable for the specified months of July 2019, October 2019, January 2020 and April 2020.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.001-parent",
+      "provision": "122.5(3.001)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.001) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.001) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formulaA − B − C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-parent`).",
+          "anchor": "the total amount that the eligible individual is deemed to have paid under subsection (3) on account of their tax payable for the specified months of July 2019, October 2019, January 2020 and April 2020.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.002-single",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.002) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.002) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formula0.25 × (A – B) – C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-single`).",
+          "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.002-couple",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.002) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.002) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formula0.25 × (A – B) – C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-couple`).",
+          "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.002-parent",
+      "provision": "122.5(3.002)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.002) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.002) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formula0.25 × (A – B) – C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-parent`).",
+          "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.003-single",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.003) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.003) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-single`).",
+          "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.003-couple",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.003) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.003) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-couple`).",
+          "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.003-parent",
+      "provision": "122.5(3.003)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.003) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.003) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-parent`).",
+          "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.004-single",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.004) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.004) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-single`).",
+          "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.004-couple",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.004) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.004) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-couple`).",
+          "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.004-parent",
+      "provision": "122.5(3.004)",
+      "sitting": 1,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Encoded as `duty` on the eligible individual, but subsection 122.5(3.004) imposes no obligation on anyone; it is a deeming and computation provision. Under docs/rule-shape.md, computation provisions and deeming rules are carried as `definition`.",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "contestable",
+          "reason": "Subsection 122.5(3.004) omits the words 'if any' that appear in subsections (3) and (3.005), and the formula uses unfloored `sub` operations, yielding negative deemed payments when prior3 exceeds the base. Whether the deemed payment is implicitly floored at zero is a genuine text-versus-context question.",
+          "anchor": "an amount determined by the formula0.25 × (A − B) − C",
+          "anchorLang": "en"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "The formula input `prior3` (variable C) is the amount deemed to have been paid under subsection 122.5(3), yet `defLinks` omits any link to the encoded subsection 122.5(3) rule (`ITA-122.5-3-parent`).",
+          "anchor": "the amount that the eligible individual is deemed to have paid under subsection (3) during the specified month on account of their tax payable for the taxation year.",
+          "anchorLang": "en"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.005-single",
+      "provision": "122.5(3.005)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Subsection 122.5(3.005) imposes no duty on the eligible individual; it is a deeming and computation rule that deems a payment on account of tax. Under docs/rule-shape.md, computation and deeming provisions are carried as kind 'definition' (not 'duty').",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.005-couple",
+      "provision": "122.5(3.005)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Subsection 122.5(3.005) imposes no duty on the eligible individual; it is a deeming and computation rule that deems a payment on account of tax. Under docs/rule-shape.md, computation and deeming provisions are carried as kind 'definition' (not 'duty').",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.005-parent",
+      "provision": "122.5(3.005)",
+      "sitting": 2,
+      "bilingual": "diverge-shared-meaning",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Subsection 122.5(3.005) imposes no duty on the eligible individual; it is a deeming and computation rule that deems a payment on account of tax. Under docs/rule-shape.md, computation and deeming provisions are carried as kind 'definition' (not 'duty').",
+          "anchor": "is deemed to have paid during the specified month on account of their tax payable under this Part for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.01",
+      "provision": "122.5(3.01)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "The statement repeats the literal statutory text defining A and B as 'the amount determined by the formula in subsection 122.5(3)' without flagging the text-versus-purpose conflict: the formula in s. 122.5(3) is literally 'A - B' (the annual amount), while the 1/4 multiplier sits outside the formula; reading A and B literally would yield four times the quarterly credit, whereas the purposive reading treats A and B as the quarterly deemed payment (1/4 of A - B).",
+          "anchor": "the amount determined by the formula in subsection (3), calculated without reference to this subsection",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.02",
+      "provision": "122.5(3.02)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.03",
+      "provision": "122.5(3.03)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.04",
+      "provision": "122.5(3.04)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.05",
+      "provision": "122.5(3.05)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.06",
+      "provision": "122.5(3.06)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "The statement repeats the literal statutory text defining A and B as 'the amount determined by the formula in subsection 122.5(3.005)' without flagging the text-versus-purpose conflict: the formula in s. 122.5(3.005) is literally 'A − B' (the annual amount), while the 1/4 multiplier sits outside the formula; reading A and B literally would yield four times the quarterly credit, whereas the purposive reading treats A and B as the quarterly deemed payment (1/4 of A − B).",
+          "anchor": "the amount determined by the formula in subsection (3.005), calculated without reference to this subsection",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.1",
+      "provision": "122.5(3.1)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "As the statement transparently notes, both the English ('that subsection') and French ('ce paragraphe') texts literally refer back to subsection (3.2), creating a circular test against the consolidated amount rather than the underlying monthly amounts under subsections (3) and (3.005). This is a genuine text-versus-purpose conflict requiring Layer 6 adjudication.",
+          "anchor": "the amount deemed by that subsection to have been paid by the eligible individual during the particular month specified for the taxation year is less than $50",
+          "anchorLang": "en"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.2A",
+      "provision": "122.5(3.2)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Subsection 122.5(3.2) imposes no duty on the eligible individual; it deems the consolidated total of monthly payments to have been paid in the particular specified month. Under docs/rule-shape.md, deeming rules are carried as kind 'definition' (not 'duty').",
+          "anchor": "is deemed to have been paid by the eligible individual on account of their tax payable under this Part for the taxation year during the particular specified month for the taxation year",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-3.2B",
+      "provision": "122.5(3.2)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-4",
+      "provision": "122.5(4)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-4.1",
+      "provision": "122.5(4.1)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-4.2",
+      "provision": "122.5(4.2)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-4.3",
+      "provision": "122.5(4.3)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-4.4",
+      "provision": "122.5(4.4)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-4.5",
+      "provision": "122.5(4.5)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-4.6",
+      "provision": "122.5(4.6)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-5",
+      "provision": "122.5(5)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Subsection 122.5(5) is not an application gate fixing when another rule applies; it narrows the definition of 'eligible individual' in s. 122.5(1) to one spouse/partner per couple and authorizes Ministerial designation. It should be kind 'definition' (matching s. 122.5(6)(c)) rather than 'applicationGate'.",
+          "anchor": "only the individual that the Minister designates is the eligible individual in relation to the specified month",
+          "anchorLang": "en"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-6a",
+      "provision": "122.5(6)(a)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-6b",
+      "provision": "122.5(6)(b)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-6c",
+      "provision": "122.5(6)(c)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-6.1",
+      "provision": "122.5(6.1)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-6.2",
+      "provision": "122.5(6.2)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "id": "ITA-122.5-7",
+      "provision": "122.5(7)",
+      "sitting": 2,
+      "bilingual": "agree",
+      "fields": {
+        "kind": {
+          "verdict": "ok"
+        },
+        "actor": {
+          "verdict": "ok"
+        },
+        "statement": {
+          "verdict": "ok"
+        },
+        "conditions": {
+          "verdict": "ok"
+        },
+        "amounts": {
+          "verdict": "ok"
+        },
+        "formula": {
+          "verdict": "ok"
+        },
+        "overrides": {
+          "verdict": "ok"
+        },
+        "defLinks": {
+          "verdict": "ok"
+        }
+      }
+    }
+  ]
+}

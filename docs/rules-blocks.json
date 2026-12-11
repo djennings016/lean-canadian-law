@@ -305,6 +305,21 @@
             "provisions outside the closure",
             "versions after the pinned date"
           ]
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "lawyer agent, two independent blind bilingual (EN/FR) sittings (rules 1-25 and 26-51), Google Gemini (google/gemini-4-neon; contributed run, djennings016)",
+          "date": "2026-12-11",
+          "sourceVersion": "Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (lims:pit-date 2026-06-18, lims:current-date 2026-10-29), English and French",
+          "scope": "51 of 51 rules, 408 of 408 fields (kind, actor, statement, conditions, amounts, formula, overrides, defLinks), full EN and FR bilingual pass (R. v. Daoust), each non-ok verdict mechanically verified as a contiguous verbatim substring of the official EN/FR XML packet (0 anchor failures)",
+          "found": "27 of 51 rules right on all 8 fields (360 ok, 20 wrong, 13 missing, 15 contestable of 408 fields; 0 anchor failures; 0 actor/conditions/amounts/overrides findings). Wrong (20): kind x20 — 18 deemed-payment computation rules (ss. 122.5(3), (3.001)-(3.005) single/couple/parent) and ITA-122.5-3.2A encoded as 'duty' instead of 'definition', plus ITA-122.5-5 encoded as 'applicationGate' instead of 'definition'. Missing (13): defLinks x13 — ITA-122.5-1-AI omits ITA-122.5-6.2 and ITA-122.5-7; all 12 top-up rules (ss. 122.5(3.001)-(3.004) single/couple/parent) omit defLinks to ITA-122.5-3-* for formula input prior3 (variable C). Contestable (15): formula x12 on unfloored sub in ss. 122.5(3.001)-(3.004) (escalated: literal omission of 'if any' vs contextual zero floor); statement x3 on text-vs-purpose conflicts (ITA-122.5-3.01 & ITA-122.5-3.06 literal annual-vs-quarterly shared-custody reference; ITA-122.5-3.1 circular 'that subsection' back-reference to s. 122.5(3.2)). Bilingual pass (51/51): 44 agree, 7 diverge-shared-meaning (ITA-252-1-CHILD, ss. 122.5(3) & (3.005) EN 'if any' vs FR omitting 'éventuel'), 0 diverge-escalate; 3 text-vs-purpose escalations. No Lean files or rule encodings were modified by this run.",
+          "artifact": "verifications/ita-gst-credit/google-gemini-4-neon-2026-12-11.md and verifications/ita-gst-credit/google-gemini-4-neon-2026-12-11.json",
+          "notChecked": [
+            "Case law and CRA administrative guidance on GST/HST credit eligibility, shared custody, and advance-payment consolidation",
+            "Annual s. 117.1 indexation adjustments to base statutory dollar amounts",
+            "Provisions outside the closure: s. 122.6 (outside the two encoded definitions), s. 252(2)(a), s. 117.1, s. 150, s. 164",
+            "Versions after the pinned Justice Canada XML date (lims:pit-date 2026-06-18, lims:current-date 2026-10-29)"
+          ]
         }
       ],
       "dependsOn": []
