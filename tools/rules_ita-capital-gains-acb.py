@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Drafter: Google Gemini (google/gemini-4-neon)
+# Reader: Google Gemini (google/gemini-4-neon, blind bilingual second reading)
 """Rules layer: Income Tax Act (I-3.3), block ita-capital-gains-acb:
 Capital gains: change in use and adjusted cost base (Division B,
 Subdivision c, s. 45, s. 46(2) to (4), and ss. 47 to 53).
@@ -1524,6 +1526,493 @@ def check_expr(e, rid, failures):
         failures.append(f"{rid}: unknown formula node {k!r}")
 
 
+ACB_FACTS = {
+    "acquiredOtherCommencedIncome",
+    "acquiredIncomeCommencedOther",
+    "regularlyUsedPartIncomePartOther",
+    "propertyDisposedOf",
+    "relationIncomeOtherUseChanged",
+    "nonResidentTaxpayer",
+    "electsInPartIReturn",
+    "s45_1a_iOr13_7bApplies",
+    "s45_1c_iiOr13_7d_iApplies",
+    "rescindsElectionInSubsequentReturn",
+    "acquiredInWholeOrPartForIncome",
+    "ceasesIncomeBecomesPrincipalResidence",
+    "ministerialDemandSent",
+    "notifiedOnOrBeforeFilingDueDate",
+    "ccaAllowedToTaxpayerSpouseOrTrust",
+    "disposedPartOfPupRetainedPart",
+    "excludedGiftPupUnder46_5",
+    "pupOrdinarilyDisposedAsSet",
+    "multiDispToOnePersonOrNonArmLengthGroup",
+    "pupFmvDecreaseInCorpPartnershipOrTrust",
+    "reasonablyRegardedAffectsShareOrInterestGainLoss",
+    "ownsIdenticalAndAcquiresNewIdentical",
+    "identicalDebtObligationsOfDebtor",
+    "s7_7Security",
+    "s7_1_1Or1_5Or8Or147_10_1Applies",
+    "s7_1_31Applies",
+    "applying47_1_27Or28Consistent",
+    "former47_1_10fAppliedPre1986IsipTerm",
+    "isipParticipantOnJan1_1986",
+    "individualOwnsCapitalShare",
+    "sbcCeasesBecauseListedOnDesignatedExchange",
+    "electsInPrescribedForm48_1",
+    "elected48_1ForYear",
+    "notElectedByFilingDueDate",
+    "paidEstimatedPenaltyWithLateElection",
+    "lateFiled48_1_3aElection",
+    "noticeOfAssessmentForUnpaidExcess",
+    "grantsOption",
+    "optionForPrincipalResidence",
+    "corpOptionToIssueOwnSharesOrDebt",
+    "trustOptionToIssueOwnUnits",
+    "s49_1bOptionExpires",
+    "armLengthAtGrantAndExpiry",
+    "resourceExpenseConsiderationAgreement",
+    "s49_1cOptionExpires",
+    "nonArmLengthWithTrustAtExpiryOrGrant",
+    "optionToAcquireExercised",
+    "exercisesOptionToAcquireSpecifiedProperty",
+    "optionToDisposeExercised",
+    "individualOtherThanTrust",
+    "disposesPropertyOnOptionExercise",
+    "electsInDispositionYearReturn",
+    "optionGrantedInitialExercisedSubsequentYear",
+    "filedInitialYearReturnUnder150",
+    "filedAmendedInitialReturnBySubsequentDeadline",
+    "grantedOriginalOptionUnder49_1Or2Or2_1",
+    "grantsExtensionOrRenewalOfOriginalOption",
+    "nonPupBadDebtAtYearEnd",
+    "nonPupShareCorpBankrupt",
+    "nonPupShareWuraS6InsolventWindingUp",
+    "nonPupShareInsolventNoBizNilFmvExpectedDissolution",
+    "elects50_1InReturn",
+    "deemedDisposedUnder50_1b_iii",
+    "ownsShareWhenCorpOrControlledResumesBusiness",
+    "pupDebtArmLengthDebtorAtYearEnd",
+    "establishedBadDebtInYear",
+    "trustGovernedByRhospEndOf1985",
+    "acquiresShareInExchangeForCorpShare",
+    "acquiresShareInExchangeForConvertibleCorpDebt",
+    "receivedNonShareConsideration",
+    "s51_2Applies",
+    "s51_4Applies",
+    "s51_1WouldOtherwiseApply",
+    "excessRegardedAsBenefitToRelatedPerson",
+    "s51_2ConditionsACApply",
+    "s51_1AppliesToOldShareExchange",
+    "atOrAfterExchangeTime",
+    "s85_1Or85_2Or86Applies",
+    "exchangesDebtorDebtForSameDebtorDebtWithRight",
+    "amountNotPreviouslyAddedToCostOrAcb",
+    "excludedPropertyUnder52_1",
+    "amountIncludedInIncomeOrPartXIII",
+    "shareholderReceivedDividendInKind",
+    "isStockDividend",
+    "shareholderReceivedStockDividend",
+    "shareholderIsIndividual",
+    "stockDividendIsDividend",
+    "acquiredAsLotteryPrize",
+    "corpDisposesUnder219_1lReceivesShare",
+    "corpBecomesResidentInCanada",
+    "shareholderNonResidentAtTime",
+    "shareWasTcpImmediatelyBefore",
+    "s53_1aBranchApplies",
+    "s53_1bBranchApplies",
+    "s85ElectionMadeForProperty",
+    "considerationIncludedCorpShares",
+    "appliedForS53_1rPre2005FlowThrough",
+    "totalFmvOfFlowThroughInterestsIsNil",
+    "s53_2aBranchApplies",
+    "s53_2bBranchApplies",
+    "receivesS12_1xAmountForNonDepreciableProperty",
+    "elects53_2_1ByReturnDueDate",
+    "disposedPropertyBeforeYear",
+    "vendorDisposesSpecifiedProperty",
+    "proceedsUnderListed53_4Rollover",
+    "transfereeAcquiresOrReacquiresProperty",
+    "vendorTransfereeNonArmLengthBeforeDisp",
+    "amalgamatedCorpAcquiresSpecifiedProperty",
+    "predecessor53_2g1NotOtherwiseDeducted",
+}
+
+
+def af(x):
+    return {"hasFact": x}
+
+
+def aand(a, b):
+    return {"and": [a, b]}
+
+
+def aor(a, b):
+    return {"or": [a, b]}
+
+
+def anot(a):
+    return {"not": a}
+
+
+def aall(*xs):
+    res = xs[0]
+    for x in xs[1:]:
+        res = aand(res, x)
+    return res
+
+
+def aany(*xs):
+    res = xs[0]
+    for x in xs[1:]:
+        res = aor(res, x)
+    return res
+
+
+# Stage 4a typed AcbCond predicates for all 59 conditional rules (0 string atoms).
+ACB_CONDS = {
+    "ITA-45-1A": aor(af("acquiredOtherCommencedIncome"), af("acquiredIncomeCommencedOther")),
+    "ITA-45-1B": aand(af("regularlyUsedPartIncomePartOther"), af("propertyDisposedOf")),
+    "ITA-45-1C": af("relationIncomeOtherUseChanged"),
+    "ITA-45-1D": af("nonResidentTaxpayer"),
+    "ITA-45-2": aand(
+        af("electsInPartIReturn"),
+        aany(af("s45_1a_iOr13_7bApplies"), af("s45_1c_iiOr13_7d_iApplies"), af("rescindsElectionInSubsequentReturn")),
+    ),
+    "ITA-45-3": aall(
+        af("acquiredInWholeOrPartForIncome"),
+        af("ceasesIncomeBecomesPrincipalResidence"),
+        af("notifiedOnOrBeforeFilingDueDate"),
+        aor(anot(af("ministerialDemandSent")), {"daysAfterDemandAtMost": 90}),
+    ),
+    "ITA-45-4": aand({"ccaYearEndAfter": 1984}, af("ccaAllowedToTaxpayerSpouseOrTrust")),
+    "ITA-46-2A": aand(af("disposedPartOfPupRetainedPart"), anot(af("excludedGiftPupUnder46_5"))),
+    "ITA-46-2B": aand(af("disposedPartOfPupRetainedPart"), anot(af("excludedGiftPupUnder46_5"))),
+    "ITA-46-3": aall(af("pupOrdinarilyDisposedAsSet"), af("multiDispToOnePersonOrNonArmLengthGroup"), {"pupSetFmvAbove": 1000}),
+    "ITA-46-4": aand(af("pupFmvDecreaseInCorpPartnershipOrTrust"), af("reasonablyRegardedAffectsShareOrInterestGainLoss")),
+    "ITA-47-1": aand({"eventYearAfter": 1971}, af("ownsIdenticalAndAcquiresNewIdentical")),
+    "ITA-47-2": af("identicalDebtObligationsOfDebtor"),
+    "ITA-47-3": aall(
+        af("s7_7Security"),
+        {"eventDateAfter": 20000227},
+        aor(af("s7_1_1Or1_5Or8Or147_10_1Applies"), af("s7_1_31Applies")),
+    ),
+    "ITA-47.1-26.1": af("applying47_1_27Or28Consistent"),
+    "ITA-47.1-27": af("former47_1_10fAppliedPre1986IsipTerm"),
+    "ITA-47.1-28": af("isipParticipantOnJan1_1986"),
+    "ITA-48.1-1": aall(af("individualOwnsCapitalShare"), af("sbcCeasesBecauseListedOnDesignatedExchange"), af("electsInPrescribedForm48_1")),
+    "ITA-48.1-2": af("elected48_1ForYear"),
+    "ITA-48.1-3": aall(
+        af("notElectedByFilingDueDate"),
+        {"yearsAfterFilingDueDateAtMost": 2},
+        af("electsInPrescribedForm48_1"),
+        af("paidEstimatedPenaltyWithLateElection"),
+    ),
+    "ITA-48.1-4": aand(af("lateFiled48_1_3aElection"), {"monthsLatePositive": True}),
+    "ITA-48.1-5": aand(af("lateFiled48_1_3aElection"), af("noticeOfAssessmentForUnpaidExcess")),
+    "ITA-49-1": aall(
+        af("grantsOption"),
+        anot(af("optionForPrincipalResidence")),
+        anot(af("corpOptionToIssueOwnSharesOrDebt")),
+        anot(af("trustOptionToIssueOwnUnits")),
+    ),
+    "ITA-49-2": aall(
+        af("s49_1bOptionExpires"),
+        anot(af("armLengthAtGrantAndExpiry")),
+        anot(af("resourceExpenseConsiderationAgreement")),
+    ),
+    "ITA-49-2.1": aand(af("s49_1cOptionExpires"), af("nonArmLengthWithTrustAtExpiryOrGrant")),
+    "ITA-49-3": af("optionToAcquireExercised"),
+    "ITA-49-3.01": af("exercisesOptionToAcquireSpecifiedProperty"),
+    "ITA-49-3.1": af("optionToDisposeExercised"),
+    "ITA-49-3.2": aall(
+        af("individualOtherThanTrust"),
+        af("disposesPropertyOnOptionExercise"),
+        {"eventDateBefore": 19940223},
+        af("electsInDispositionYearReturn"),
+    ),
+    "ITA-49-4": aall(
+        af("optionGrantedInitialExercisedSubsequentYear"),
+        af("filedInitialYearReturnUnder150"),
+        af("filedAmendedInitialReturnBySubsequentDeadline"),
+    ),
+    "ITA-49-5": aand(af("grantedOriginalOptionUnder49_1Or2Or2_1"), af("grantsExtensionOrRenewalOfOriginalOption")),
+    "ITA-50-1": aand(
+        af("elects50_1InReturn"),
+        aany(
+            af("nonPupBadDebtAtYearEnd"),
+            af("nonPupShareCorpBankrupt"),
+            af("nonPupShareWuraS6InsolventWindingUp"),
+            af("nonPupShareInsolventNoBizNilFmvExpectedDissolution"),
+        ),
+    ),
+    "ITA-50-1.1": aall(
+        af("deemedDisposedUnder50_1b_iii"),
+        {"monthsSinceDeemedDispAtMost": 24},
+        af("ownsShareWhenCorpOrControlledResumesBusiness"),
+    ),
+    "ITA-50-2": aand(af("pupDebtArmLengthDebtorAtYearEnd"), af("establishedBadDebtInYear")),
+    "ITA-50-3": af("trustGovernedByRhospEndOf1985"),
+    "ITA-51-1": aall(
+        aor(af("acquiresShareInExchangeForCorpShare"), af("acquiresShareInExchangeForConvertibleCorpDebt")),
+        anot(af("receivedNonShareConsideration")),
+        anot(af("s51_2Applies")),
+        anot(af("s51_4Applies")),
+    ),
+    "ITA-51-2D": aall(
+        af("s51_1WouldOtherwiseApply"),
+        {"fmvBeforeExceedsAfter": True},
+        af("excessRegardedAsBenefitToRelatedPerson"),
+        anot(af("s51_4Applies")),
+    ),
+    "ITA-51-2EF": aand(af("s51_2ConditionsACApply"), anot(af("s51_4Applies"))),
+    "ITA-51-3A": aand(af("s51_1AppliesToOldShareExchange"), af("atOrAfterExchangeTime")),
+    "ITA-51-3B": aand(af("s51_1AppliesToOldShareExchange"), af("atOrAfterExchangeTime")),
+    "ITA-51-4": af("s85_1Or85_2Or86Applies"),
+    "ITA-51.1-DEBT": aand(af("exchangesDebtorDebtForSameDebtorDebtWithRight"), {"principalAmountsEqual": True}),
+    "ITA-52-1": aall(
+        {"eventYearAfter": 1971},
+        af("amountNotPreviouslyAddedToCostOrAcb"),
+        anot(af("excludedPropertyUnder52_1")),
+        af("amountIncludedInIncomeOrPartXIII"),
+    ),
+    "ITA-52-2": aall({"eventYearAfter": 1971}, af("shareholderReceivedDividendInKind"), anot(af("isStockDividend"))),
+    "ITA-52-3A": aall(
+        {"eventYearAfter": 1971},
+        af("shareholderReceivedStockDividend"),
+        aor(aand(af("shareholderIsIndividual"), af("stockDividendIsDividend")), anot(af("stockDividendIsDividend"))),
+    ),
+    "ITA-52-3B": aall(
+        {"eventYearAfter": 1971},
+        af("shareholderReceivedStockDividend"),
+        anot(af("shareholderIsIndividual")),
+        af("stockDividendIsDividend"),
+    ),
+    "ITA-52-4": aand({"eventYearAfter": 1971}, af("acquiredAsLotteryPrize")),
+    "ITA-52-7": af("corpDisposesUnder219_1lReceivesShare"),
+    "ITA-52-8": aall(
+        af("corpBecomesResidentInCanada"),
+        af("shareholderNonResidentAtTime"),
+        anot(af("shareWasTcpImmediatelyBefore")),
+    ),
+    "ITA-53-1A": af("s53_1aBranchApplies"),
+    "ITA-53-1B": af("s53_1bBranchApplies"),
+    "ITA-53-1.1": aall(
+        {"eventDateBefore": 19740507},
+        af("s85ElectionMadeForProperty"),
+        anot(af("considerationIncludedCorpShares")),
+    ),
+    "ITA-53-1.2": aand(af("appliedForS53_1rPre2005FlowThrough"), af("totalFmvOfFlowThroughInterestsIsNil")),
+    "ITA-53-2A": af("s53_2aBranchApplies"),
+    "ITA-53-2B": af("s53_2bBranchApplies"),
+    "ITA-53-2.1": aall(
+        af("receivesS12_1xAmountForNonDepreciableProperty"),
+        {"acqWithin3PriorOrFollowingYear": True},
+        af("elects53_2_1ByReturnDueDate"),
+        anot(af("disposedPropertyBeforeYear")),
+    ),
+    "ITA-53-4": aall(
+        af("vendorDisposesSpecifiedProperty"),
+        af("proceedsUnderListed53_4Rollover"),
+        af("transfereeAcquiresOrReacquiresProperty"),
+    ),
+    "ITA-53-5": aall(
+        af("vendorDisposesSpecifiedProperty"),
+        af("vendorTransfereeNonArmLengthBeforeDisp"),
+        anot(af("proceedsUnderListed53_4Rollover")),
+    ),
+    "ITA-53-6": aand(af("amalgamatedCorpAcquiresSpecifiedProperty"), af("predecessor53_2g1NotOtherwiseDeducted")),
+}
+
+# Kernel-checked decide theorems covering all 59 lifted rules + boundary thresholds.
+COND_CASES = [
+    # s. 45 change in use
+    ("cond_acb_45_1a_other_to_income", "evalRuleAcbCond rule_ITA_45_1A { facts := [.acquiredOtherCommencedIncome] } = true"),
+    ("cond_acb_45_1a_income_to_other", "evalRuleAcbCond rule_ITA_45_1A { facts := [.acquiredIncomeCommencedOther] } = true"),
+    ("cond_acb_45_1a_no_change", "evalRuleAcbCond rule_ITA_45_1A {} = false"),
+    ("cond_acb_45_1b_part_use_disposed", "evalRuleAcbCond rule_ITA_45_1B { facts := [.regularlyUsedPartIncomePartOther, .propertyDisposedOf] } = true"),
+    ("cond_acb_45_1b_not_disposed", "evalRuleAcbCond rule_ITA_45_1B { facts := [.regularlyUsedPartIncomePartOther] } = false"),
+    ("cond_acb_45_1c_relation_changed", "evalRuleAcbCond rule_ITA_45_1C { facts := [.relationIncomeOtherUseChanged] } = true"),
+    ("cond_acb_45_1c_unchanged", "evalRuleAcbCond rule_ITA_45_1C {} = false"),
+    ("cond_acb_45_1d_non_resident", "evalRuleAcbCond rule_ITA_45_1D { facts := [.nonResidentTaxpayer] } = true"),
+    ("cond_acb_45_1d_resident", "evalRuleAcbCond rule_ITA_45_1D {} = false"),
+    ("cond_acb_45_2_para_a", "evalRuleAcbCond rule_ITA_45_2 { facts := [.electsInPartIReturn, .s45_1a_iOr13_7bApplies] } = true"),
+    ("cond_acb_45_2_para_c_rescind", "evalRuleAcbCond rule_ITA_45_2 { facts := [.electsInPartIReturn, .rescindsElectionInSubsequentReturn] } = true"),
+    ("cond_acb_45_2_no_election", "evalRuleAcbCond rule_ITA_45_2 { facts := [.s45_1a_iOr13_7bApplies] } = false"),
+    ("cond_acb_45_3_within_90_days", "evalRuleAcbCond rule_ITA_45_3 { daysAfterDemand := 90, facts := [.acquiredInWholeOrPartForIncome, .ceasesIncomeBecomesPrincipalResidence, .notifiedOnOrBeforeFilingDueDate, .ministerialDemandSent] } = true"),
+    ("cond_acb_45_3_day_91_late", "evalRuleAcbCond rule_ITA_45_3 { daysAfterDemand := 91, facts := [.acquiredInWholeOrPartForIncome, .ceasesIncomeBecomesPrincipalResidence, .notifiedOnOrBeforeFilingDueDate, .ministerialDemandSent] } = false"),
+    ("cond_acb_45_3_no_demand", "evalRuleAcbCond rule_ITA_45_3 { daysAfterDemand := 120, facts := [.acquiredInWholeOrPartForIncome, .ceasesIncomeBecomesPrincipalResidence, .notifiedOnOrBeforeFilingDueDate] } = true"),
+    ("cond_acb_45_4_cca_1985_bars", "evalRuleAcbCond rule_ITA_45_4 { ccaYearEnd := 1985, facts := [.ccaAllowedToTaxpayerSpouseOrTrust] } = true"),
+    ("cond_acb_45_4_cca_1984_no_bar", "evalRuleAcbCond rule_ITA_45_4 { ccaYearEnd := 1984, facts := [.ccaAllowedToTaxpayerSpouseOrTrust] } = false"),
+    # s. 46(2)-(4) PUP
+    ("cond_acb_46_2a_part_pup", "evalRuleAcbCond rule_ITA_46_2A { facts := [.disposedPartOfPupRetainedPart] } = true"),
+    ("cond_acb_46_2a_excluded_gift", "evalRuleAcbCond rule_ITA_46_2A { facts := [.disposedPartOfPupRetainedPart, .excludedGiftPupUnder46_5] } = false"),
+    ("cond_acb_46_2b_part_pup", "evalRuleAcbCond rule_ITA_46_2B { facts := [.disposedPartOfPupRetainedPart] } = true"),
+    ("cond_acb_46_2b_excluded_gift", "evalRuleAcbCond rule_ITA_46_2B { facts := [.disposedPartOfPupRetainedPart, .excludedGiftPupUnder46_5] } = false"),
+    ("cond_acb_46_3_set_over_1000", "evalRuleAcbCond rule_ITA_46_3 { pupSetFmvDollars := 1001, facts := [.pupOrdinarilyDisposedAsSet, .multiDispToOnePersonOrNonArmLengthGroup] } = true"),
+    ("cond_acb_46_3_set_at_1000_false", "evalRuleAcbCond rule_ITA_46_3 { pupSetFmvDollars := 1000, facts := [.pupOrdinarilyDisposedAsSet, .multiDispToOnePersonOrNonArmLengthGroup] } = false"),
+    ("cond_acb_46_4_pup_fmv_decrease", "evalRuleAcbCond rule_ITA_46_4 { facts := [.pupFmvDecreaseInCorpPartnershipOrTrust, .reasonablyRegardedAffectsShareOrInterestGainLoss] } = true"),
+    ("cond_acb_46_4_no_effect", "evalRuleAcbCond rule_ITA_46_4 { facts := [.pupFmvDecreaseInCorpPartnershipOrTrust] } = false"),
+    # s. 47 / 47.1 identical properties & ISIP
+    ("cond_acb_47_1_post_1971", "evalRuleAcbCond rule_ITA_47_1 { eventYear := 1972, facts := [.ownsIdenticalAndAcquiresNewIdentical] } = true"),
+    ("cond_acb_47_1_1971_false", "evalRuleAcbCond rule_ITA_47_1 { eventYear := 1971, facts := [.ownsIdenticalAndAcquiresNewIdentical] } = false"),
+    ("cond_acb_47_2_identical_debt", "evalRuleAcbCond rule_ITA_47_2 { facts := [.identicalDebtObligationsOfDebtor] } = true"),
+    ("cond_acb_47_2_non_debt", "evalRuleAcbCond rule_ITA_47_2 {} = false"),
+    ("cond_acb_47_3_post_feb27_2000", "evalRuleAcbCond rule_ITA_47_3 { eventYyyymmdd := 20000228, facts := [.s7_7Security, .s7_1_1Or1_5Or8Or147_10_1Applies] } = true"),
+    ("cond_acb_47_3_on_feb27_2000_false", "evalRuleAcbCond rule_ITA_47_3 { eventYyyymmdd := 20000227, facts := [.s7_7Security, .s7_1_31Applies] } = false"),
+    ("cond_acb_47_1_26_1_consistent", "evalRuleAcbCond rule_ITA_47_1_26_1 { facts := [.applying47_1_27Or28Consistent] } = true"),
+    ("cond_acb_47_1_26_1_false", "evalRuleAcbCond rule_ITA_47_1_26_1 {} = false"),
+    ("cond_acb_47_1_27_pre1986", "evalRuleAcbCond rule_ITA_47_1_27 { facts := [.former47_1_10fAppliedPre1986IsipTerm] } = true"),
+    ("cond_acb_47_1_27_false", "evalRuleAcbCond rule_ITA_47_1_27 {} = false"),
+    ("cond_acb_47_1_28_participant", "evalRuleAcbCond rule_ITA_47_1_28 { facts := [.isipParticipantOnJan1_1986] } = true"),
+    ("cond_acb_47_1_28_false", "evalRuleAcbCond rule_ITA_47_1_28 {} = false"),
+    # s. 48.1 SBC going public
+    ("cond_acb_48_1_1_eligible", "evalRuleAcbCond rule_ITA_48_1_1 { facts := [.individualOwnsCapitalShare, .sbcCeasesBecauseListedOnDesignatedExchange, .electsInPrescribedForm48_1] } = true"),
+    ("cond_acb_48_1_1_no_election", "evalRuleAcbCond rule_ITA_48_1_1 { facts := [.individualOwnsCapitalShare, .sbcCeasesBecauseListedOnDesignatedExchange] } = false"),
+    ("cond_acb_48_1_2_elected", "evalRuleAcbCond rule_ITA_48_1_2 { facts := [.elected48_1ForYear] } = true"),
+    ("cond_acb_48_1_2_false", "evalRuleAcbCond rule_ITA_48_1_2 {} = false"),
+    ("cond_acb_48_1_3_year_2_valid", "evalRuleAcbCond rule_ITA_48_1_3 { yearsAfterFilingDueDate := 2, facts := [.notElectedByFilingDueDate, .electsInPrescribedForm48_1, .paidEstimatedPenaltyWithLateElection] } = true"),
+    ("cond_acb_48_1_3_year_3_late", "evalRuleAcbCond rule_ITA_48_1_3 { yearsAfterFilingDueDate := 3, facts := [.notElectedByFilingDueDate, .electsInPrescribedForm48_1, .paidEstimatedPenaltyWithLateElection] } = false"),
+    ("cond_acb_48_1_4_one_month_late", "evalRuleAcbCond rule_ITA_48_1_4 { monthsLate := 1, facts := [.lateFiled48_1_3aElection] } = true"),
+    ("cond_acb_48_1_4_zero_months_false", "evalRuleAcbCond rule_ITA_48_1_4 { monthsLate := 0, facts := [.lateFiled48_1_3aElection] } = false"),
+    ("cond_acb_48_1_5_assessment_due", "evalRuleAcbCond rule_ITA_48_1_5 { facts := [.lateFiled48_1_3aElection, .noticeOfAssessmentForUnpaidExcess] } = true"),
+    ("cond_acb_48_1_5_no_notice", "evalRuleAcbCond rule_ITA_48_1_5 { facts := [.lateFiled48_1_3aElection] } = false"),
+    # s. 49 options
+    ("cond_acb_49_1_ordinary_option", "evalRuleAcbCond rule_ITA_49_1 { facts := [.grantsOption] } = true"),
+    ("cond_acb_49_1_principal_res_excluded", "evalRuleAcbCond rule_ITA_49_1 { facts := [.grantsOption, .optionForPrincipalResidence] } = false"),
+    ("cond_acb_49_1_corp_own_shares_excluded", "evalRuleAcbCond rule_ITA_49_1 { facts := [.grantsOption, .corpOptionToIssueOwnSharesOrDebt] } = false"),
+    ("cond_acb_49_2_non_arm_length_expiry", "evalRuleAcbCond rule_ITA_49_2 { facts := [.s49_1bOptionExpires] } = true"),
+    ("cond_acb_49_2_arm_length_excluded", "evalRuleAcbCond rule_ITA_49_2 { facts := [.s49_1bOptionExpires, .armLengthAtGrantAndExpiry] } = false"),
+    ("cond_acb_49_2_1_trust_non_arm_length", "evalRuleAcbCond rule_ITA_49_2_1 { facts := [.s49_1cOptionExpires, .nonArmLengthWithTrustAtExpiryOrGrant] } = true"),
+    ("cond_acb_49_2_1_trust_arm_length", "evalRuleAcbCond rule_ITA_49_2_1 { facts := [.s49_1cOptionExpires] } = false"),
+    ("cond_acb_49_3_acquire_exercised", "evalRuleAcbCond rule_ITA_49_3 { facts := [.optionToAcquireExercised] } = true"),
+    ("cond_acb_49_3_false", "evalRuleAcbCond rule_ITA_49_3 {} = false"),
+    ("cond_acb_49_3_01_specified_prop", "evalRuleAcbCond rule_ITA_49_3_01 { facts := [.exercisesOptionToAcquireSpecifiedProperty] } = true"),
+    ("cond_acb_49_3_01_false", "evalRuleAcbCond rule_ITA_49_3_01 {} = false"),
+    ("cond_acb_49_3_1_dispose_exercised", "evalRuleAcbCond rule_ITA_49_3_1 { facts := [.optionToDisposeExercised] } = true"),
+    ("cond_acb_49_3_1_false", "evalRuleAcbCond rule_ITA_49_3_1 {} = false"),
+    ("cond_acb_49_3_2_pre_feb23_1994", "evalRuleAcbCond rule_ITA_49_3_2 { eventYyyymmdd := 19940222, facts := [.individualOtherThanTrust, .disposesPropertyOnOptionExercise, .electsInDispositionYearReturn] } = true"),
+    ("cond_acb_49_3_2_on_feb23_1994_false", "evalRuleAcbCond rule_ITA_49_3_2 { eventYyyymmdd := 19940223, facts := [.individualOtherThanTrust, .disposesPropertyOnOptionExercise, .electsInDispositionYearReturn] } = false"),
+    ("cond_acb_49_3_2_zero_date_false", "evalRuleAcbCond rule_ITA_49_3_2 { eventYyyymmdd := 0, facts := [.individualOtherThanTrust, .disposesPropertyOnOptionExercise, .electsInDispositionYearReturn] } = false"),
+    ("cond_acb_49_4_amended_return", "evalRuleAcbCond rule_ITA_49_4 { facts := [.optionGrantedInitialExercisedSubsequentYear, .filedInitialYearReturnUnder150, .filedAmendedInitialReturnBySubsequentDeadline] } = true"),
+    ("cond_acb_49_4_not_amended", "evalRuleAcbCond rule_ITA_49_4 { facts := [.optionGrantedInitialExercisedSubsequentYear, .filedInitialYearReturnUnder150] } = false"),
+    ("cond_acb_49_5_extension", "evalRuleAcbCond rule_ITA_49_5 { facts := [.grantedOriginalOptionUnder49_1Or2Or2_1, .grantsExtensionOrRenewalOfOriginalOption] } = true"),
+    ("cond_acb_49_5_no_extension", "evalRuleAcbCond rule_ITA_49_5 { facts := [.grantedOriginalOptionUnder49_1Or2Or2_1] } = false"),
+    # s. 50 bad debts, insolvent shares, RHOSP
+    ("cond_acb_50_1_bad_debt", "evalRuleAcbCond rule_ITA_50_1 { facts := [.elects50_1InReturn, .nonPupBadDebtAtYearEnd] } = true"),
+    ("cond_acb_50_1_bankrupt_share", "evalRuleAcbCond rule_ITA_50_1 { facts := [.elects50_1InReturn, .nonPupShareCorpBankrupt] } = true"),
+    ("cond_acb_50_1_no_election", "evalRuleAcbCond rule_ITA_50_1 { facts := [.nonPupBadDebtAtYearEnd] } = false"),
+    ("cond_acb_50_1_1_month_24_resumes", "evalRuleAcbCond rule_ITA_50_1_1 { monthsSinceDeemedDisp := 24, facts := [.deemedDisposedUnder50_1b_iii, .ownsShareWhenCorpOrControlledResumesBusiness] } = true"),
+    ("cond_acb_50_1_1_month_25_false", "evalRuleAcbCond rule_ITA_50_1_1 { monthsSinceDeemedDisp := 25, facts := [.deemedDisposedUnder50_1b_iii, .ownsShareWhenCorpOrControlledResumesBusiness] } = false"),
+    ("cond_acb_50_2_pup_bad_debt", "evalRuleAcbCond rule_ITA_50_2 { facts := [.pupDebtArmLengthDebtorAtYearEnd, .establishedBadDebtInYear] } = true"),
+    ("cond_acb_50_2_not_bad", "evalRuleAcbCond rule_ITA_50_2 { facts := [.pupDebtArmLengthDebtorAtYearEnd] } = false"),
+    ("cond_acb_50_3_rhosp_1985", "evalRuleAcbCond rule_ITA_50_3 { facts := [.trustGovernedByRhospEndOf1985] } = true"),
+    ("cond_acb_50_3_false", "evalRuleAcbCond rule_ITA_50_3 {} = false"),
+    # s. 51 / 51.1 convertible property & debt
+    ("cond_acb_51_1_share_for_share", "evalRuleAcbCond rule_ITA_51_1 { facts := [.acquiresShareInExchangeForCorpShare] } = true"),
+    ("cond_acb_51_1_boot_disqualifies", "evalRuleAcbCond rule_ITA_51_1 { facts := [.acquiresShareInExchangeForCorpShare, .receivedNonShareConsideration] } = false"),
+    ("cond_acb_51_1_s51_4_displaces", "evalRuleAcbCond rule_ITA_51_1 { facts := [.acquiresShareInExchangeForConvertibleCorpDebt, .s51_4Applies] } = false"),
+    ("cond_acb_51_2d_benefit_excess", "evalRuleAcbCond rule_ITA_51_2D { fmvBeforeCents := 100000, fmvAfterCents := 80000, facts := [.s51_1WouldOtherwiseApply, .excessRegardedAsBenefitToRelatedPerson] } = true"),
+    ("cond_acb_51_2d_equal_fmv_false", "evalRuleAcbCond rule_ITA_51_2D { fmvBeforeCents := 100000, fmvAfterCents := 100000, facts := [.s51_1WouldOtherwiseApply, .excessRegardedAsBenefitToRelatedPerson] } = false"),
+    ("cond_acb_51_2ef_applies", "evalRuleAcbCond rule_ITA_51_2EF { facts := [.s51_2ConditionsACApply] } = true"),
+    ("cond_acb_51_2ef_excluded_by_51_4", "evalRuleAcbCond rule_ITA_51_2EF { facts := [.s51_2ConditionsACApply, .s51_4Applies] } = false"),
+    ("cond_acb_51_3a_old_shares", "evalRuleAcbCond rule_ITA_51_3A { facts := [.s51_1AppliesToOldShareExchange, .atOrAfterExchangeTime] } = true"),
+    ("cond_acb_51_3a_false", "evalRuleAcbCond rule_ITA_51_3A { facts := [.s51_1AppliesToOldShareExchange] } = false"),
+    ("cond_acb_51_3b_old_shares", "evalRuleAcbCond rule_ITA_51_3B { facts := [.s51_1AppliesToOldShareExchange, .atOrAfterExchangeTime] } = true"),
+    ("cond_acb_51_3b_false", "evalRuleAcbCond rule_ITA_51_3B {} = false"),
+    ("cond_acb_51_4_s85_86_gate", "evalRuleAcbCond rule_ITA_51_4 { facts := [.s85_1Or85_2Or86Applies] } = true"),
+    ("cond_acb_51_4_false", "evalRuleAcbCond rule_ITA_51_4 {} = false"),
+    ("cond_acb_51_1_debt_equal_principal", "evalRuleAcbCond rule_ITA_51_1_DEBT { oldPrincipalCents := 500000, newPrincipalCents := 500000, facts := [.exchangesDebtorDebtForSameDebtorDebtWithRight] } = true"),
+    ("cond_acb_51_1_debt_diff_principal_false", "evalRuleAcbCond rule_ITA_51_1_DEBT { oldPrincipalCents := 500000, newPrincipalCents := 600000, facts := [.exchangesDebtorDebtForSameDebtorDebtWithRight] } = false"),
+    # s. 52 cost of certain property
+    ("cond_acb_52_1_income_inclusion", "evalRuleAcbCond rule_ITA_52_1 { eventYear := 2025, facts := [.amountNotPreviouslyAddedToCostOrAcb, .amountIncludedInIncomeOrPartXIII] } = true"),
+    ("cond_acb_52_1_excluded_prop", "evalRuleAcbCond rule_ITA_52_1 { eventYear := 2025, facts := [.amountNotPreviouslyAddedToCostOrAcb, .amountIncludedInIncomeOrPartXIII, .excludedPropertyUnder52_1] } = false"),
+    ("cond_acb_52_2_dividend_in_kind", "evalRuleAcbCond rule_ITA_52_2 { eventYear := 2025, facts := [.shareholderReceivedDividendInKind] } = true"),
+    ("cond_acb_52_2_stock_div_excluded", "evalRuleAcbCond rule_ITA_52_2 { eventYear := 2025, facts := [.shareholderReceivedDividendInKind, .isStockDividend] } = false"),
+    ("cond_acb_52_3a_indiv_stock_div", "evalRuleAcbCond rule_ITA_52_3A { eventYear := 2025, facts := [.shareholderReceivedStockDividend, .shareholderIsIndividual, .stockDividendIsDividend] } = true"),
+    ("cond_acb_52_3a_non_dividend_stock_div", "evalRuleAcbCond rule_ITA_52_3A { eventYear := 2025, facts := [.shareholderReceivedStockDividend] } = true"),
+    ("cond_acb_52_3a_corp_dividend_false", "evalRuleAcbCond rule_ITA_52_3A { eventYear := 2025, facts := [.shareholderReceivedStockDividend, .stockDividendIsDividend] } = false"),
+    ("cond_acb_52_3b_corp_stock_div", "evalRuleAcbCond rule_ITA_52_3B { eventYear := 2025, facts := [.shareholderReceivedStockDividend, .stockDividendIsDividend] } = true"),
+    ("cond_acb_52_3b_indiv_false", "evalRuleAcbCond rule_ITA_52_3B { eventYear := 2025, facts := [.shareholderReceivedStockDividend, .shareholderIsIndividual, .stockDividendIsDividend] } = false"),
+    ("cond_acb_52_4_lottery_prize", "evalRuleAcbCond rule_ITA_52_4 { eventYear := 2025, facts := [.acquiredAsLotteryPrize] } = true"),
+    ("cond_acb_52_4_pre_1972_false", "evalRuleAcbCond rule_ITA_52_4 { eventYear := 1971, facts := [.acquiredAsLotteryPrize] } = false"),
+    ("cond_acb_52_7_branch_incorporation", "evalRuleAcbCond rule_ITA_52_7 { facts := [.corpDisposesUnder219_1lReceivesShare] } = true"),
+    ("cond_acb_52_7_false", "evalRuleAcbCond rule_ITA_52_7 {} = false"),
+    ("cond_acb_52_8_immigration_non_tcp", "evalRuleAcbCond rule_ITA_52_8 { facts := [.corpBecomesResidentInCanada, .shareholderNonResidentAtTime] } = true"),
+    ("cond_acb_52_8_tcp_excluded", "evalRuleAcbCond rule_ITA_52_8 { facts := [.corpBecomesResidentInCanada, .shareholderNonResidentAtTime, .shareWasTcpImmediatelyBefore] } = false"),
+    # s. 53 ACB adjustments
+    ("cond_acb_53_1a_applies", "evalRuleAcbCond rule_ITA_53_1A { facts := [.s53_1aBranchApplies] } = true"),
+    ("cond_acb_53_1a_false", "evalRuleAcbCond rule_ITA_53_1A {} = false"),
+    ("cond_acb_53_1b_applies", "evalRuleAcbCond rule_ITA_53_1B { facts := [.s53_1bBranchApplies] } = true"),
+    ("cond_acb_53_1b_false", "evalRuleAcbCond rule_ITA_53_1B {} = false"),
+    ("cond_acb_53_1_1_pre_may7_1974", "evalRuleAcbCond rule_ITA_53_1_1 { eventYyyymmdd := 19740506, facts := [.s85ElectionMadeForProperty] } = true"),
+    ("cond_acb_53_1_1_on_may7_1974_false", "evalRuleAcbCond rule_ITA_53_1_1 { eventYyyymmdd := 19740507, facts := [.s85ElectionMadeForProperty] } = false"),
+    ("cond_acb_53_1_1_shares_received_false", "evalRuleAcbCond rule_ITA_53_1_1 { eventYyyymmdd := 19740506, facts := [.s85ElectionMadeForProperty, .considerationIncludedCorpShares] } = false"),
+    ("cond_acb_53_1_2_nil_fmv", "evalRuleAcbCond rule_ITA_53_1_2 { facts := [.appliedForS53_1rPre2005FlowThrough, .totalFmvOfFlowThroughInterestsIsNil] } = true"),
+    ("cond_acb_53_1_2_false", "evalRuleAcbCond rule_ITA_53_1_2 { facts := [.appliedForS53_1rPre2005FlowThrough] } = false"),
+    ("cond_acb_53_2a_applies", "evalRuleAcbCond rule_ITA_53_2A { facts := [.s53_2aBranchApplies] } = true"),
+    ("cond_acb_53_2a_false", "evalRuleAcbCond rule_ITA_53_2A {} = false"),
+    ("cond_acb_53_2b_applies", "evalRuleAcbCond rule_ITA_53_2B { facts := [.s53_2bBranchApplies] } = true"),
+    ("cond_acb_53_2b_false", "evalRuleAcbCond rule_ITA_53_2B {} = false"),
+    ("cond_acb_53_2_1_prior_3_years_valid", "evalRuleAcbCond rule_ITA_53_2_1 { receiptYear := 2025, acqYear := 2022, facts := [.receivesS12_1xAmountForNonDepreciableProperty, .elects53_2_1ByReturnDueDate] } = true"),
+    ("cond_acb_53_2_1_following_year_valid", "evalRuleAcbCond rule_ITA_53_2_1 { receiptYear := 2025, acqYear := 2026, facts := [.receivesS12_1xAmountForNonDepreciableProperty, .elects53_2_1ByReturnDueDate] } = true"),
+    ("cond_acb_53_2_1_4_years_prior_false", "evalRuleAcbCond rule_ITA_53_2_1 { receiptYear := 2025, acqYear := 2021, facts := [.receivesS12_1xAmountForNonDepreciableProperty, .elects53_2_1ByReturnDueDate] } = false"),
+    ("cond_acb_53_2_1_disposed_before_false", "evalRuleAcbCond rule_ITA_53_2_1 { receiptYear := 2025, acqYear := 2025, facts := [.receivesS12_1xAmountForNonDepreciableProperty, .elects53_2_1ByReturnDueDate, .disposedPropertyBeforeYear] } = false"),
+    ("cond_acb_53_4_rollover_grind", "evalRuleAcbCond rule_ITA_53_4 { facts := [.vendorDisposesSpecifiedProperty, .proceedsUnderListed53_4Rollover, .transfereeAcquiresOrReacquiresProperty] } = true"),
+    ("cond_acb_53_4_not_rollover", "evalRuleAcbCond rule_ITA_53_4 { facts := [.vendorDisposesSpecifiedProperty, .transfereeAcquiresOrReacquiresProperty] } = false"),
+    ("cond_acb_53_5_non_arm_length_non_rollover", "evalRuleAcbCond rule_ITA_53_5 { facts := [.vendorDisposesSpecifiedProperty, .vendorTransfereeNonArmLengthBeforeDisp] } = true"),
+    ("cond_acb_53_5_excluded_by_53_4", "evalRuleAcbCond rule_ITA_53_5 { facts := [.vendorDisposesSpecifiedProperty, .vendorTransfereeNonArmLengthBeforeDisp, .proceedsUnderListed53_4Rollover] } = false"),
+    ("cond_acb_53_6_amalgamation", "evalRuleAcbCond rule_ITA_53_6 { facts := [.amalgamatedCorpAcquiresSpecifiedProperty, .predecessor53_2g1NotOtherwiseDeducted] } = true"),
+    ("cond_acb_53_6_already_deducted", "evalRuleAcbCond rule_ITA_53_6 { facts := [.amalgamatedCorpAcquiresSpecifiedProperty] } = false"),
+]
+
+
+def render_acb_cond(c):
+    (k, v), = c.items()
+    if k == "hasFact":
+        return f"AcbCond.hasFact .{v}"
+    if k in ("daysAfterDemandAtMost", "ccaYearEndAfter", "pupSetFmvAbove",
+             "eventYearAfter", "eventDateAfter", "eventDateBefore",
+             "yearsAfterFilingDueDateAtMost", "monthsSinceDeemedDispAtMost"):
+        return f"AcbCond.{k} {v}"
+    if k in ("monthsLatePositive", "fmvBeforeExceedsAfter",
+             "principalAmountsEqual", "acqWithin3PriorOrFollowingYear"):
+        return f"AcbCond.{k}"
+    if k == "not":
+        return f"AcbCond.not ({render_acb_cond(v)})"
+    a, b = v
+    return f"AcbCond.{k} ({render_acb_cond(a)}) ({render_acb_cond(b)})"
+
+
+def check_acb_cond(c, rid, failures):
+    if not isinstance(c, dict) or len(c) != 1:
+        failures.append(f"{rid}: malformed acbCond node {c!r}")
+        return
+    (k, v), = c.items()
+    if k == "hasFact":
+        if v not in ACB_FACTS:
+            failures.append(f"{rid}: unknown AcbFact {v!r}")
+    elif k in ("daysAfterDemandAtMost", "ccaYearEndAfter", "pupSetFmvAbove",
+               "eventYearAfter", "eventDateAfter", "eventDateBefore",
+               "yearsAfterFilingDueDateAtMost", "monthsSinceDeemedDispAtMost"):
+        if not isinstance(v, int) or isinstance(v, bool) or v < 0:
+            failures.append(f"{rid}: bad numeric bound for {k}: {v!r}")
+    elif k in ("monthsLatePositive", "fmvBeforeExceedsAfter",
+               "principalAmountsEqual", "acqWithin3PriorOrFollowingYear"):
+        if v is not True:
+            failures.append(f"{rid}: {k} must be True, got {v!r}")
+    elif k == "not":
+        check_acb_cond(v, rid, failures)
+    elif k in ("and", "or"):
+        if not isinstance(v, list) or len(v) != 2:
+            failures.append(f"{rid}: malformed {k} {v!r}")
+            return
+        check_acb_cond(v[0], rid, failures)
+        check_acb_cond(v[1], rid, failures)
+    else:
+        failures.append(f"{rid}: unknown acbCond node {k!r}")
+
+
 def render(rules, labels, definition_ids, combos, path):
     lines = [
         f"-- Generated by tools/rules_{BLOCK}.py from its encoded rule data. Do not edit by hand.",
@@ -1577,7 +2066,11 @@ def render(rules, labels, definition_ids, combos, path):
             f"({lean_str(a[0])}, ⟨{a[1]}, {a[2]}⟩)" for a in r["amounts"])
         lines.append(f"    amounts := [{amts}],")
         links = ", ".join(lean_str(x) for x in r["defLinks"])
-        lines.append(f"    defLinks := [{links}] }}")
+        if r.get("acbCond") is not None:
+            lines.append(f"    defLinks := [{links}],")
+            lines.append(f"    acbCond := some ({render_acb_cond(r['acbCond'])}) }}")
+        else:
+            lines.append(f"    defLinks := [{links}] }}")
         lines.append("")
     lines.append(f"def rules : List Rule := [{', '.join(names)}]")
     lines.append("")
@@ -1599,6 +2092,13 @@ def render(rules, labels, definition_ids, combos, path):
         lines.append(f"theorem {name} : {stmt} := by decide")
     lines.append("")
     for name, stmt in INTERACTIONS:
+        lines.append(f"theorem {name} : {stmt} := by decide")
+    lines.append("")
+    lines.append(
+        "theorem all_conditional_rules_lifted : "
+        "rules.all (fun r => r.conditions.isEmpty || r.acbCond.isSome) = true := by decide"
+    )
+    for name, stmt in COND_CASES:
         lines.append(f"theorem {name} : {stmt} := by decide")
     lines += ["", f"end {NAMESPACE}", ""]
     formula_names = [lean_name(r["id"]) for r in rules if r["formula"] is not None]
@@ -1654,6 +2154,12 @@ def main():
         for a in r["amounts"]:
             if len(a) != 3 or not isinstance(a[1], int) or not isinstance(a[2], int) or a[2] <= 0:
                 failures.append(f"{r['id']}: bad amounts entry {a!r}")
+        ac = ACB_CONDS.get(r["id"])
+        r["acbCond"] = ac
+        if ac is not None:
+            check_acb_cond(ac, r["id"], failures)
+        elif r["conditions"]:
+            failures.append(f"{r['id']}: conditional rule missing acbCond")
     for rid, target, kind in COMBOS:
         if not any(r["id"] == rid and any(o["target"] == target and o["kind"] == kind for o in r["overrides"]) for r in rules):
             failures.append(f"combo {rid} -> {target} ({kind}): no such edge")
@@ -1670,12 +2176,14 @@ def main():
     edges = [o for r in rules for o in r["overrides"]]
     resolved = sum(1 for o in edges if o["targetEncoded"])
     formulas = sum(1 for r in rules if r["formula"] is not None)
+    lifted = sum(1 for r in rules if r.get("acbCond") is not None)
     print(
         f"{CHAPTER} {BLOCK}: {len(rules)} rules ({len(definition_ids)} definitions, {formulas} formulas), "
         f"{len(edges)} override edges ({resolved} resolved inside the block, "
-        f"{len(edges) - resolved} marked unencoded), {len(COMBOS)} combination theorems"
+        f"{len(edges) - resolved} marked unencoded), {len(COMBOS)} combination theorems, "
+        f"{lifted} lifted conditions ({len(COND_CASES)} cond cases + coverage theorem)"
     )
-    print("all quote, override-words and section checks pass")
+    print("all quote, override-words, section, and acbCond checks pass")
 
 
 if __name__ == "__main__":

@@ -28,7 +28,17 @@
   "quote": "having acquired property for some other purpose, has commenced at a later time to use it for the purpose of gaining or producing income",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "or": [
+    {
+     "hasFact": "acquiredOtherCommencedIncome"
+    },
+    {
+     "hasFact": "acquiredIncomeCommencedOther"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-45-1B",
@@ -60,7 +70,17 @@
   "quote": "where property has, since it was acquired by a taxpayer, been regularly used in part for the purpose of gaining or producing income and in part for some other purpose",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "regularlyUsedPartIncomePartOther"
+    },
+    {
+     "hasFact": "propertyDisposedOf"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-45-1C",
@@ -105,7 +125,10 @@
   "quote": "where, at any time after a taxpayer has acquired property, there has been a change in the relation between the use regularly made by the taxpayer of the property for gaining or producing income and the use regularly made of the property for other purposes",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "relationIncomeOtherUseChanged"
+  }
  },
  {
   "id": "ITA-45-1D",
@@ -150,7 +173,10 @@
   "quote": "in applying this subsection in respect of a non-resident taxpayer, a reference to",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "nonResidentTaxpayer"
+  }
  },
  {
   "id": "ITA-45-2",
@@ -212,7 +238,31 @@
   "quote": "For the purposes of this Subdivision and section 13, if a taxpayer elects in respect of any property of the taxpayer in the taxpayer’s return of income for a taxation year under this Part",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "electsInPartIReturn"
+    },
+    {
+     "or": [
+      {
+       "or": [
+        {
+         "hasFact": "s45_1a_iOr13_7bApplies"
+        },
+        {
+         "hasFact": "s45_1c_iiOr13_7d_iApplies"
+        }
+       ]
+      },
+      {
+       "hasFact": "rescindsElectionInSubsequentReturn"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "ITA-45-3",
@@ -251,7 +301,40 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "and": [
+        {
+         "hasFact": "acquiredInWholeOrPartForIncome"
+        },
+        {
+         "hasFact": "ceasesIncomeBecomesPrincipalResidence"
+        }
+       ]
+      },
+      {
+       "hasFact": "notifiedOnOrBeforeFilingDueDate"
+      }
+     ]
+    },
+    {
+     "or": [
+      {
+       "not": {
+        "hasFact": "ministerialDemandSent"
+       }
+      },
+      {
+       "daysAfterDemandAtMost": 90
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "ITA-45-4",
@@ -283,7 +366,17 @@
   "quote": "Notwithstanding subsection 45(3), an election described in that subsection shall be deemed not to have been made in respect of a change in use of property if any deduction in respect of the property has been allowed for any taxation year ending after 1984 and on or before the change in use",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "ccaYearEndAfter": 1984
+    },
+    {
+     "hasFact": "ccaAllowedToTaxpayerSpouseOrTrust"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-46-2A",
@@ -337,7 +430,19 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "disposedPartOfPupRetainedPart"
+    },
+    {
+     "not": {
+      "hasFact": "excludedGiftPupUnder46_5"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-46-2B",
@@ -391,7 +496,19 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "disposedPartOfPupRetainedPart"
+    },
+    {
+     "not": {
+      "hasFact": "excludedGiftPupUnder46_5"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-46-3",
@@ -430,7 +547,24 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "hasFact": "pupOrdinarilyDisposedAsSet"
+      },
+      {
+       "hasFact": "multiDispToOnePersonOrNonArmLengthGroup"
+      }
+     ]
+    },
+    {
+     "pupSetFmvAbove": 1000
+    }
+   ]
+  }
  },
  {
   "id": "ITA-46-4",
@@ -455,7 +589,17 @@
   "quote": "the amount of the gain or loss, as the case may be, shall be deemed to be the amount that it would have been but for the decrease.",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "pupFmvDecreaseInCorpPartnershipOrTrust"
+    },
+    {
+     "hasFact": "reasonablyRegardedAffectsShareOrInterestGainLoss"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-47-1",
@@ -490,7 +634,17 @@
   "defLinks": [
    "ITA-47-2",
    "ITA-47-3"
-  ]
+  ],
+  "acbCond": {
+   "and": [
+    {
+     "eventYearAfter": 1971
+    },
+    {
+     "hasFact": "ownsIdenticalAndAcquiresNewIdentical"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-47-2",
@@ -521,7 +675,10 @@
   "quote": "where a group of identical properties referred to in that subsection is a group of identical bonds, debentures, bills, notes or similar obligations issued by a debtor, subparagraph 47(1)(b)(ii) shall be read as follows",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "identicalDebtObligationsOfDebtor"
+  }
  },
  {
   "id": "ITA-47-3",
@@ -546,7 +703,31 @@
   "quote": "a security (within the meaning assigned by subsection 7(7)) acquired by a taxpayer after February 27, 2000 is deemed not to be identical to any other security acquired by the taxpayer",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "hasFact": "s7_7Security"
+      },
+      {
+       "eventDateAfter": 20000227
+      }
+     ]
+    },
+    {
+     "or": [
+      {
+       "hasFact": "s7_1_1Or1_5Or8Or147_10_1Applies"
+      },
+      {
+       "hasFact": "s7_1_31Applies"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "ITA-47.1-26.1",
@@ -562,7 +743,10 @@
   "quote": "Words and expressions used in subsections 47.1(27) and 47.1(28) have the meanings assigned to them by subsections 47.1(1) to (26)",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "applying47_1_27Or28Consistent"
+  }
  },
  {
   "id": "ITA-47.1-27",
@@ -595,7 +779,10 @@
   "amounts": [],
   "defLinks": [
    "ITA-47.1-26.1"
-  ]
+  ],
+  "acbCond": {
+   "hasFact": "former47_1_10fAppliedPre1986IsipTerm"
+  }
  },
  {
   "id": "ITA-47.1-28",
@@ -649,7 +836,10 @@
   "amounts": [],
   "defLinks": [
    "ITA-47.1-26.1"
-  ]
+  ],
+  "acbCond": {
+   "hasFact": "isipParticipantOnJan1_1986"
+  }
  },
  {
   "id": "ITA-48.1-1",
@@ -705,7 +895,24 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "hasFact": "individualOwnsCapitalShare"
+      },
+      {
+       "hasFact": "sbcCeasesBecauseListedOnDesignatedExchange"
+      }
+     ]
+    },
+    {
+     "hasFact": "electsInPrescribedForm48_1"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-48.1-2",
@@ -721,7 +928,10 @@
   "quote": "An election made under subsection 48.1(1) by an individual for a taxation year shall be made on or before the individual’s filing-due date for the year.",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "elected48_1ForYear"
+  }
  },
  {
   "id": "ITA-48.1-3",
@@ -752,7 +962,31 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "and": [
+        {
+         "hasFact": "notElectedByFilingDueDate"
+        },
+        {
+         "yearsAfterFilingDueDateAtMost": 2
+        }
+       ]
+      },
+      {
+       "hasFact": "electsInPrescribedForm48_1"
+      }
+     ]
+    },
+    {
+     "hasFact": "paidEstimatedPenaltyWithLateElection"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-48.1-4",
@@ -815,7 +1049,17 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "lateFiled48_1_3aElection"
+    },
+    {
+     "monthsLatePositive": true
+    }
+   ]
+  }
  },
  {
   "id": "ITA-48.1-5",
@@ -841,7 +1085,17 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "lateFiled48_1_3aElection"
+    },
+    {
+     "hasFact": "noticeOfAssessmentForUnpaidExcess"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-49-1",
@@ -880,7 +1134,37 @@
   "quote": "Subject to subsections 49(3) and 49(3.1), for the purposes of this Subdivision, the granting of an option, other than",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "and": [
+        {
+         "hasFact": "grantsOption"
+        },
+        {
+         "not": {
+          "hasFact": "optionForPrincipalResidence"
+         }
+        }
+       ]
+      },
+      {
+       "not": {
+        "hasFact": "corpOptionToIssueOwnSharesOrDebt"
+       }
+      }
+     ]
+    },
+    {
+     "not": {
+      "hasFact": "trustOptionToIssueOwnUnits"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-49-2",
@@ -919,7 +1203,28 @@
   "quote": "If at any time an option described in paragraph (1)(b) expires, the corporation that granted the option is deemed to have disposed of capital property at that time",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "hasFact": "s49_1bOptionExpires"
+      },
+      {
+       "not": {
+        "hasFact": "armLengthAtGrantAndExpiry"
+       }
+      }
+     ]
+    },
+    {
+     "not": {
+      "hasFact": "resourceExpenseConsiderationAgreement"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-49-2.1",
@@ -951,7 +1256,17 @@
   "quote": "If, at a particular time, an option referred to in paragraph (1)(c) expires, and the option is held at that time by a person who does not deal at arm’s length with the trust",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "s49_1cOptionExpires"
+    },
+    {
+     "hasFact": "nonArmLengthWithTrustAtExpiryOrGrant"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-49-3",
@@ -975,7 +1290,10 @@
   "quote": "Where an option to acquire property is exercised so that property is disposed of by a taxpayer",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "optionToAcquireExercised"
+  }
  },
  {
   "id": "ITA-49-3.01",
@@ -991,7 +1309,10 @@
   "quote": "Where at any time a taxpayer exercises an option to acquire a specified property",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "exercisesOptionToAcquireSpecifiedProperty"
+  }
  },
  {
   "id": "ITA-49-3.1",
@@ -1015,7 +1336,10 @@
   "quote": "Where an option to dispose of property is exercised so that property is disposed of by a taxpayer",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "optionToDisposeExercised"
+  }
  },
  {
   "id": "ITA-49-3.2",
@@ -1041,7 +1365,31 @@
   "quote": "Where an individual (other than a trust) who disposes of property pursuant to the exercise of an option that was granted by the individual before February 23, 1994 so elects",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "and": [
+        {
+         "hasFact": "individualOtherThanTrust"
+        },
+        {
+         "hasFact": "disposesPropertyOnOptionExercise"
+        }
+       ]
+      },
+      {
+       "eventDateBefore": 19940223
+      }
+     ]
+    },
+    {
+     "hasFact": "electsInDispositionYearReturn"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-49-4",
@@ -1059,7 +1407,24 @@
   "quote": "such reassessment of the taxpayer’s tax, interest or penalties for the year shall be made as is necessary to give effect to the exclusion.",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "hasFact": "optionGrantedInitialExercisedSubsequentYear"
+      },
+      {
+       "hasFact": "filedInitialYearReturnUnder150"
+      }
+     ]
+    },
+    {
+     "hasFact": "filedAmendedInitialReturnBySubsequentDeadline"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-49-5",
@@ -1105,7 +1470,17 @@
   "quote": "Where a taxpayer has granted an option (in this subsection referred to as the",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "grantedOriginalOptionUnder49_1Or2Or2_1"
+    },
+    {
+     "hasFact": "grantsExtensionOrRenewalOfOriginalOption"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-50-1",
@@ -1151,7 +1526,38 @@
   "quote": "the taxpayer shall be deemed to have disposed of the debt or the share, as the case may be, at the end of the year for proceeds equal to nil and to have reacquired it immediately after the end of the year at a cost equal to nil.",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "elects50_1InReturn"
+    },
+    {
+     "or": [
+      {
+       "or": [
+        {
+         "or": [
+          {
+           "hasFact": "nonPupBadDebtAtYearEnd"
+          },
+          {
+           "hasFact": "nonPupShareCorpBankrupt"
+          }
+         ]
+        },
+        {
+         "hasFact": "nonPupShareWuraS6InsolventWindingUp"
+        }
+       ]
+      },
+      {
+       "hasFact": "nonPupShareInsolventNoBizNilFmvExpectedDissolution"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "ITA-50-1.1",
@@ -1189,7 +1595,24 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "hasFact": "deemedDisposedUnder50_1b_iii"
+      },
+      {
+       "monthsSinceDeemedDispAtMost": 24
+      }
+     ]
+    },
+    {
+     "hasFact": "ownsShareWhenCorpOrControlledResumesBusiness"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-50-2",
@@ -1230,7 +1653,17 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "pupDebtArmLengthDebtorAtYearEnd"
+    },
+    {
+     "hasFact": "establishedBadDebtInYear"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-50-3",
@@ -1261,7 +1694,10 @@
   "quote": "Each trust that was at the end of 1985 governed by a registered home ownership savings plan",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "trustGovernedByRhospEndOf1985"
+  }
  },
  {
   "id": "ITA-51-1",
@@ -1321,7 +1757,44 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "and": [
+        {
+         "or": [
+          {
+           "hasFact": "acquiresShareInExchangeForCorpShare"
+          },
+          {
+           "hasFact": "acquiresShareInExchangeForConvertibleCorpDebt"
+          }
+         ]
+        },
+        {
+         "not": {
+          "hasFact": "receivedNonShareConsideration"
+         }
+        }
+       ]
+      },
+      {
+       "not": {
+        "hasFact": "s51_2Applies"
+       }
+      }
+     ]
+    },
+    {
+     "not": {
+      "hasFact": "s51_4Applies"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-51-2D",
@@ -1371,7 +1844,33 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "and": [
+        {
+         "hasFact": "s51_1WouldOtherwiseApply"
+        },
+        {
+         "fmvBeforeExceedsAfter": true
+        }
+       ]
+      },
+      {
+       "hasFact": "excessRegardedAsBenefitToRelatedPerson"
+      }
+     ]
+    },
+    {
+     "not": {
+      "hasFact": "s51_4Applies"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-51-2EF",
@@ -1425,7 +1924,19 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "s51_2ConditionsACApply"
+    },
+    {
+     "not": {
+      "hasFact": "s51_4Applies"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-51-3A",
@@ -1458,7 +1969,17 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "s51_1AppliesToOldShareExchange"
+    },
+    {
+     "hasFact": "atOrAfterExchangeTime"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-51-3B",
@@ -1491,7 +2012,17 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "s51_1AppliesToOldShareExchange"
+    },
+    {
+     "hasFact": "atOrAfterExchangeTime"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-51-4",
@@ -1522,7 +2053,10 @@
   "quote": "Subsections 51(1) and 51(2) do not apply to any exchange to which subsection 85(1) or 85(2) or section 86 applies.",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "s85_1Or85_2Or86Applies"
+  }
  },
  {
   "id": "ITA-51.1-DEBT",
@@ -1548,7 +2082,17 @@
   "quote": "the cost to the taxpayer of the new obligation and the proceeds of disposition of the convertible obligation shall be deemed to be equal to the adjusted cost base to the taxpayer of the convertible obligation immediately before the exchange.",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "exchangesDebtorDebtForSameDebtorDebtWithRight"
+    },
+    {
+     "principalAmountsEqual": true
+    }
+   ]
+  }
  },
  {
   "id": "ITA-52-1",
@@ -1589,7 +2133,33 @@
   "quote": "In applying this Subdivision, an amount equal to the particular amount described by paragraph (d) shall be added in computing the cost at any time to a taxpayer of a property",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "and": [
+        {
+         "eventYearAfter": 1971
+        },
+        {
+         "hasFact": "amountNotPreviouslyAddedToCostOrAcb"
+        }
+       ]
+      },
+      {
+       "not": {
+        "hasFact": "excludedPropertyUnder52_1"
+       }
+      }
+     ]
+    },
+    {
+     "hasFact": "amountIncludedInIncomeOrPartXIII"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-52-2",
@@ -1628,7 +2198,26 @@
   "quote": "Where any property has, after 1971, been received by a shareholder of a corporation at any time as, on account or in lieu of payment of, or in satisfaction of, a dividend payable in kind (other than a stock dividend)",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "eventYearAfter": 1971
+      },
+      {
+       "hasFact": "shareholderReceivedDividendInKind"
+      }
+     ]
+    },
+    {
+     "not": {
+      "hasFact": "isStockDividend"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-52-3A",
@@ -1662,7 +2251,40 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "eventYearAfter": 1971
+      },
+      {
+       "hasFact": "shareholderReceivedStockDividend"
+      }
+     ]
+    },
+    {
+     "or": [
+      {
+       "and": [
+        {
+         "hasFact": "shareholderIsIndividual"
+        },
+        {
+         "hasFact": "stockDividendIsDividend"
+        }
+       ]
+      },
+      {
+       "not": {
+        "hasFact": "stockDividendIsDividend"
+       }
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "ITA-52-3B",
@@ -1752,7 +2374,33 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "and": [
+        {
+         "eventYearAfter": 1971
+        },
+        {
+         "hasFact": "shareholderReceivedStockDividend"
+        }
+       ]
+      },
+      {
+       "not": {
+        "hasFact": "shareholderIsIndividual"
+       }
+      }
+     ]
+    },
+    {
+     "hasFact": "stockDividendIsDividend"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-52-4",
@@ -1776,7 +2424,17 @@
   "quote": "Where any property has been acquired by a taxpayer at any time after 1971 as a prize in connection with a lottery scheme, the taxpayer shall be deemed to have acquired the property at a cost to the taxpayer equal to its fair market value at that time.",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "eventYearAfter": 1971
+    },
+    {
+     "hasFact": "acquiredAsLotteryPrize"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-52-7",
@@ -1817,7 +2475,10 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "corpDisposesUnder219_1lReceivesShare"
+  }
  },
  {
   "id": "ITA-52-8",
@@ -1857,7 +2518,26 @@
   "quote": "Notwithstanding any other provision of this Act, where at any time a corporation becomes resident in Canada, the cost to any shareholder who is not at that time resident in Canada",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "hasFact": "corpBecomesResidentInCanada"
+      },
+      {
+       "hasFact": "shareholderNonResidentAtTime"
+      }
+     ]
+    },
+    {
+     "not": {
+      "hasFact": "shareWasTcpImmediatelyBefore"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-53-1A",
@@ -1895,7 +2575,10 @@
   "amounts": [],
   "defLinks": [
    "ITA-53-1.1"
-  ]
+  ],
+  "acbCond": {
+   "hasFact": "s53_1aBranchApplies"
+  }
  },
  {
   "id": "ITA-53-1B",
@@ -1944,7 +2627,10 @@
   ],
   "defLinks": [
    "ITA-53-1.2"
-  ]
+  ],
+  "acbCond": {
+   "hasFact": "s53_1bBranchApplies"
+  }
  },
  {
   "id": "ITA-53-1.1",
@@ -1979,7 +2665,26 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "eventDateBefore": 19740507
+      },
+      {
+       "hasFact": "s85ElectionMadeForProperty"
+      }
+     ]
+    },
+    {
+     "not": {
+      "hasFact": "considerationIncludedCorpShares"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-53-1.2",
@@ -2010,7 +2715,17 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "appliedForS53_1rPre2005FlowThrough"
+    },
+    {
+     "hasFact": "totalFmvOfFlowThroughInterestsIsNil"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-53-2A",
@@ -2045,7 +2760,10 @@
    "ITA-53-4",
    "ITA-53-5",
    "ITA-53-6"
-  ]
+  ],
+  "acbCond": {
+   "hasFact": "s53_2aBranchApplies"
+  }
  },
  {
   "id": "ITA-53-2B",
@@ -2091,7 +2809,10 @@
     100
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "hasFact": "s53_2bBranchApplies"
+  }
  },
  {
   "id": "ITA-53-2.1",
@@ -2133,7 +2854,33 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "and": [
+        {
+         "hasFact": "receivesS12_1xAmountForNonDepreciableProperty"
+        },
+        {
+         "acqWithin3PriorOrFollowingYear": true
+        }
+       ]
+      },
+      {
+       "hasFact": "elects53_2_1ByReturnDueDate"
+      }
+     ]
+    },
+    {
+     "not": {
+      "hasFact": "disposedPropertyBeforeYear"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-53-4",
@@ -2160,7 +2907,24 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "hasFact": "vendorDisposesSpecifiedProperty"
+      },
+      {
+       "hasFact": "proceedsUnderListed53_4Rollover"
+      }
+     ]
+    },
+    {
+     "hasFact": "transfereeAcquiresOrReacquiresProperty"
+    }
+   ]
+  }
  },
  {
   "id": "ITA-53-5",
@@ -2195,7 +2959,26 @@
    ]
   },
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "and": [
+      {
+       "hasFact": "vendorDisposesSpecifiedProperty"
+      },
+      {
+       "hasFact": "vendorTransfereeNonArmLengthBeforeDisp"
+      }
+     ]
+    },
+    {
+     "not": {
+      "hasFact": "proceedsUnderListed53_4Rollover"
+     }
+    }
+   ]
+  }
  },
  {
   "id": "ITA-53-6",
@@ -2226,6 +3009,16 @@
     1
    ]
   ],
-  "defLinks": []
+  "defLinks": [],
+  "acbCond": {
+   "and": [
+    {
+     "hasFact": "amalgamatedCorpAcquiresSpecifiedProperty"
+    },
+    {
+     "hasFact": "predecessor53_2g1NotOtherwiseDeducted"
+    }
+   ]
+  }
  }
 ]

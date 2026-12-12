@@ -29,7 +29,8 @@ def rule_ITA_45_1A : Rule :=
     quote := "having acquired property for some other purpose, has commenced at a later time to use it for the purpose of gaining or producing income",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.or (AcbCond.hasFact .acquiredOtherCommencedIncome) (AcbCond.hasFact .acquiredIncomeCommencedOther)) }
 
 def rule_ITA_45_1B : Rule :=
   { id := "ITA-45-1B",
@@ -46,7 +47,8 @@ def rule_ITA_45_1B : Rule :=
     quote := "where property has, since it was acquired by a taxpayer, been regularly used in part for the purpose of gaining or producing income and in part for some other purpose",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .regularlyUsedPartIncomePartOther) (AcbCond.hasFact .propertyDisposedOf)) }
 
 def rule_ITA_45_1C : Rule :=
   { id := "ITA-45-1C",
@@ -65,7 +67,8 @@ def rule_ITA_45_1C : Rule :=
     quote := "where, at any time after a taxpayer has acquired property, there has been a change in the relation between the use regularly made by the taxpayer of the property for gaining or producing income and the use regularly made of the property for other purposes",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .relationIncomeOtherUseChanged) }
 
 def rule_ITA_45_1D : Rule :=
   { id := "ITA-45-1D",
@@ -84,7 +87,8 @@ def rule_ITA_45_1D : Rule :=
     quote := "in applying this subsection in respect of a non-resident taxpayer, a reference to",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .nonResidentTaxpayer) }
 
 def rule_ITA_45_2 : Rule :=
   { id := "ITA-45-2",
@@ -105,7 +109,8 @@ def rule_ITA_45_2 : Rule :=
     quote := "For the purposes of this Subdivision and section 13, if a taxpayer elects in respect of any property of the taxpayer in the taxpayer’s return of income for a taxation year under this Part",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .electsInPartIReturn) (AcbCond.or (AcbCond.or (AcbCond.hasFact .s45_1a_iOr13_7bApplies) (AcbCond.hasFact .s45_1c_iiOr13_7d_iApplies)) (AcbCond.hasFact .rescindsElectionInSubsequentReturn))) }
 
 def rule_ITA_45_3 : Rule :=
   { id := "ITA-45-3",
@@ -122,7 +127,8 @@ def rule_ITA_45_3 : Rule :=
     quote := "If at any time a property that was acquired by a taxpayer for the purpose of gaining or producing income, or that was acquired in part for that purpose, ceases in whole or in part to be used for that purpose and becomes, or becomes part of, the principal residence of the taxpayer",
     formula := none,
     amounts := [("ministerial demand election deadline in days", ⟨90, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.and (AcbCond.hasFact .acquiredInWholeOrPartForIncome) (AcbCond.hasFact .ceasesIncomeBecomesPrincipalResidence)) (AcbCond.hasFact .notifiedOnOrBeforeFilingDueDate)) (AcbCond.or (AcbCond.not (AcbCond.hasFact .ministerialDemandSent)) (AcbCond.daysAfterDemandAtMost 90))) }
 
 def rule_ITA_45_4 : Rule :=
   { id := "ITA-45-4",
@@ -139,7 +145,8 @@ def rule_ITA_45_4 : Rule :=
     quote := "Notwithstanding subsection 45(3), an election described in that subsection shall be deemed not to have been made in respect of a change in use of property if any deduction in respect of the property has been allowed for any taxation year ending after 1984 and on or before the change in use",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.ccaYearEndAfter 1984) (AcbCond.hasFact .ccaAllowedToTaxpayerSpouseOrTrust)) }
 
 def rule_ITA_46_2A : Rule :=
   { id := "ITA-46-2A",
@@ -156,7 +163,8 @@ def rule_ITA_46_2A : Rule :=
     quote := "the adjusted cost base to the taxpayer, immediately before the disposition, of the part so disposed of shall be deemed to be the greater of",
     formula := some (Expr.greater (Expr.var "partAcb") (Expr.mul (Expr.var "partAcbFraction") (Expr.lit ⟨1000, 1⟩))),
     amounts := [("personal-use property floor base", ⟨1000, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .disposedPartOfPupRetainedPart) (AcbCond.not (AcbCond.hasFact .excludedGiftPupUnder46_5))) }
 
 def rule_ITA_46_2B : Rule :=
   { id := "ITA-46-2B",
@@ -173,7 +181,8 @@ def rule_ITA_46_2B : Rule :=
     quote := "the proceeds of disposition of the part so disposed of shall be deemed to be the greater of",
     formula := some (Expr.greater (Expr.var "partProceeds") (Expr.mul (Expr.var "partAcbFraction") (Expr.lit ⟨1000, 1⟩))),
     amounts := [("personal-use property floor base", ⟨1000, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .disposedPartOfPupRetainedPart) (AcbCond.not (AcbCond.hasFact .excludedGiftPupUnder46_5))) }
 
 def rule_ITA_46_3 : Rule :=
   { id := "ITA-46-3",
@@ -190,7 +199,8 @@ def rule_ITA_46_3 : Rule :=
     quote := "the properties shall be deemed to be a single personal-use property and each such disposition shall be deemed to be a disposition of a part of that property.",
     formula := none,
     amounts := [("set total FMV threshold", ⟨1000, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.hasFact .pupOrdinarilyDisposedAsSet) (AcbCond.hasFact .multiDispToOnePersonOrNonArmLengthGroup)) (AcbCond.pupSetFmvAbove 1000)) }
 
 def rule_ITA_46_4 : Rule :=
   { id := "ITA-46-4",
@@ -206,7 +216,8 @@ def rule_ITA_46_4 : Rule :=
     quote := "the amount of the gain or loss, as the case may be, shall be deemed to be the amount that it would have been but for the decrease.",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .pupFmvDecreaseInCorpPartnershipOrTrust) (AcbCond.hasFact .reasonablyRegardedAffectsShareOrInterestGainLoss)) }
 
 def rule_ITA_47_1 : Rule :=
   { id := "ITA-47-1",
@@ -223,7 +234,8 @@ def rule_ITA_47_1 : Rule :=
     quote := "for the purposes of computing, at any subsequent time, the adjusted cost base of the taxpayer of each such identical property",
     formula := none,
     amounts := [],
-    defLinks := ["ITA-47-2", "ITA-47-3"] }
+    defLinks := ["ITA-47-2", "ITA-47-3"],
+    acbCond := some (AcbCond.and (AcbCond.eventYearAfter 1971) (AcbCond.hasFact .ownsIdenticalAndAcquiresNewIdentical)) }
 
 def rule_ITA_47_2 : Rule :=
   { id := "ITA-47-2",
@@ -240,7 +252,8 @@ def rule_ITA_47_2 : Rule :=
     quote := "where a group of identical properties referred to in that subsection is a group of identical bonds, debentures, bills, notes or similar obligations issued by a debtor, subparagraph 47(1)(b)(ii) shall be read as follows",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .identicalDebtObligationsOfDebtor) }
 
 def rule_ITA_47_3 : Rule :=
   { id := "ITA-47-3",
@@ -256,7 +269,8 @@ def rule_ITA_47_3 : Rule :=
     quote := "a security (within the meaning assigned by subsection 7(7)) acquired by a taxpayer after February 27, 2000 is deemed not to be identical to any other security acquired by the taxpayer",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.hasFact .s7_7Security) (AcbCond.eventDateAfter 20000227)) (AcbCond.or (AcbCond.hasFact .s7_1_1Or1_5Or8Or147_10_1Applies) (AcbCond.hasFact .s7_1_31Applies))) }
 
 def rule_ITA_47_1_26_1 : Rule :=
   { id := "ITA-47.1-26.1",
@@ -270,7 +284,8 @@ def rule_ITA_47_1_26_1 : Rule :=
     quote := "Words and expressions used in subsections 47.1(27) and 47.1(28) have the meanings assigned to them by subsections 47.1(1) to (26)",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .applying47_1_27Or28Consistent) }
 
 def rule_ITA_47_1_27 : Rule :=
   { id := "ITA-47.1-27",
@@ -287,7 +302,8 @@ def rule_ITA_47_1_27 : Rule :=
     quote := "Notwithstanding any other provision of this Act, where paragraph 47.1(10)(f) of the Income Tax Act",
     formula := none,
     amounts := [],
-    defLinks := ["ITA-47.1-26.1"] }
+    defLinks := ["ITA-47.1-26.1"],
+    acbCond := some (AcbCond.hasFact .former47_1_10fAppliedPre1986IsipTerm) }
 
 def rule_ITA_47_1_28 : Rule :=
   { id := "ITA-47.1-28",
@@ -307,7 +323,8 @@ def rule_ITA_47_1_28 : Rule :=
     quote := "Where a taxpayer was a participant under a Plan on January 1, 1986, the following rules apply:",
     formula := none,
     amounts := [],
-    defLinks := ["ITA-47.1-26.1"] }
+    defLinks := ["ITA-47.1-26.1"],
+    acbCond := some (AcbCond.hasFact .isipParticipantOnJan1_1986) }
 
 def rule_ITA_48_1_1 : Rule :=
   { id := "ITA-48.1-1",
@@ -325,7 +342,8 @@ def rule_ITA_48_1_1 : Rule :=
     quote := "the individual is deemed, except for the purposes of sections 7 and 35, paragraph 110(1)(d.1) and subsections 120.4(4) and (5)",
     formula := some (Expr.greater (Expr.var "acb") (Expr.lesser (Expr.var "fmv") (Expr.var "designated"))),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.hasFact .individualOwnsCapitalShare) (AcbCond.hasFact .sbcCeasesBecauseListedOnDesignatedExchange)) (AcbCond.hasFact .electsInPrescribedForm48_1)) }
 
 def rule_ITA_48_1_2 : Rule :=
   { id := "ITA-48.1-2",
@@ -339,7 +357,8 @@ def rule_ITA_48_1_2 : Rule :=
     quote := "An election made under subsection 48.1(1) by an individual for a taxation year shall be made on or before the individual’s filing-due date for the year.",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .elected48_1ForYear) }
 
 def rule_ITA_48_1_3 : Rule :=
   { id := "ITA-48.1-3",
@@ -355,7 +374,8 @@ def rule_ITA_48_1_3 : Rule :=
     quote := "the election shall be deemed for the purposes of subsections 48.1(1) and 48.1(2) to have been made on that day if, on or before the day that is 2 years after that day",
     formula := none,
     amounts := [("late election maximum window in years", ⟨2, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.and (AcbCond.hasFact .notElectedByFilingDueDate) (AcbCond.yearsAfterFilingDueDateAtMost 2)) (AcbCond.hasFact .electsInPrescribedForm48_1)) (AcbCond.hasFact .paidEstimatedPenaltyWithLateElection)) }
 
 def rule_ITA_48_1_4 : Rule :=
   { id := "ITA-48.1-4",
@@ -369,7 +389,8 @@ def rule_ITA_48_1_4 : Rule :=
     quote := "For the purposes of this section, the penalty in respect of an election referred to in paragraph 48.1(3)(a) is an amount equal to the lesser of",
     formula := some (Expr.lesser (Expr.mul (Expr.rate ⟨1, 400⟩ (Expr.excess (Expr.var "proceeds48_1") (Expr.var "acb"))) (Expr.var "monthsLate")) (Expr.mul (Expr.lit ⟨100, 1⟩) (Expr.var "monthsLate"))),
     amounts := [("monthly penalty rate", ⟨1, 400⟩), ("monthly penalty dollar cap", ⟨100, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .lateFiled48_1_3aElection) (AcbCond.monthsLatePositive)) }
 
 def rule_ITA_48_1_5 : Rule :=
   { id := "ITA-48.1-5",
@@ -383,7 +404,8 @@ def rule_ITA_48_1_5 : Rule :=
     quote := "The Minister shall, with all due dispatch, examine each election referred to in paragraph 48.1(3)(a), assess the penalty payable and send a notice of assessment to the individual",
     formula := some (Expr.excess (Expr.var "assessedPenalty") (Expr.var "previouslyPaid")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .lateFiled48_1_3aElection) (AcbCond.hasFact .noticeOfAssessmentForUnpaidExcess)) }
 
 def rule_ITA_49_1 : Rule :=
   { id := "ITA-49-1",
@@ -401,7 +423,8 @@ def rule_ITA_49_1 : Rule :=
     quote := "Subject to subsections 49(3) and 49(3.1), for the purposes of this Subdivision, the granting of an option, other than",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.and (AcbCond.hasFact .grantsOption) (AcbCond.not (AcbCond.hasFact .optionForPrincipalResidence))) (AcbCond.not (AcbCond.hasFact .corpOptionToIssueOwnSharesOrDebt))) (AcbCond.not (AcbCond.hasFact .trustOptionToIssueOwnUnits))) }
 
 def rule_ITA_49_2 : Rule :=
   { id := "ITA-49-2",
@@ -419,7 +442,8 @@ def rule_ITA_49_2 : Rule :=
     quote := "If at any time an option described in paragraph (1)(b) expires, the corporation that granted the option is deemed to have disposed of capital property at that time",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.hasFact .s49_1bOptionExpires) (AcbCond.not (AcbCond.hasFact .armLengthAtGrantAndExpiry))) (AcbCond.not (AcbCond.hasFact .resourceExpenseConsiderationAgreement))) }
 
 def rule_ITA_49_2_1 : Rule :=
   { id := "ITA-49-2.1",
@@ -436,7 +460,8 @@ def rule_ITA_49_2_1 : Rule :=
     quote := "If, at a particular time, an option referred to in paragraph (1)(c) expires, and the option is held at that time by a person who does not deal at arm’s length with the trust",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .s49_1cOptionExpires) (AcbCond.hasFact .nonArmLengthWithTrustAtExpiryOrGrant)) }
 
 def rule_ITA_49_3 : Rule :=
   { id := "ITA-49-3",
@@ -452,7 +477,8 @@ def rule_ITA_49_3 : Rule :=
     quote := "Where an option to acquire property is exercised so that property is disposed of by a taxpayer",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .optionToAcquireExercised) }
 
 def rule_ITA_49_3_01 : Rule :=
   { id := "ITA-49-3.01",
@@ -466,7 +492,8 @@ def rule_ITA_49_3_01 : Rule :=
     quote := "Where at any time a taxpayer exercises an option to acquire a specified property",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .exercisesOptionToAcquireSpecifiedProperty) }
 
 def rule_ITA_49_3_1 : Rule :=
   { id := "ITA-49-3.1",
@@ -482,7 +509,8 @@ def rule_ITA_49_3_1 : Rule :=
     quote := "Where an option to dispose of property is exercised so that property is disposed of by a taxpayer",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .optionToDisposeExercised) }
 
 def rule_ITA_49_3_2 : Rule :=
   { id := "ITA-49-3.2",
@@ -498,7 +526,8 @@ def rule_ITA_49_3_2 : Rule :=
     quote := "Where an individual (other than a trust) who disposes of property pursuant to the exercise of an option that was granted by the individual before February 23, 1994 so elects",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.and (AcbCond.hasFact .individualOtherThanTrust) (AcbCond.hasFact .disposesPropertyOnOptionExercise)) (AcbCond.eventDateBefore 19940223)) (AcbCond.hasFact .electsInDispositionYearReturn)) }
 
 def rule_ITA_49_4 : Rule :=
   { id := "ITA-49-4",
@@ -512,7 +541,8 @@ def rule_ITA_49_4 : Rule :=
     quote := "such reassessment of the taxpayer’s tax, interest or penalties for the year shall be made as is necessary to give effect to the exclusion.",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.hasFact .optionGrantedInitialExercisedSubsequentYear) (AcbCond.hasFact .filedInitialYearReturnUnder150)) (AcbCond.hasFact .filedAmendedInitialReturnBySubsequentDeadline)) }
 
 def rule_ITA_49_5 : Rule :=
   { id := "ITA-49-5",
@@ -531,7 +561,8 @@ def rule_ITA_49_5 : Rule :=
     quote := "Where a taxpayer has granted an option (in this subsection referred to as the",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .grantedOriginalOptionUnder49_1Or2Or2_1) (AcbCond.hasFact .grantsExtensionOrRenewalOfOriginalOption)) }
 
 def rule_ITA_50_1 : Rule :=
   { id := "ITA-50-1",
@@ -550,7 +581,8 @@ def rule_ITA_50_1 : Rule :=
     quote := "the taxpayer shall be deemed to have disposed of the debt or the share, as the case may be, at the end of the year for proceeds equal to nil and to have reacquired it immediately after the end of the year at a cost equal to nil.",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .elects50_1InReturn) (AcbCond.or (AcbCond.or (AcbCond.or (AcbCond.hasFact .nonPupBadDebtAtYearEnd) (AcbCond.hasFact .nonPupShareCorpBankrupt)) (AcbCond.hasFact .nonPupShareWuraS6InsolventWindingUp)) (AcbCond.hasFact .nonPupShareInsolventNoBizNilFmvExpectedDissolution))) }
 
 def rule_ITA_50_1_1 : Rule :=
   { id := "ITA-50-1.1",
@@ -567,7 +599,8 @@ def rule_ITA_50_1_1 : Rule :=
     quote := "the taxpayer or the person, as the case may be, shall be deemed to have disposed of the share at that earliest time for proceeds of disposition equal to its adjusted cost base",
     formula := none,
     amounts := [("business resumption recapture window in months", ⟨24, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.hasFact .deemedDisposedUnder50_1b_iii) (AcbCond.monthsSinceDeemedDispAtMost 24)) (AcbCond.hasFact .ownsShareWhenCorpOrControlledResumesBusiness)) }
 
 def rule_ITA_50_2 : Rule :=
   { id := "ITA-50-2",
@@ -584,7 +617,8 @@ def rule_ITA_50_2 : Rule :=
     quote := "Where at the end of a taxation year a debt that is a personal-use property of a taxpayer is owing to the taxpayer by a person with whom the taxpayer deals at arm’s length",
     formula := some (Expr.excess (Expr.var "debtAcb") (Expr.var "pupDispositionGain")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .pupDebtArmLengthDebtorAtYearEnd) (AcbCond.hasFact .establishedBadDebtInYear)) }
 
 def rule_ITA_50_3 : Rule :=
   { id := "ITA-50-3",
@@ -601,7 +635,8 @@ def rule_ITA_50_3 : Rule :=
     quote := "Each trust that was at the end of 1985 governed by a registered home ownership savings plan",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .trustGovernedByRhospEndOf1985) }
 
 def rule_ITA_51_1 : Rule :=
   { id := "ITA-51-1",
@@ -621,7 +656,8 @@ def rule_ITA_51_1 : Rule :=
     quote := "except for the purposes of subsections 20(21) and 44.1(6) and (7) and paragraph 94(2)(m), the exchange is deemed not to be a disposition of the convertible property",
     formula := none,
     amounts := [("taxable Canadian property deeming period in months", ⟨60, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.and (AcbCond.or (AcbCond.hasFact .acquiresShareInExchangeForCorpShare) (AcbCond.hasFact .acquiresShareInExchangeForConvertibleCorpDebt)) (AcbCond.not (AcbCond.hasFact .receivedNonShareConsideration))) (AcbCond.not (AcbCond.hasFact .s51_2Applies))) (AcbCond.not (AcbCond.hasFact .s51_4Applies))) }
 
 def rule_ITA_51_2D : Rule :=
   { id := "ITA-51-2D",
@@ -638,7 +674,8 @@ def rule_ITA_51_2D : Rule :=
     quote := "Notwithstanding subsection 51(1), where",
     formula := some (Expr.lesser (Expr.add (Expr.var "acb") (Expr.var "giftPortion")) (Expr.var "fmvOld")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.and (AcbCond.hasFact .s51_1WouldOtherwiseApply) (AcbCond.fmvBeforeExceedsAfter)) (AcbCond.hasFact .excessRegardedAsBenefitToRelatedPerson)) (AcbCond.not (AcbCond.hasFact .s51_4Applies))) }
 
 def rule_ITA_51_2EF : Rule :=
   { id := "ITA-51-2EF",
@@ -655,7 +692,8 @@ def rule_ITA_51_2EF : Rule :=
     quote := "the cost to the taxpayer of all the shares of a particular class acquired in exchange for the convertible property shall be deemed to be that proportion of the lesser of",
     formula := some (Expr.mul (Expr.var "classFmvFraction") (Expr.lesser (Expr.var "acb") (Expr.add (Expr.var "totalNewFmv") (Expr.var "disallowedLoss")))),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .s51_2ConditionsACApply) (AcbCond.not (AcbCond.hasFact .s51_4Applies))) }
 
 def rule_ITA_51_3A : Rule :=
   { id := "ITA-51-3A",
@@ -669,7 +707,8 @@ def rule_ITA_51_3A : Rule :=
     quote := "Where subsection 51(1) applies to the exchange of convertible property described in paragraph 51(1)(a)",
     formula := some (Expr.mul (Expr.excess (Expr.var "totalPucIncrease") (Expr.var "oldPuc")) (Expr.var "pucIncreaseRatio")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .s51_1AppliesToOldShareExchange) (AcbCond.hasFact .atOrAfterExchangeTime)) }
 
 def rule_ITA_51_3B : Rule :=
   { id := "ITA-51-3B",
@@ -683,7 +722,8 @@ def rule_ITA_51_3B : Rule :=
     quote := "there shall be added an amount equal to the lesser of",
     formula := some (Expr.lesser (Expr.excess (Expr.var "actualDeemedDividends") (Expr.var "hypotheticalDeemedDividends")) (Expr.var "priorPucReductions")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .s51_1AppliesToOldShareExchange) (AcbCond.hasFact .atOrAfterExchangeTime)) }
 
 def rule_ITA_51_4 : Rule :=
   { id := "ITA-51-4",
@@ -700,7 +740,8 @@ def rule_ITA_51_4 : Rule :=
     quote := "Subsections 51(1) and 51(2) do not apply to any exchange to which subsection 85(1) or 85(2) or section 86 applies.",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .s85_1Or85_2Or86Applies) }
 
 def rule_ITA_51_1_DEBT : Rule :=
   { id := "ITA-51.1-DEBT",
@@ -716,7 +757,8 @@ def rule_ITA_51_1_DEBT : Rule :=
     quote := "the cost to the taxpayer of the new obligation and the proceeds of disposition of the convertible obligation shall be deemed to be equal to the adjusted cost base to the taxpayer of the convertible obligation immediately before the exchange.",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .exchangesDebtorDebtForSameDebtorDebtWithRight) (AcbCond.principalAmountsEqual)) }
 
 def rule_ITA_52_1 : Rule :=
   { id := "ITA-52-1",
@@ -734,7 +776,8 @@ def rule_ITA_52_1 : Rule :=
     quote := "In applying this Subdivision, an amount equal to the particular amount described by paragraph (d) shall be added in computing the cost at any time to a taxpayer of a property",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.and (AcbCond.eventYearAfter 1971) (AcbCond.hasFact .amountNotPreviouslyAddedToCostOrAcb)) (AcbCond.not (AcbCond.hasFact .excludedPropertyUnder52_1))) (AcbCond.hasFact .amountIncludedInIncomeOrPartXIII)) }
 
 def rule_ITA_52_2 : Rule :=
   { id := "ITA-52-2",
@@ -752,7 +795,8 @@ def rule_ITA_52_2 : Rule :=
     quote := "Where any property has, after 1971, been received by a shareholder of a corporation at any time as, on account or in lieu of payment of, or in satisfaction of, a dividend payable in kind (other than a stock dividend)",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.eventYearAfter 1971) (AcbCond.hasFact .shareholderReceivedDividendInKind)) (AcbCond.not (AcbCond.hasFact .isStockDividend))) }
 
 def rule_ITA_52_3A : Rule :=
   { id := "ITA-52-3A",
@@ -768,7 +812,8 @@ def rule_ITA_52_3A : Rule :=
     quote := "Where a shareholder of a corporation has, after 1971, received a stock dividend in respect of a share owned by the shareholder of the capital stock of the corporation",
     formula := some (Expr.add (Expr.var "stockDividendAmount") (Expr.var "s15_1_1Inclusion")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.eventYearAfter 1971) (AcbCond.hasFact .shareholderReceivedStockDividend)) (AcbCond.or (AcbCond.and (AcbCond.hasFact .shareholderIsIndividual) (AcbCond.hasFact .stockDividendIsDividend)) (AcbCond.not (AcbCond.hasFact .stockDividendIsDividend)))) }
 
 def rule_ITA_52_3B : Rule :=
   { id := "ITA-52-3B",
@@ -785,7 +830,8 @@ def rule_ITA_52_3B : Rule :=
     quote := "the amount that is the lesser of the amount of the stock dividend and its fair market value",
     formula := some (Expr.add (Expr.add (Expr.excess (Expr.lesser (Expr.var "stockDividendAmount") (Expr.var "stockDividendFmv")) (Expr.var "netDeductible112")) (Expr.add (Expr.var "deemedGain55_2c") (Expr.excess (Expr.var "reduction55_2_3b") (Expr.excess (Expr.lesser (Expr.var "stockDividendAmount") (Expr.var "stockDividendFmv")) (Expr.var "netDeductible112"))))) (Expr.var "s15_1_1Inclusion")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.and (AcbCond.eventYearAfter 1971) (AcbCond.hasFact .shareholderReceivedStockDividend)) (AcbCond.not (AcbCond.hasFact .shareholderIsIndividual))) (AcbCond.hasFact .stockDividendIsDividend)) }
 
 def rule_ITA_52_4 : Rule :=
   { id := "ITA-52-4",
@@ -801,7 +847,8 @@ def rule_ITA_52_4 : Rule :=
     quote := "Where any property has been acquired by a taxpayer at any time after 1971 as a prize in connection with a lottery scheme, the taxpayer shall be deemed to have acquired the property at a cost to the taxpayer equal to its fair market value at that time.",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.eventYearAfter 1971) (AcbCond.hasFact .acquiredAsLotteryPrize)) }
 
 def rule_ITA_52_7 : Rule :=
   { id := "ITA-52-7",
@@ -818,7 +865,8 @@ def rule_ITA_52_7 : Rule :=
     quote := "Notwithstanding any other provision of this Act, where a corporation disposes of property to another corporation in a transaction to which paragraph 219(1)(l) applies",
     formula := some (Expr.lesser (Expr.var "costOtherwiseDetermined") (Expr.var "pucIncrease")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .corpDisposesUnder219_1lReceivesShare) }
 
 def rule_ITA_52_8 : Rule :=
   { id := "ITA-52-8",
@@ -836,7 +884,8 @@ def rule_ITA_52_8 : Rule :=
     quote := "Notwithstanding any other provision of this Act, where at any time a corporation becomes resident in Canada, the cost to any shareholder who is not at that time resident in Canada",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.hasFact .corpBecomesResidentInCanada) (AcbCond.hasFact .shareholderNonResidentAtTime)) (AcbCond.not (AcbCond.hasFact .shareWasTcpImmediatelyBefore))) }
 
 def rule_ITA_53_1A : Rule :=
   { id := "ITA-53-1A",
@@ -853,7 +902,8 @@ def rule_ITA_53_1A : Rule :=
     quote := "In computing the adjusted cost base to a taxpayer of property at any time, there shall be added to the cost to the taxpayer of the property such of the following amounts in respect of the property as are applicable:",
     formula := none,
     amounts := [],
-    defLinks := ["ITA-53-1.1"] }
+    defLinks := ["ITA-53-1.1"],
+    acbCond := some (AcbCond.hasFact .s53_1aBranchApplies) }
 
 def rule_ITA_53_1B : Rule :=
   { id := "ITA-53-1B",
@@ -870,7 +920,8 @@ def rule_ITA_53_1B : Rule :=
     quote := "where the property is an interest in a partnership",
     formula := none,
     amounts := [("partnership share threshold for s. 53(1)(e)(xi) land costs", ⟨10, 100⟩), ("twice s. 39.1 taxable-capital-gain or business-income reduction in s. 53(1)(r)(ii)", ⟨2, 1⟩)],
-    defLinks := ["ITA-53-1.2"] }
+    defLinks := ["ITA-53-1.2"],
+    acbCond := some (AcbCond.hasFact .s53_1bBranchApplies) }
 
 def rule_ITA_53_1_1 : Rule :=
   { id := "ITA-53-1.1",
@@ -886,7 +937,8 @@ def rule_ITA_53_1_1 : Rule :=
     quote := "For the purposes of paragraph 53(1)(c), where there has been a disposition of property before May 7, 1974",
     formula := some (Expr.excess (Expr.var "electedAmount") (Expr.var "fmvConsideration")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.eventDateBefore 19740507) (AcbCond.hasFact .s85ElectionMadeForProperty)) (AcbCond.not (AcbCond.hasFact .considerationIncludedCorpShares))) }
 
 def rule_ITA_53_1_2 : Rule :=
   { id := "ITA-53-1.2",
@@ -902,7 +954,8 @@ def rule_ITA_53_1_2 : Rule :=
     quote := "For the purposes of paragraph (1)(r), if the fair market value of all of a taxpayer’s interests in, and shares of the capital stock of, a flow-through entity is nil",
     formula := none,
     amounts := [("deemed FMV per flow-through entity interest or share", ⟨1, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .appliedForS53_1rPre2005FlowThrough) (AcbCond.hasFact .totalFmvOfFlowThroughInterestsIsNil)) }
 
 def rule_ITA_53_2A : Rule :=
   { id := "ITA-53-2A",
@@ -918,7 +971,8 @@ def rule_ITA_53_2A : Rule :=
     quote := "In computing the adjusted cost base to a taxpayer of property at any time, there shall be deducted such of the following amounts in respect of the property as are applicable:",
     formula := none,
     amounts := [],
-    defLinks := ["ITA-47-1", "ITA-49-3.01", "ITA-51-1", "ITA-53-4", "ITA-53-5", "ITA-53-6"] }
+    defLinks := ["ITA-47-1", "ITA-49-3.01", "ITA-51-1", "ITA-53-4", "ITA-53-5", "ITA-53-6"],
+    acbCond := some (AcbCond.hasFact .s53_2aBranchApplies) }
 
 def rule_ITA_53_2B : Rule :=
   { id := "ITA-53-2B",
@@ -935,7 +989,8 @@ def rule_ITA_53_2B : Rule :=
     quote := "where the property is a capital interest of the taxpayer in a trust",
     formula := none,
     amounts := [("scientific research tax credit ACB deduction rate (paras. (c)(viii) and (h)(iv))", ⟨50, 100⟩), ("non-resident trust Canadian-property FMV threshold (paras. (i) and (j))", ⟨50, 100⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.hasFact .s53_2bBranchApplies) }
 
 def rule_ITA_53_2_1 : Rule :=
   { id := "ITA-53-2.1",
@@ -951,7 +1006,8 @@ def rule_ITA_53_2_1 : Rule :=
     quote := "For the purpose of paragraph 53(2)(s), where in a taxation year a taxpayer receives an amount that would, but for this subsection, be included in the taxpayer’s income under paragraph 12(1)(x)",
     formula := some (Expr.lesser (Expr.var "acbAtAcquisition") (Expr.var "amountReceived")),
     amounts := [("preceding-year lookback window in years", ⟨3, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.and (AcbCond.hasFact .receivesS12_1xAmountForNonDepreciableProperty) (AcbCond.acqWithin3PriorOrFollowingYear)) (AcbCond.hasFact .elects53_2_1ByReturnDueDate)) (AcbCond.not (AcbCond.hasFact .disposedPropertyBeforeYear))) }
 
 def rule_ITA_53_4 : Rule :=
   { id := "ITA-53-4",
@@ -965,7 +1021,8 @@ def rule_ITA_53_4 : Rule :=
     quote := "If at any time in a taxation year a person or partnership (in this subsection referred to as the",
     formula := some (Expr.excess (Expr.var "vendorG1Total") (Expr.var "vendorGainWithoutReserve")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.hasFact .vendorDisposesSpecifiedProperty) (AcbCond.hasFact .proceedsUnderListed53_4Rollover)) (AcbCond.hasFact .transfereeAcquiresOrReacquiresProperty)) }
 
 def rule_ITA_53_5 : Rule :=
   { id := "ITA-53-5",
@@ -981,7 +1038,8 @@ def rule_ITA_53_5 : Rule :=
     quote := "the proceeds of the disposition are not determined under any of the provisions referred to in subsection 53(4)",
     formula := some (Expr.excess (Expr.var "vendorG1Total") (Expr.var "vendorGainWithoutReserve")),
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.and (AcbCond.hasFact .vendorDisposesSpecifiedProperty) (AcbCond.hasFact .vendorTransfereeNonArmLengthBeforeDisp)) (AcbCond.not (AcbCond.hasFact .proceedsUnderListed53_4Rollover))) }
 
 def rule_ITA_53_6 : Rule :=
   { id := "ITA-53-6",
@@ -997,7 +1055,8 @@ def rule_ITA_53_6 : Rule :=
     quote := "Where a capital property that is a specified property is acquired by a new corporate entity at any time as a result of the amalgamation or merger of 2 or more predecessor corporations",
     formula := none,
     amounts := [("minimum number of amalgamating predecessor corporations", ⟨2, 1⟩)],
-    defLinks := [] }
+    defLinks := [],
+    acbCond := some (AcbCond.and (AcbCond.hasFact .amalgamatedCorpAcquiresSpecifiedProperty) (AcbCond.hasFact .predecessor53_2g1NotOtherwiseDeducted)) }
 
 def rules : List Rule := [rule_ITA_45_1A, rule_ITA_45_1B, rule_ITA_45_1C, rule_ITA_45_1D, rule_ITA_45_2, rule_ITA_45_3, rule_ITA_45_4, rule_ITA_46_2A, rule_ITA_46_2B, rule_ITA_46_3, rule_ITA_46_4, rule_ITA_47_1, rule_ITA_47_2, rule_ITA_47_3, rule_ITA_47_1_26_1, rule_ITA_47_1_27, rule_ITA_47_1_28, rule_ITA_48_1_1, rule_ITA_48_1_2, rule_ITA_48_1_3, rule_ITA_48_1_4, rule_ITA_48_1_5, rule_ITA_49_1, rule_ITA_49_2, rule_ITA_49_2_1, rule_ITA_49_3, rule_ITA_49_3_01, rule_ITA_49_3_1, rule_ITA_49_3_2, rule_ITA_49_4, rule_ITA_49_5, rule_ITA_50_1, rule_ITA_50_1_1, rule_ITA_50_2, rule_ITA_50_3, rule_ITA_51_1, rule_ITA_51_2D, rule_ITA_51_2EF, rule_ITA_51_3A, rule_ITA_51_3B, rule_ITA_51_4, rule_ITA_51_1_DEBT, rule_ITA_52_1, rule_ITA_52_2, rule_ITA_52_3A, rule_ITA_52_3B, rule_ITA_52_4, rule_ITA_52_7, rule_ITA_52_8, rule_ITA_53_1A, rule_ITA_53_1B, rule_ITA_53_1_1, rule_ITA_53_1_2, rule_ITA_53_2A, rule_ITA_53_2B, rule_ITA_53_2_1, rule_ITA_53_4, rule_ITA_53_5, rule_ITA_53_6]
 
@@ -1155,6 +1214,137 @@ theorem golden_fp9_nal_g1_carryover_zero : amountEq (nalG1Carryover (d 20000) (d
 
 theorem combo_sbc_penalty_after_going_public : amountEq (sbcLatePenalty (sbcGoPublicProceeds (d 10000) (d 500000) (d 50000)) (d 10000) (d 3)) (d 300) = true := by decide
 theorem combo_rollover_and_nal_g1_agree : amountEq (rolloverG1Carryover (d 75000) (d 25000)) (nalG1Carryover (d 75000) (d 25000)) = true := by decide
+
+theorem all_conditional_rules_lifted : rules.all (fun r => r.conditions.isEmpty || r.acbCond.isSome) = true := by decide
+theorem cond_acb_45_1a_other_to_income : evalRuleAcbCond rule_ITA_45_1A { facts := [.acquiredOtherCommencedIncome] } = true := by decide
+theorem cond_acb_45_1a_income_to_other : evalRuleAcbCond rule_ITA_45_1A { facts := [.acquiredIncomeCommencedOther] } = true := by decide
+theorem cond_acb_45_1a_no_change : evalRuleAcbCond rule_ITA_45_1A {} = false := by decide
+theorem cond_acb_45_1b_part_use_disposed : evalRuleAcbCond rule_ITA_45_1B { facts := [.regularlyUsedPartIncomePartOther, .propertyDisposedOf] } = true := by decide
+theorem cond_acb_45_1b_not_disposed : evalRuleAcbCond rule_ITA_45_1B { facts := [.regularlyUsedPartIncomePartOther] } = false := by decide
+theorem cond_acb_45_1c_relation_changed : evalRuleAcbCond rule_ITA_45_1C { facts := [.relationIncomeOtherUseChanged] } = true := by decide
+theorem cond_acb_45_1c_unchanged : evalRuleAcbCond rule_ITA_45_1C {} = false := by decide
+theorem cond_acb_45_1d_non_resident : evalRuleAcbCond rule_ITA_45_1D { facts := [.nonResidentTaxpayer] } = true := by decide
+theorem cond_acb_45_1d_resident : evalRuleAcbCond rule_ITA_45_1D {} = false := by decide
+theorem cond_acb_45_2_para_a : evalRuleAcbCond rule_ITA_45_2 { facts := [.electsInPartIReturn, .s45_1a_iOr13_7bApplies] } = true := by decide
+theorem cond_acb_45_2_para_c_rescind : evalRuleAcbCond rule_ITA_45_2 { facts := [.electsInPartIReturn, .rescindsElectionInSubsequentReturn] } = true := by decide
+theorem cond_acb_45_2_no_election : evalRuleAcbCond rule_ITA_45_2 { facts := [.s45_1a_iOr13_7bApplies] } = false := by decide
+theorem cond_acb_45_3_within_90_days : evalRuleAcbCond rule_ITA_45_3 { daysAfterDemand := 90, facts := [.acquiredInWholeOrPartForIncome, .ceasesIncomeBecomesPrincipalResidence, .notifiedOnOrBeforeFilingDueDate, .ministerialDemandSent] } = true := by decide
+theorem cond_acb_45_3_day_91_late : evalRuleAcbCond rule_ITA_45_3 { daysAfterDemand := 91, facts := [.acquiredInWholeOrPartForIncome, .ceasesIncomeBecomesPrincipalResidence, .notifiedOnOrBeforeFilingDueDate, .ministerialDemandSent] } = false := by decide
+theorem cond_acb_45_3_no_demand : evalRuleAcbCond rule_ITA_45_3 { daysAfterDemand := 120, facts := [.acquiredInWholeOrPartForIncome, .ceasesIncomeBecomesPrincipalResidence, .notifiedOnOrBeforeFilingDueDate] } = true := by decide
+theorem cond_acb_45_4_cca_1985_bars : evalRuleAcbCond rule_ITA_45_4 { ccaYearEnd := 1985, facts := [.ccaAllowedToTaxpayerSpouseOrTrust] } = true := by decide
+theorem cond_acb_45_4_cca_1984_no_bar : evalRuleAcbCond rule_ITA_45_4 { ccaYearEnd := 1984, facts := [.ccaAllowedToTaxpayerSpouseOrTrust] } = false := by decide
+theorem cond_acb_46_2a_part_pup : evalRuleAcbCond rule_ITA_46_2A { facts := [.disposedPartOfPupRetainedPart] } = true := by decide
+theorem cond_acb_46_2a_excluded_gift : evalRuleAcbCond rule_ITA_46_2A { facts := [.disposedPartOfPupRetainedPart, .excludedGiftPupUnder46_5] } = false := by decide
+theorem cond_acb_46_2b_part_pup : evalRuleAcbCond rule_ITA_46_2B { facts := [.disposedPartOfPupRetainedPart] } = true := by decide
+theorem cond_acb_46_2b_excluded_gift : evalRuleAcbCond rule_ITA_46_2B { facts := [.disposedPartOfPupRetainedPart, .excludedGiftPupUnder46_5] } = false := by decide
+theorem cond_acb_46_3_set_over_1000 : evalRuleAcbCond rule_ITA_46_3 { pupSetFmvDollars := 1001, facts := [.pupOrdinarilyDisposedAsSet, .multiDispToOnePersonOrNonArmLengthGroup] } = true := by decide
+theorem cond_acb_46_3_set_at_1000_false : evalRuleAcbCond rule_ITA_46_3 { pupSetFmvDollars := 1000, facts := [.pupOrdinarilyDisposedAsSet, .multiDispToOnePersonOrNonArmLengthGroup] } = false := by decide
+theorem cond_acb_46_4_pup_fmv_decrease : evalRuleAcbCond rule_ITA_46_4 { facts := [.pupFmvDecreaseInCorpPartnershipOrTrust, .reasonablyRegardedAffectsShareOrInterestGainLoss] } = true := by decide
+theorem cond_acb_46_4_no_effect : evalRuleAcbCond rule_ITA_46_4 { facts := [.pupFmvDecreaseInCorpPartnershipOrTrust] } = false := by decide
+theorem cond_acb_47_1_post_1971 : evalRuleAcbCond rule_ITA_47_1 { eventYear := 1972, facts := [.ownsIdenticalAndAcquiresNewIdentical] } = true := by decide
+theorem cond_acb_47_1_1971_false : evalRuleAcbCond rule_ITA_47_1 { eventYear := 1971, facts := [.ownsIdenticalAndAcquiresNewIdentical] } = false := by decide
+theorem cond_acb_47_2_identical_debt : evalRuleAcbCond rule_ITA_47_2 { facts := [.identicalDebtObligationsOfDebtor] } = true := by decide
+theorem cond_acb_47_2_non_debt : evalRuleAcbCond rule_ITA_47_2 {} = false := by decide
+theorem cond_acb_47_3_post_feb27_2000 : evalRuleAcbCond rule_ITA_47_3 { eventYyyymmdd := 20000228, facts := [.s7_7Security, .s7_1_1Or1_5Or8Or147_10_1Applies] } = true := by decide
+theorem cond_acb_47_3_on_feb27_2000_false : evalRuleAcbCond rule_ITA_47_3 { eventYyyymmdd := 20000227, facts := [.s7_7Security, .s7_1_31Applies] } = false := by decide
+theorem cond_acb_47_1_26_1_consistent : evalRuleAcbCond rule_ITA_47_1_26_1 { facts := [.applying47_1_27Or28Consistent] } = true := by decide
+theorem cond_acb_47_1_26_1_false : evalRuleAcbCond rule_ITA_47_1_26_1 {} = false := by decide
+theorem cond_acb_47_1_27_pre1986 : evalRuleAcbCond rule_ITA_47_1_27 { facts := [.former47_1_10fAppliedPre1986IsipTerm] } = true := by decide
+theorem cond_acb_47_1_27_false : evalRuleAcbCond rule_ITA_47_1_27 {} = false := by decide
+theorem cond_acb_47_1_28_participant : evalRuleAcbCond rule_ITA_47_1_28 { facts := [.isipParticipantOnJan1_1986] } = true := by decide
+theorem cond_acb_47_1_28_false : evalRuleAcbCond rule_ITA_47_1_28 {} = false := by decide
+theorem cond_acb_48_1_1_eligible : evalRuleAcbCond rule_ITA_48_1_1 { facts := [.individualOwnsCapitalShare, .sbcCeasesBecauseListedOnDesignatedExchange, .electsInPrescribedForm48_1] } = true := by decide
+theorem cond_acb_48_1_1_no_election : evalRuleAcbCond rule_ITA_48_1_1 { facts := [.individualOwnsCapitalShare, .sbcCeasesBecauseListedOnDesignatedExchange] } = false := by decide
+theorem cond_acb_48_1_2_elected : evalRuleAcbCond rule_ITA_48_1_2 { facts := [.elected48_1ForYear] } = true := by decide
+theorem cond_acb_48_1_2_false : evalRuleAcbCond rule_ITA_48_1_2 {} = false := by decide
+theorem cond_acb_48_1_3_year_2_valid : evalRuleAcbCond rule_ITA_48_1_3 { yearsAfterFilingDueDate := 2, facts := [.notElectedByFilingDueDate, .electsInPrescribedForm48_1, .paidEstimatedPenaltyWithLateElection] } = true := by decide
+theorem cond_acb_48_1_3_year_3_late : evalRuleAcbCond rule_ITA_48_1_3 { yearsAfterFilingDueDate := 3, facts := [.notElectedByFilingDueDate, .electsInPrescribedForm48_1, .paidEstimatedPenaltyWithLateElection] } = false := by decide
+theorem cond_acb_48_1_4_one_month_late : evalRuleAcbCond rule_ITA_48_1_4 { monthsLate := 1, facts := [.lateFiled48_1_3aElection] } = true := by decide
+theorem cond_acb_48_1_4_zero_months_false : evalRuleAcbCond rule_ITA_48_1_4 { monthsLate := 0, facts := [.lateFiled48_1_3aElection] } = false := by decide
+theorem cond_acb_48_1_5_assessment_due : evalRuleAcbCond rule_ITA_48_1_5 { facts := [.lateFiled48_1_3aElection, .noticeOfAssessmentForUnpaidExcess] } = true := by decide
+theorem cond_acb_48_1_5_no_notice : evalRuleAcbCond rule_ITA_48_1_5 { facts := [.lateFiled48_1_3aElection] } = false := by decide
+theorem cond_acb_49_1_ordinary_option : evalRuleAcbCond rule_ITA_49_1 { facts := [.grantsOption] } = true := by decide
+theorem cond_acb_49_1_principal_res_excluded : evalRuleAcbCond rule_ITA_49_1 { facts := [.grantsOption, .optionForPrincipalResidence] } = false := by decide
+theorem cond_acb_49_1_corp_own_shares_excluded : evalRuleAcbCond rule_ITA_49_1 { facts := [.grantsOption, .corpOptionToIssueOwnSharesOrDebt] } = false := by decide
+theorem cond_acb_49_2_non_arm_length_expiry : evalRuleAcbCond rule_ITA_49_2 { facts := [.s49_1bOptionExpires] } = true := by decide
+theorem cond_acb_49_2_arm_length_excluded : evalRuleAcbCond rule_ITA_49_2 { facts := [.s49_1bOptionExpires, .armLengthAtGrantAndExpiry] } = false := by decide
+theorem cond_acb_49_2_1_trust_non_arm_length : evalRuleAcbCond rule_ITA_49_2_1 { facts := [.s49_1cOptionExpires, .nonArmLengthWithTrustAtExpiryOrGrant] } = true := by decide
+theorem cond_acb_49_2_1_trust_arm_length : evalRuleAcbCond rule_ITA_49_2_1 { facts := [.s49_1cOptionExpires] } = false := by decide
+theorem cond_acb_49_3_acquire_exercised : evalRuleAcbCond rule_ITA_49_3 { facts := [.optionToAcquireExercised] } = true := by decide
+theorem cond_acb_49_3_false : evalRuleAcbCond rule_ITA_49_3 {} = false := by decide
+theorem cond_acb_49_3_01_specified_prop : evalRuleAcbCond rule_ITA_49_3_01 { facts := [.exercisesOptionToAcquireSpecifiedProperty] } = true := by decide
+theorem cond_acb_49_3_01_false : evalRuleAcbCond rule_ITA_49_3_01 {} = false := by decide
+theorem cond_acb_49_3_1_dispose_exercised : evalRuleAcbCond rule_ITA_49_3_1 { facts := [.optionToDisposeExercised] } = true := by decide
+theorem cond_acb_49_3_1_false : evalRuleAcbCond rule_ITA_49_3_1 {} = false := by decide
+theorem cond_acb_49_3_2_pre_feb23_1994 : evalRuleAcbCond rule_ITA_49_3_2 { eventYyyymmdd := 19940222, facts := [.individualOtherThanTrust, .disposesPropertyOnOptionExercise, .electsInDispositionYearReturn] } = true := by decide
+theorem cond_acb_49_3_2_on_feb23_1994_false : evalRuleAcbCond rule_ITA_49_3_2 { eventYyyymmdd := 19940223, facts := [.individualOtherThanTrust, .disposesPropertyOnOptionExercise, .electsInDispositionYearReturn] } = false := by decide
+theorem cond_acb_49_3_2_zero_date_false : evalRuleAcbCond rule_ITA_49_3_2 { eventYyyymmdd := 0, facts := [.individualOtherThanTrust, .disposesPropertyOnOptionExercise, .electsInDispositionYearReturn] } = false := by decide
+theorem cond_acb_49_4_amended_return : evalRuleAcbCond rule_ITA_49_4 { facts := [.optionGrantedInitialExercisedSubsequentYear, .filedInitialYearReturnUnder150, .filedAmendedInitialReturnBySubsequentDeadline] } = true := by decide
+theorem cond_acb_49_4_not_amended : evalRuleAcbCond rule_ITA_49_4 { facts := [.optionGrantedInitialExercisedSubsequentYear, .filedInitialYearReturnUnder150] } = false := by decide
+theorem cond_acb_49_5_extension : evalRuleAcbCond rule_ITA_49_5 { facts := [.grantedOriginalOptionUnder49_1Or2Or2_1, .grantsExtensionOrRenewalOfOriginalOption] } = true := by decide
+theorem cond_acb_49_5_no_extension : evalRuleAcbCond rule_ITA_49_5 { facts := [.grantedOriginalOptionUnder49_1Or2Or2_1] } = false := by decide
+theorem cond_acb_50_1_bad_debt : evalRuleAcbCond rule_ITA_50_1 { facts := [.elects50_1InReturn, .nonPupBadDebtAtYearEnd] } = true := by decide
+theorem cond_acb_50_1_bankrupt_share : evalRuleAcbCond rule_ITA_50_1 { facts := [.elects50_1InReturn, .nonPupShareCorpBankrupt] } = true := by decide
+theorem cond_acb_50_1_no_election : evalRuleAcbCond rule_ITA_50_1 { facts := [.nonPupBadDebtAtYearEnd] } = false := by decide
+theorem cond_acb_50_1_1_month_24_resumes : evalRuleAcbCond rule_ITA_50_1_1 { monthsSinceDeemedDisp := 24, facts := [.deemedDisposedUnder50_1b_iii, .ownsShareWhenCorpOrControlledResumesBusiness] } = true := by decide
+theorem cond_acb_50_1_1_month_25_false : evalRuleAcbCond rule_ITA_50_1_1 { monthsSinceDeemedDisp := 25, facts := [.deemedDisposedUnder50_1b_iii, .ownsShareWhenCorpOrControlledResumesBusiness] } = false := by decide
+theorem cond_acb_50_2_pup_bad_debt : evalRuleAcbCond rule_ITA_50_2 { facts := [.pupDebtArmLengthDebtorAtYearEnd, .establishedBadDebtInYear] } = true := by decide
+theorem cond_acb_50_2_not_bad : evalRuleAcbCond rule_ITA_50_2 { facts := [.pupDebtArmLengthDebtorAtYearEnd] } = false := by decide
+theorem cond_acb_50_3_rhosp_1985 : evalRuleAcbCond rule_ITA_50_3 { facts := [.trustGovernedByRhospEndOf1985] } = true := by decide
+theorem cond_acb_50_3_false : evalRuleAcbCond rule_ITA_50_3 {} = false := by decide
+theorem cond_acb_51_1_share_for_share : evalRuleAcbCond rule_ITA_51_1 { facts := [.acquiresShareInExchangeForCorpShare] } = true := by decide
+theorem cond_acb_51_1_boot_disqualifies : evalRuleAcbCond rule_ITA_51_1 { facts := [.acquiresShareInExchangeForCorpShare, .receivedNonShareConsideration] } = false := by decide
+theorem cond_acb_51_1_s51_4_displaces : evalRuleAcbCond rule_ITA_51_1 { facts := [.acquiresShareInExchangeForConvertibleCorpDebt, .s51_4Applies] } = false := by decide
+theorem cond_acb_51_2d_benefit_excess : evalRuleAcbCond rule_ITA_51_2D { fmvBeforeCents := 100000, fmvAfterCents := 80000, facts := [.s51_1WouldOtherwiseApply, .excessRegardedAsBenefitToRelatedPerson] } = true := by decide
+theorem cond_acb_51_2d_equal_fmv_false : evalRuleAcbCond rule_ITA_51_2D { fmvBeforeCents := 100000, fmvAfterCents := 100000, facts := [.s51_1WouldOtherwiseApply, .excessRegardedAsBenefitToRelatedPerson] } = false := by decide
+theorem cond_acb_51_2ef_applies : evalRuleAcbCond rule_ITA_51_2EF { facts := [.s51_2ConditionsACApply] } = true := by decide
+theorem cond_acb_51_2ef_excluded_by_51_4 : evalRuleAcbCond rule_ITA_51_2EF { facts := [.s51_2ConditionsACApply, .s51_4Applies] } = false := by decide
+theorem cond_acb_51_3a_old_shares : evalRuleAcbCond rule_ITA_51_3A { facts := [.s51_1AppliesToOldShareExchange, .atOrAfterExchangeTime] } = true := by decide
+theorem cond_acb_51_3a_false : evalRuleAcbCond rule_ITA_51_3A { facts := [.s51_1AppliesToOldShareExchange] } = false := by decide
+theorem cond_acb_51_3b_old_shares : evalRuleAcbCond rule_ITA_51_3B { facts := [.s51_1AppliesToOldShareExchange, .atOrAfterExchangeTime] } = true := by decide
+theorem cond_acb_51_3b_false : evalRuleAcbCond rule_ITA_51_3B {} = false := by decide
+theorem cond_acb_51_4_s85_86_gate : evalRuleAcbCond rule_ITA_51_4 { facts := [.s85_1Or85_2Or86Applies] } = true := by decide
+theorem cond_acb_51_4_false : evalRuleAcbCond rule_ITA_51_4 {} = false := by decide
+theorem cond_acb_51_1_debt_equal_principal : evalRuleAcbCond rule_ITA_51_1_DEBT { oldPrincipalCents := 500000, newPrincipalCents := 500000, facts := [.exchangesDebtorDebtForSameDebtorDebtWithRight] } = true := by decide
+theorem cond_acb_51_1_debt_diff_principal_false : evalRuleAcbCond rule_ITA_51_1_DEBT { oldPrincipalCents := 500000, newPrincipalCents := 600000, facts := [.exchangesDebtorDebtForSameDebtorDebtWithRight] } = false := by decide
+theorem cond_acb_52_1_income_inclusion : evalRuleAcbCond rule_ITA_52_1 { eventYear := 2025, facts := [.amountNotPreviouslyAddedToCostOrAcb, .amountIncludedInIncomeOrPartXIII] } = true := by decide
+theorem cond_acb_52_1_excluded_prop : evalRuleAcbCond rule_ITA_52_1 { eventYear := 2025, facts := [.amountNotPreviouslyAddedToCostOrAcb, .amountIncludedInIncomeOrPartXIII, .excludedPropertyUnder52_1] } = false := by decide
+theorem cond_acb_52_2_dividend_in_kind : evalRuleAcbCond rule_ITA_52_2 { eventYear := 2025, facts := [.shareholderReceivedDividendInKind] } = true := by decide
+theorem cond_acb_52_2_stock_div_excluded : evalRuleAcbCond rule_ITA_52_2 { eventYear := 2025, facts := [.shareholderReceivedDividendInKind, .isStockDividend] } = false := by decide
+theorem cond_acb_52_3a_indiv_stock_div : evalRuleAcbCond rule_ITA_52_3A { eventYear := 2025, facts := [.shareholderReceivedStockDividend, .shareholderIsIndividual, .stockDividendIsDividend] } = true := by decide
+theorem cond_acb_52_3a_non_dividend_stock_div : evalRuleAcbCond rule_ITA_52_3A { eventYear := 2025, facts := [.shareholderReceivedStockDividend] } = true := by decide
+theorem cond_acb_52_3a_corp_dividend_false : evalRuleAcbCond rule_ITA_52_3A { eventYear := 2025, facts := [.shareholderReceivedStockDividend, .stockDividendIsDividend] } = false := by decide
+theorem cond_acb_52_3b_corp_stock_div : evalRuleAcbCond rule_ITA_52_3B { eventYear := 2025, facts := [.shareholderReceivedStockDividend, .stockDividendIsDividend] } = true := by decide
+theorem cond_acb_52_3b_indiv_false : evalRuleAcbCond rule_ITA_52_3B { eventYear := 2025, facts := [.shareholderReceivedStockDividend, .shareholderIsIndividual, .stockDividendIsDividend] } = false := by decide
+theorem cond_acb_52_4_lottery_prize : evalRuleAcbCond rule_ITA_52_4 { eventYear := 2025, facts := [.acquiredAsLotteryPrize] } = true := by decide
+theorem cond_acb_52_4_pre_1972_false : evalRuleAcbCond rule_ITA_52_4 { eventYear := 1971, facts := [.acquiredAsLotteryPrize] } = false := by decide
+theorem cond_acb_52_7_branch_incorporation : evalRuleAcbCond rule_ITA_52_7 { facts := [.corpDisposesUnder219_1lReceivesShare] } = true := by decide
+theorem cond_acb_52_7_false : evalRuleAcbCond rule_ITA_52_7 {} = false := by decide
+theorem cond_acb_52_8_immigration_non_tcp : evalRuleAcbCond rule_ITA_52_8 { facts := [.corpBecomesResidentInCanada, .shareholderNonResidentAtTime] } = true := by decide
+theorem cond_acb_52_8_tcp_excluded : evalRuleAcbCond rule_ITA_52_8 { facts := [.corpBecomesResidentInCanada, .shareholderNonResidentAtTime, .shareWasTcpImmediatelyBefore] } = false := by decide
+theorem cond_acb_53_1a_applies : evalRuleAcbCond rule_ITA_53_1A { facts := [.s53_1aBranchApplies] } = true := by decide
+theorem cond_acb_53_1a_false : evalRuleAcbCond rule_ITA_53_1A {} = false := by decide
+theorem cond_acb_53_1b_applies : evalRuleAcbCond rule_ITA_53_1B { facts := [.s53_1bBranchApplies] } = true := by decide
+theorem cond_acb_53_1b_false : evalRuleAcbCond rule_ITA_53_1B {} = false := by decide
+theorem cond_acb_53_1_1_pre_may7_1974 : evalRuleAcbCond rule_ITA_53_1_1 { eventYyyymmdd := 19740506, facts := [.s85ElectionMadeForProperty] } = true := by decide
+theorem cond_acb_53_1_1_on_may7_1974_false : evalRuleAcbCond rule_ITA_53_1_1 { eventYyyymmdd := 19740507, facts := [.s85ElectionMadeForProperty] } = false := by decide
+theorem cond_acb_53_1_1_shares_received_false : evalRuleAcbCond rule_ITA_53_1_1 { eventYyyymmdd := 19740506, facts := [.s85ElectionMadeForProperty, .considerationIncludedCorpShares] } = false := by decide
+theorem cond_acb_53_1_2_nil_fmv : evalRuleAcbCond rule_ITA_53_1_2 { facts := [.appliedForS53_1rPre2005FlowThrough, .totalFmvOfFlowThroughInterestsIsNil] } = true := by decide
+theorem cond_acb_53_1_2_false : evalRuleAcbCond rule_ITA_53_1_2 { facts := [.appliedForS53_1rPre2005FlowThrough] } = false := by decide
+theorem cond_acb_53_2a_applies : evalRuleAcbCond rule_ITA_53_2A { facts := [.s53_2aBranchApplies] } = true := by decide
+theorem cond_acb_53_2a_false : evalRuleAcbCond rule_ITA_53_2A {} = false := by decide
+theorem cond_acb_53_2b_applies : evalRuleAcbCond rule_ITA_53_2B { facts := [.s53_2bBranchApplies] } = true := by decide
+theorem cond_acb_53_2b_false : evalRuleAcbCond rule_ITA_53_2B {} = false := by decide
+theorem cond_acb_53_2_1_prior_3_years_valid : evalRuleAcbCond rule_ITA_53_2_1 { receiptYear := 2025, acqYear := 2022, facts := [.receivesS12_1xAmountForNonDepreciableProperty, .elects53_2_1ByReturnDueDate] } = true := by decide
+theorem cond_acb_53_2_1_following_year_valid : evalRuleAcbCond rule_ITA_53_2_1 { receiptYear := 2025, acqYear := 2026, facts := [.receivesS12_1xAmountForNonDepreciableProperty, .elects53_2_1ByReturnDueDate] } = true := by decide
+theorem cond_acb_53_2_1_4_years_prior_false : evalRuleAcbCond rule_ITA_53_2_1 { receiptYear := 2025, acqYear := 2021, facts := [.receivesS12_1xAmountForNonDepreciableProperty, .elects53_2_1ByReturnDueDate] } = false := by decide
+theorem cond_acb_53_2_1_disposed_before_false : evalRuleAcbCond rule_ITA_53_2_1 { receiptYear := 2025, acqYear := 2025, facts := [.receivesS12_1xAmountForNonDepreciableProperty, .elects53_2_1ByReturnDueDate, .disposedPropertyBeforeYear] } = false := by decide
+theorem cond_acb_53_4_rollover_grind : evalRuleAcbCond rule_ITA_53_4 { facts := [.vendorDisposesSpecifiedProperty, .proceedsUnderListed53_4Rollover, .transfereeAcquiresOrReacquiresProperty] } = true := by decide
+theorem cond_acb_53_4_not_rollover : evalRuleAcbCond rule_ITA_53_4 { facts := [.vendorDisposesSpecifiedProperty, .transfereeAcquiresOrReacquiresProperty] } = false := by decide
+theorem cond_acb_53_5_non_arm_length_non_rollover : evalRuleAcbCond rule_ITA_53_5 { facts := [.vendorDisposesSpecifiedProperty, .vendorTransfereeNonArmLengthBeforeDisp] } = true := by decide
+theorem cond_acb_53_5_excluded_by_53_4 : evalRuleAcbCond rule_ITA_53_5 { facts := [.vendorDisposesSpecifiedProperty, .vendorTransfereeNonArmLengthBeforeDisp, .proceedsUnderListed53_4Rollover] } = false := by decide
+theorem cond_acb_53_6_amalgamation : evalRuleAcbCond rule_ITA_53_6 { facts := [.amalgamatedCorpAcquiresSpecifiedProperty, .predecessor53_2g1NotOtherwiseDeducted] } = true := by decide
+theorem cond_acb_53_6_already_deducted : evalRuleAcbCond rule_ITA_53_6 { facts := [.amalgamatedCorpAcquiresSpecifiedProperty] } = false := by decide
 
 end CaLaw.Rules.CapitalGainsAcb
 
