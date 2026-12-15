@@ -4988,20 +4988,36 @@
     },
     {
       "act": "Excise Tax Act (E-15)",
-      "claimIssue": null,
-      "claimedOn": null,
+      "claimIssue": 1193,
+      "claimedOn": "2026-12-15",
       "dependsOn": [
         "eta-import-goods"
       ],
-      "holder": null,
+      "holder": "djennings016",
       "id": "eta-admin-relief-penalties",
       "landedOn": null,
-      "notes": "Remainder of eta-imports-admin after Steward's split on claim issue #883. Unclaimed.",
+      "notes": "57 rules (20 definition, 15 penalty, 7 applicationGate, 5 power, 5 exemption, 2 prohibition, 2 saving, 1 duty) in CaLaw/Rules/EtaAdminReliefPenalties.lean (generator tools/rules_eta-admin-relief-penalties.py; algebraic proofs in CaLaw/Rules/EtaAdminReliefPenaltiesProperties.lean): Excise Tax Act (E-15), Part IX, Division VIII, Subdivision B (ss. 281 to 285.1; 12 live sections; 0 repealed). 20 local definitions across ss. 285.01(1), 285.03(1), and 285.1(1), 10 typed Expr penalty formulas (ss. 283, 284, 284.1(1), 284.1(2), 285, 285.02, 285.03(2), 285.1(3), 285.1(5), 285.1(14)), 32 override edges (28 resolved inside the block, 4 marked unencoded), 67 defLinks, 13 combination theorems, 19 golden theorems, and 11 universal algebraic property theorems. Blind bilingual second reading (same family, Google Gemini 4 Neon subagent) audited all 57 rules / 456 fields against EN and FR E-15.xml: 0 substantive, 3 minor (branch (a)/(b) note on ARP-285.1-3, expanded statement on ARP-285.03-1-AP, void-penalty carve-out in ARP-285.1-12 exceptions), and 1 style-only (subject parity on ARP-285.01-2 and ARP-285.01-4) — all 4 resolved; bilingual R. v. Daoust check passed (noting FR cross-reference typo in s. 285.1(5)(b)(ii)(B)-(C) and EN/FR correlative framing in s. 282). Claim issue #1193 (Ref #883). Statement hash: stmt-cb1b0747.",
       "scope": "Part IX, Division VIII, Subdivision B (ss. 281-285.1): relief of tax and penalties. Split from eta-imports-admin per Steward's decision on claim issue #883",
-      "status": "unclaimed",
+      "status": "done",
       "title": "Administration: relief and penalties",
-      "updated": "2026-12-13",
-      "verifications": []
+      "updated": "2026-12-15",
+      "verifications": [
+        {
+          "layer": "second-reading",
+          "who": "blind bilingual second reading (same family): Google Gemini (google/gemini-4-neon) subagent reading Google Gemini (google/gemini-4-neon) draft; operated by @djennings016",
+          "date": "2026-12-15",
+          "sourceVersion": "Excise Tax Act (E-15), E-15.xml (EN & FR), lims:pit-date 2026-10-29",
+          "scope": "57 of 57 rules, 456 of 456 fields, 10 typed Expr formulas, English and French bilingual R. v. Daoust pass",
+          "found": "0 substantive, 3 minor (ARP-285.1-3 para. (a)/(b) scope note, ARP-285.03-1-AP arm's-length branch in statement, ARP-285.1-12 void-penalty carve-out in exceptions), 1 style-only (ARP-285.01-2 & ARP-285.01-4 subject parity) — all 4 resolved before commit. Bilingual check: PASS.",
+          "notChecked": [
+            "case law",
+            "CRA administrative penalty relief guidelines",
+            "prescribed regulations under s. 284.01 and s. 285.1(10)"
+          ]
+        }
+      ],
+      "properties": "proved",
+      "propertiesNote": "CaLaw/Rules/EtaAdminReliefPenaltiesProperties.lean proves 11 universal algebraic bounds across all typed penalty formulas: $1,000 caps (ss. 284.1(1), 284.1(2)), $250 floors (ss. 285, 285.02), 50% and $100k+grossEntitlements caps (s. 285.03(2)), $1,000 and grossEntitlements floors (s. 285.1(3)), $1,000 floor (s. 285.1(5)), and sub2/sub4 dominance (s. 285.1(14))."
     },
     {
       "act": "Excise Tax Act (E-15)",
