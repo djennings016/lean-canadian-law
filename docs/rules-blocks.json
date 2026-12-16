@@ -3798,17 +3798,31 @@
     },
     {
       "act": "Criminal Code (C-46)",
-      "claimIssue": null,
-      "claimedOn": null,
-      "holder": null,
+      "claimIssue": 1332,
+      "claimedOn": "2026-12-16",
+      "holder": "djennings016",
       "id": "cc-remote-attendance-b",
       "landedOn": null,
-      "notes": "Unclaimed remainder child of cc-attendance-remediation, split approved by Steward on claim issue #1221 (statement hash stmt-bb984339). Scope: Part XXII.01, ss. 715.234 to 715.27. Verify applicable provisions, definition closure, and the July 18, 2026 alternative-measures transition where relevant before encoding.",
+      "notes": "18 rules (11 power, 5 duty, 2 definition) in CaLaw/Rules/CcRemoteAttendanceB.lean (generator tools/rules_cc-remote-attendance-b.py): Criminal Code (C-46), Part XXII.01 (ss. 715.234 to 715.27; 9 live sections; ss. 715.25(3)-(4) repealed). 2 local definitions (s. 715.25(1) 'participant', s. 715.27(1) 'prospective juror'), 0 typed formulas, 4 override edges (all external to this block, marked unencoded), and 5 defLinks. Blind bilingual second reading (same family, Google Gemini 4 Neon subagent) audited all 18 rules / 144 fields against EN and FR C-46.xml: 144/144 clean, 0 substantive defects, 2 informational notes, bilingual R. v. Daoust check passed with 0 divergences. Sub-block of cc-attendance-remediation per Steward's split on #1221 (Ref #975). Claim issue #1332. Statement hash: stmt-bb984339.",
       "scope": "Part XXII.01, ss. 715.234 to 715.27; sub-block of cc-attendance-remediation, split approved by Steward on claim issue #1221",
-      "status": "unclaimed",
+      "status": "done",
       "title": "Remote attendance B",
       "updated": "2026-12-16",
-      "verifications": [],
+      "verifications": [
+        {
+          "layer": "second-reading",
+          "who": "blind bilingual second reading (same family): Google Gemini (google/gemini-4-neon) subagent reading Google Gemini (google/gemini-4-neon) draft; operated by @djennings016",
+          "date": "2026-12-16",
+          "sourceVersion": "Criminal Code (C-46), C-46.xml (EN & FR), lims:pit-date 2026-10-29",
+          "scope": "18 of 18 rules, 144 of 144 fields, English and French bilingual R. v. Daoust pass",
+          "found": "144/144 fields clean, 0 substantive defects, 2 informational notes (block-local targetEncoded=false on RAB-715.241 external range 715.231-715.233; inferred subject on passive s. 715.243). Bilingual check: PASS (0 divergences).",
+          "notChecked": [
+            "case law",
+            "s. 606(1.1) guilty-plea inquiry and Part XX jury swearing rules",
+            "provisions outside ss. 715.234-715.27"
+          ]
+        }
+      ],
       "dependsOn": [
         "pilot-cc"
       ]
