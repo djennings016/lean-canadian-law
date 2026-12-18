@@ -222,6 +222,9 @@
     "L-6.7": ["3", "4"],
     "SOR/2002-416": ["1", "2", "3", "4"]
   },
+  "cc-preliminary-inquiry-conclusion": {
+    "C-46": ["2", "536.5", "541", "Sch. Form 9", "Sch. Form 10", "Sch. Form 11", "Sch. Form 24", "Sch. Form 32", "Sch. Form 39"]
+  },
   "cc-preliminary-inquiry-jurisdiction": {
     "C-46": ["2", "469", "482", "482.1", "535", "536", "536.1", "536.2", "553", "565", "577"]
   },

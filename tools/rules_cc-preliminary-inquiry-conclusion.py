@@ -3,15 +3,20 @@
 
 Criminal Code (R.S.C., 1985, c. C-46), Part XVIII, ss. 548, 549, 550 and 551.
 Pinned Criminal Code XML: pit-date / lastAmendedDate 2026-07-18, current-date 2026-07-21
-  (EN eng/acts/C-46.xml sha256:1f62a0d9889c4a7b; FR fra/lois/C-46.xml sha256:c5eae3bd0d3dded1).
+  (pin and full EN/FR digests are checked below).
 Claim #1646 (Steward-approved child split recorded on #1342, Ref #975).
 Statement hash: stmt-678232d9.
 """
 
 from __future__ import annotations
 
+from hashlib import sha256
 import json
 from pathlib import Path
+import re
+from xml.etree import ElementTree as ET
+
+from accounting import find_labelled, norm
 
 ROOT = Path(__file__).resolve().parent.parent
 LEAN_OUT = ROOT / "CaLaw" / "Rules" / "CcPreliminaryInquiryConclusion.lean"
@@ -19,11 +24,16 @@ JSON_OUT = ROOT / "results" / "cc-preliminary-inquiry-conclusion-rules.json"
 
 SECTION_LABELS = ["548", "549", "550", "551"]
 
-DEFINITION_IDS = [
-    "CC-2-JUSTICE",
-    "CC-2-PROSECUTOR",
-    "CC-2-CLERK",
-]
+PIN = "855cdfc65207a6906c414e09a77d7f93267c5356"
+LIMS = "{http://justice.gc.ca/lims}"
+SOURCE_DIGESTS = (
+    ("eng/acts/C-46.xml", "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518"),
+    ("fra/lois/C-46.xml", "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679"),
+)
+PROVIDERS = {
+    "CcJuryPriorConvictionsJurisdiction": ("cc-jury-prior-convictions-jurisdiction", ("CC-2-JUSTICE",)),
+    "CcJuryQualificationsEmpanelling": ("cc-jury-qualifications-empanelling", ("CC-2-PROSECUTOR", "CC-2-CLERK")),
+}
 
 RULES = [
     {
@@ -123,10 +133,13 @@ RULES = [
             "face of the information in respect of which the preliminary inquiry is held or in "
             "respect of any charge on which the accused is ordered to stand trial, unless in the "
             "opinion of the court before which an objection to the information or charge is taken "
-            "the accused has been misled or prejudiced in their defence by reason of that defect."
+            "the accused has been misled or prejudiced in their defence by reason of that defect. "
+            "The English version refers to any facial defect. The French version specifies a facial "
+            "defect of form. Application to a defect beyond that shared scope is reserved."
         ),
         "conditions": [
-            "An order to stand trial has been made and a defect is apparent on the face of the information or of any charge on which the accused is ordered to stand trial."
+            "An order to stand trial has been made.",
+            "On the face of the information or the charge on which the accused was ordered to stand trial, English refers to any defect and French specifies a defect of form. Application beyond the shared scope is reserved."
         ],
         "amounts": [],
         "overrides": [
@@ -135,7 +148,7 @@ RULES = [
                 "target": "548(3) validity-saving rule for orders to stand trial",
                 "targetEncoded": False,
                 "words": "unless, in the opinion of the court before which an objection to the information or charge is taken, the accused has been misled or prejudiced in his defence by reason of that defect",
-                "note": "Scoped prejudice exception: facial defects do not invalidate the order to stand trial unless the court hearing the objection finds the accused was misled or prejudiced in their defence."
+                "note": "Within the shared facial-defect-of-form scope, preserve the order unless the court hearing the objection finds the defect misled or prejudiced the defence. English says any facial defect. Reserve application beyond the shared scope."
             }
         ],
         "quote": "The validity of an order to stand trial is not affected by any defect apparent on the face of the information in respect of which the preliminary inquiry is held or in respect of any charge on which the accused is ordered to stand trial",
@@ -251,11 +264,12 @@ RULES = [
             "(French: essentielle) to enter into a recognizance to give evidence at the trial of "
             "the accused and to comply with such reasonable conditions prescribed in the "
             "recognizance as the justice considers desirable for securing the attendance of the "
-            "witness to give evidence at the trial."
+            "witness to give evidence at the trial. The English and French thresholds differ in "
+            "wording. Application to evidence that is material but not essential is reserved."
         ),
         "conditions": [
             "The accused is ordered to stand trial.",
-            "In the opinion of the justice who held the preliminary inquiry, the witness's evidence is material."
+            "In the opinion of the justice who held the preliminary inquiry, the witness’s evidence is material in English and essentielle in French. Application where it is material but not essential is reserved."
         ],
         "amounts": [],
         "overrides": [],
@@ -318,7 +332,7 @@ RULES = [
             "witness does what is required or until the trial is concluded."
         ),
         "conditions": [
-            "A justice has required the witness to comply with subsection 550(1) or (3).",
+            "A justice has lawfully required the witness to comply with subsection 550(1) or (3). The bilingual threshold reservation in subsection 550(1) also applies to a requirement made under that subsection.",
             "The witness does not comply."
         ],
         "amounts": [],
@@ -424,6 +438,7 @@ def build_lean() -> str:
         "-- Criminal Code Part XVIII, ss. 548, 549, 550 and 551 (pinned XML 2026-07-18 / current-date 2026-07-21).",
         "-- Claim #1646 (Ref #1342, Ref #975), statement hash stmt-678232d9.",
         "import CaLaw.Rules",
+        *(f"import CaLaw.Rules.{module}" for module in PROVIDERS),
         "",
         "set_option maxRecDepth 16384",
         "",
@@ -451,7 +466,12 @@ def build_lean() -> str:
         lines.append("")
 
     lines.append(f"def sectionLabels : List String := {lean_str_list(SECTION_LABELS)}")
-    lines.append(f"def definitionIds : List String := {lean_str_list(DEFINITION_IDS)}")
+    definition_ids = ", ".join(
+        f"{module}.{lean_name(rule_id)}.id"
+        for module, (_, rule_ids) in PROVIDERS.items()
+        for rule_id in rule_ids
+    )
+    lines.append(f"def definitionIds : List String := [{definition_ids}]")
     lines.append(f"def rules : List Rule := [{', '.join(rule_names)}]")
     lines.append("")
     lines.append("theorem ids_unique : idsUnique rules = true := by decide")
@@ -473,7 +493,76 @@ def build_lean() -> str:
     return "\n".join(lines)
 
 
+def check_sources() -> None:
+    if (ROOT / "docs/source-commit.txt").read_text().strip() != PIN:
+        raise ValueError("Unexpected source manifest pin")
+    sources = []
+    for relative, expected_digest in SOURCE_DIGESTS:
+        raw = (ROOT / "src-data" / "laws-lois-xml" / relative).read_bytes()
+        if sha256(raw).hexdigest() != expected_digest:
+            raise ValueError(f"Unexpected digest for {relative}")
+        root = ET.fromstring(raw)
+        if (root.get(LIMS + "pit-date"), root.get(LIMS + "current-date")) != ("2026-07-18", "2026-07-21"):
+            raise ValueError(f"Unexpected source dates for {relative}")
+        sections = {node.findtext("Label"): node for node in root.findall("Body/Section")
+                    if node.findtext("Label") in SECTION_LABELS}
+        if set(sections) != set(SECTION_LABELS):
+            raise ValueError(f"Missing source sections in {relative}")
+        dated_provisions = (
+            ("549(1.1)", find_labelled(sections["549"], "1.1"), "2019-09-19"),
+            ("550(2)", find_labelled(sections["550"], "2"), "2019-12-18"),
+            ("551", sections["551"], "2019-12-18"),
+        )
+        for citation, node, version_date in dated_provisions:
+            if node is None or node.get(LIMS + "inforce-start-date") != version_date:
+                raise ValueError(f"Unexpected version date for {citation} in {relative}")
+        inventory = set()
+        for label, node in sections.items():
+            subsections = node.findall("Subsection")
+            if not subsections:
+                inventory.add(label)
+            for subsection in subsections:
+                provision = label + subsection.findtext("Label")
+                if provision == "548(1)":
+                    inventory.update(
+                        f"{provision}({paragraph.findtext('Label').strip('().')})"
+                        for paragraph in subsection.findall("Paragraph")
+                    )
+                else:
+                    inventory.add(provision)
+        if inventory != {rule["provision"] for rule in RULES}:
+            raise ValueError(f"Rule inventory differs from {relative}")
+        sources.append(sections)
+
+    definition_ids = set()
+    for block, expected_ids in PROVIDERS.values():
+        records = json.loads((ROOT / "results" / f"{block}-rules.json").read_bytes())
+        available = {record["id"] for record in records if record["kind"] == "definition"}
+        if missing := set(expected_ids) - available:
+            raise ValueError(f"Missing provider definitions in {block}: {missing}")
+        definition_ids.update(expected_ids)
+
+    for rule in RULES:
+        citation = rule["provision"]
+        operands = []
+        for sections in sources:
+            node = sections[rule["section"]]
+            for label in re.findall(r"\(([^()]+)\)", citation):
+                node = find_labelled(node, label)
+                if node is None:
+                    raise ValueError(f"Missing bilingual text for {citation}")
+            operands.append(norm("".join(node.itertext())))
+        english, french = operands
+        if not french or norm(rule["quote"]) not in english:
+            raise ValueError(f"Source anchor missing for {rule['id']}")
+        if any(norm(edge["words"]) not in english for edge in rule["overrides"]):
+            raise ValueError(f"Override anchor missing for {rule['id']}")
+        if set(rule["defLinks"]) - definition_ids:
+            raise ValueError(f"Unresolved definition link for {rule['id']}")
+
+
 def main() -> None:
+    check_sources()
     LEAN_OUT.write_text(build_lean(), encoding="utf-8", newline="\n")
     JSON_OUT.parent.mkdir(parents=True, exist_ok=True)
     export_keys = [

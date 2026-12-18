@@ -2,6 +2,8 @@
 -- Criminal Code Part XVIII, ss. 548, 549, 550 and 551 (pinned XML 2026-07-18 / current-date 2026-07-21).
 -- Claim #1646 (Ref #1342, Ref #975), statement hash stmt-678232d9.
 import CaLaw.Rules
+import CaLaw.Rules.CcJuryPriorConvictionsJurisdiction
+import CaLaw.Rules.CcJuryQualificationsEmpanelling
 
 set_option maxRecDepth 16384
 
@@ -66,10 +68,10 @@ def rule_CC_548_3 : Rule :=
     sectionLabel := "548",
     kind := .saving,
     actor := "the court before which an objection to the information or charge is taken",
-    statement := "The validity of an order to stand trial is not affected by any defect apparent on the face of the information in respect of which the preliminary inquiry is held or in respect of any charge on which the accused is ordered to stand trial, unless in the opinion of the court before which an objection to the information or charge is taken the accused has been misled or prejudiced in their defence by reason of that defect.",
-    conditions := ["An order to stand trial has been made and a defect is apparent on the face of the information or of any charge on which the accused is ordered to stand trial."],
+    statement := "The validity of an order to stand trial is not affected by any defect apparent on the face of the information in respect of which the preliminary inquiry is held or in respect of any charge on which the accused is ordered to stand trial, unless in the opinion of the court before which an objection to the information or charge is taken the accused has been misled or prejudiced in their defence by reason of that defect. The English version refers to any facial defect. The French version specifies a facial defect of form. Application to a defect beyond that shared scope is reserved.",
+    conditions := ["An order to stand trial has been made.", "On the face of the information or the charge on which the accused was ordered to stand trial, English refers to any defect and French specifies a defect of form. Application beyond the shared scope is reserved."],
     amounts := [],
-    overrides := [{ kind := .exception, target := "548(3) validity-saving rule for orders to stand trial", targetEncoded := false, words := "unless, in the opinion of the court before which an objection to the information or charge is taken, the accused has been misled or prejudiced in his defence by reason of that defect", note := "Scoped prejudice exception: facial defects do not invalidate the order to stand trial unless the court hearing the objection finds the accused was misled or prejudiced in their defence." }],
+    overrides := [{ kind := .exception, target := "548(3) validity-saving rule for orders to stand trial", targetEncoded := false, words := "unless, in the opinion of the court before which an objection to the information or charge is taken, the accused has been misled or prejudiced in his defence by reason of that defect", note := "Within the shared facial-defect-of-form scope, preserve the order unless the court hearing the objection finds the defect misled or prejudiced the defence. English says any facial defect. Reserve application beyond the shared scope." }],
     quote := "The validity of an order to stand trial is not affected by any defect apparent on the face of the information in respect of which the preliminary inquiry is held or in respect of any charge on which the accused is ordered to stand trial",
     defLinks := [] }
 
@@ -131,8 +133,8 @@ def rule_CC_550_1 : Rule :=
     sectionLabel := "550",
     kind := .power,
     actor := "the justice who held the preliminary inquiry",
-    statement := "Where an accused is ordered to stand trial, the justice who held the preliminary inquiry may require any witness whose evidence is, in the justice's opinion, material (French: essentielle) to enter into a recognizance to give evidence at the trial of the accused and to comply with such reasonable conditions prescribed in the recognizance as the justice considers desirable for securing the attendance of the witness to give evidence at the trial.",
-    conditions := ["The accused is ordered to stand trial.", "In the opinion of the justice who held the preliminary inquiry, the witness's evidence is material."],
+    statement := "Where an accused is ordered to stand trial, the justice who held the preliminary inquiry may require any witness whose evidence is, in the justice's opinion, material (French: essentielle) to enter into a recognizance to give evidence at the trial of the accused and to comply with such reasonable conditions prescribed in the recognizance as the justice considers desirable for securing the attendance of the witness to give evidence at the trial. The English and French thresholds differ in wording. Application to evidence that is material but not essential is reserved.",
+    conditions := ["The accused is ordered to stand trial.", "In the opinion of the justice who held the preliminary inquiry, the witness’s evidence is material in English and essentielle in French. Application where it is material but not essential is reserved."],
     amounts := [],
     overrides := [],
     quote := "Where an accused is ordered to stand trial, the justice who held the preliminary inquiry may require any witness whose evidence is, in his opinion, material to enter into a recognizance to give evidence at the trial of the accused",
@@ -171,7 +173,7 @@ def rule_CC_550_4 : Rule :=
     kind := .power,
     actor := "the justice",
     statement := "Where a witness does not comply with subsection 550(1) or (3) when required to do so by a justice, the justice may commit the witness, by warrant in Form 24, to a prison in the territorial division where the trial is to be held, there to be kept until the witness does what is required or until the trial is concluded.",
-    conditions := ["A justice has required the witness to comply with subsection 550(1) or (3).", "The witness does not comply."],
+    conditions := ["A justice has lawfully required the witness to comply with subsection 550(1) or (3). The bilingual threshold reservation in subsection 550(1) also applies to a requirement made under that subsection.", "The witness does not comply."],
     amounts := [],
     overrides := [],
     quote := "Where a witness does not comply with subsection (1) or (3) when required to do so by a justice, he may be committed by the justice, by warrant in Form 24, to a prison in the territorial division where the trial is to be held",
@@ -204,7 +206,7 @@ def rule_CC_551 : Rule :=
     defLinks := ["CC-2-JUSTICE", "CC-2-CLERK"] }
 
 def sectionLabels : List String := ["548", "549", "550", "551"]
-def definitionIds : List String := ["CC-2-JUSTICE", "CC-2-PROSECUTOR", "CC-2-CLERK"]
+def definitionIds : List String := [CcJuryPriorConvictionsJurisdiction.rule_CC_2_JUSTICE.id, CcJuryQualificationsEmpanelling.rule_CC_2_PROSECUTOR.id, CcJuryQualificationsEmpanelling.rule_CC_2_CLERK.id]
 def rules : List Rule := [rule_CC_548_1_a, rule_CC_548_1_b, rule_CC_548_2, rule_CC_548_2p1, rule_CC_548_3, rule_CC_549_1, rule_CC_549_1p1, rule_CC_549_2_endorse, rule_CC_549_2_deem, rule_CC_550_1, rule_CC_550_2, rule_CC_550_3, rule_CC_550_4, rule_CC_550_5, rule_CC_551]
 
 theorem ids_unique : idsUnique rules = true := by decide
