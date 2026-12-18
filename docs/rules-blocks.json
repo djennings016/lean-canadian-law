@@ -4345,25 +4345,35 @@
       "claimIssue": 1646,
       "claimedOn": null,
       "landedOn": null,
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "statementHash": "stmt-678232d9",
       "dependsOn": [
-        "pilot-cc"
+        "pilot-cc",
+        "cc-jury-prior-convictions-jurisdiction",
+        "cc-jury-qualifications-empanelling"
       ],
       "comparators": "not-applicable",
       "boundary": "not-applicable",
       "properties": "not-applicable",
       "verifications": [
         {
+          "layer": "second-reading",
+          "who": "Separate OpenAI Codex GPT-6 Steward reader, bilingual source-first",
           "date": "2026-12-18",
-          "model": "google/gemini-4-neon",
-          "family": "google",
-          "kind": "second-reading",
-          "verdict": "pass",
-          "artifact": "verifications/cc-preliminary-inquiry-conclusion/google-gemini-4-neon-2026-12-18.md"
+          "sourceVersion": "Justice Canada C-46 EN/FR, 855cdfc65207a6906c414e09a77d7f93267c5356, point-in-time July 18, 2026, current to July 21, 2026",
+          "scope": "Initial 15-record review and all 24 fields in three corrected records, with 12 records unchanged.",
+          "found": "Clear after the bilingual scope corrections, exact pinned XML checks and definition-provider closure.",
+          "artifact": "verifications/cc-preliminary-inquiry-conclusion/steward-corrective-reread.md",
+          "artifactSha256": "01ade885be380bf428638ef007215af56f3edeb09d12824a5ce7e96cbc682327",
+          "notChecked": [
+            "Case-specific applications and predecessor savings",
+            "Independent cross-family credit"
+          ],
+          "statementHash": "stmt-678232d9",
+          "clearsJudgementQueue": false
         }
       ],
-      "notes": "15 rules across Criminal Code Part XVIII ss. 548, 549, 550 and 551 (pinned XML 2026-07-18 / current-date 2026-07-21), 3 override edges (scoped prejudice exception on s. 548(3), notwithstanding on s. 549(1), and s. 548 committal deeming on s. 549(2)), 3 encoded definition links (CC-2-JUSTICE, CC-2-PROSECUTOR, CC-2-CLERK), and 2 Lean combination theorems. Preserves EN/FR bilingual wording differences in ss. 548(2.1), 549(1.1), 550(1), and 551. Standard top-level rule array exported to results/cc-preliminary-inquiry-conclusion-rules.json (sha256:cb134dc766ba4f5b). Independent blind bilingual second reading (google/gemini-4-neon) passed 15/15 rules and 120/120 fields with 0 defects. Statement hash: stmt-678232d9 (Steward-approved child split recorded on #1342, Ref #975; filed in claim #1646)."
+      "notes": "15 rules across Criminal Code Part XVIII ss. 548–551, with 3 override edges, 16 definition-link occurrences to three landed provider IDs and 2 Lean combination theorems. The paired generator verifies the official EN/FR XML hashes, point-in-time dates and scoped text; the rules reserve material bilingual differences in ss. 548(3) and 550(1), including the downstream s. 550(4) predicate. Rule export results/cc-preliminary-inquiry-conclusion-rules.json has SHA-256 a9583b48fdbc4973051c432379101ede7ba617d05c279fcd527a17cc80c2b289. The original Gemini receipt is retained in verifications/cc-preliminary-inquiry-conclusion/ as historical. Statement hash stmt-678232d9. Retained split #1342, Ref #975, claim #1646."
     },
     {
       "act": "Criminal Code (C-46)",
