@@ -8,7 +8,7 @@
     "statement": "Where an accused re-elects under section 561 to be tried by a provincial court judge, the accused must be tried on the information that was before the justice at the preliminary inquiry, if applicable, subject to any amendments to the information that may be allowed by the provincial court judge by whom the accused is tried.",
     "conditions": [
       "The accused re-elects under section 561 to be tried by a provincial court judge.",
-      "The information before the justice at the preliminary inquiry applies to the trial."
+      "A preliminary inquiry applicable to the re-elected charge was held and the information was before the justice at that inquiry."
     ],
     "overrides": [
       {
@@ -56,7 +56,7 @@
       "The criminal proceedings are in Nunavut.",
       "The accused re-elects under section 561.1 to be tried by a judge without a jury.",
       "The accused does not request a preliminary inquiry under subsection 536.1(3) or is not entitled to make such a request under that subsection.",
-      "The information before the justice of the peace or judge at the preliminary inquiry applies to the trial."
+      "A preliminary inquiry applicable to the re-elected charge was held and the information was before the justice of the peace or judge at that inquiry."
     ],
     "overrides": [
       {
