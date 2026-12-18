@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7fd4389817eac61fb29010881a8b52ec3385ef0cd52b97c4b743a80261d74001",
     "interpretation_sha256": "a3f6ee77a329dd821fe7e3563cf9e97bec6214906ef22d9322ba8c137bf2b548",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "736f088a57db0d6392d7a4e8da5e935ae8cb074dd1323f14290f0ee85bd12560"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 231(7) (CC-231-7). Typed condition before overrides. Test: isMurder&!isFirstDegreeMurder."
   },
-  "envelope_id": "84dbdcd5d72f2641ef0dc14a92b642d61f5ddabcf144d535d3f95d2a34e0f91b"
+  "envelope_id": "8e32318329a82aa70e79d900185003125f5f05e21d608a614c435f3ebf485da9"
 }

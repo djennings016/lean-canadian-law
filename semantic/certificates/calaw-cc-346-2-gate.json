@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6b1c9047f831340cdc1a5b6415068ea50bf518fef6f931eb2e35f20ebc0a5ace",
     "interpretation_sha256": "03fbb346771e6c82f6cac0414d217f060208f5097df5f6f0b3e626d27feaba05",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "0ed0729aa01ff932986fbcf8820be468bd8be22c461e0fd4a87d987091390859"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 346(2) (CC-346-2). Declared findings for saving before overrides. Test: extortionInquiry&threatOfCivilProceedings."
   },
-  "envelope_id": "b1089ec660a47a0f630531d819cc2b7ba05c416f01acb9651ea0458fbe1da97e"
+  "envelope_id": "4d416a1dbbf72a0c7c2b15a9af10f0ccf38b805a4f1258cb6a1975266214d7dc"
 }

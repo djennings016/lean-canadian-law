@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "b7203858a00d8860387df4dd2d7b16aebe6166203233e30f5d4fa6851bf81f71",
     "interpretation_sha256": "38505f5dea166c67f1c99148126060d0bedb31d312b292672949ee6759eb51b2",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "32f0a2012d51aef4a5c256125890135b6492e3ff5b1225a00742b38eddfabd63"
   },
@@ -154,5 +154,5 @@
     "dependencies": [],
     "expected_scope": "Availability of section 775's power to direct a judge, justice or provincial court judge, read as accompanying a further detention order. Uses declared findings, including the directing judge's or court's own opinion."
   },
-  "envelope_id": "5745cf4821a5e345aa8f9beca8389708d49458b4a644e7e5699b205f225429a6"
+  "envelope_id": "99b89c92ddb58fcf5c7b27b3bc1575f6dcdd6617157ab3abf3a459beb113f778"
 }

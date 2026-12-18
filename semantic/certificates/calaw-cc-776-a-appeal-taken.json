@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7341ee3db662de3a881e2ab55eda604d00f688dd93cc6ee2962af8a654afe8b8",
     "interpretation_sha256": "cc9c6ae94de0c27d79b8c3633edc4f6112255fa6ca76f717c5a76100443facd3",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "3b7c1113f108b522533efc81f0567e85ff9c7d99ec79e6915874d8659978e05f"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Section 776(a)'s bar on removal by certiorari once an appeal was taken, concluded or not. Uses the declared appeal finding only."
   },
-  "envelope_id": "a9f4ca68ef7d18bddae4a8224bc039299479d8f5e9c9c434c1c86d2f188deb16"
+  "envelope_id": "2b90695bfb86f935b7fcc5b855aa54f1b7c38e2317ebe61be00378540b1fc877"
 }

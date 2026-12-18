@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "8f9928b2fc66682e395c678ac1400141ca279efe46e4b35dac4ca3c49f901098",
     "interpretation_sha256": "bcaca89360c9d7b1da5e3cdbdda62766af99f99f250187afdbf0b0a9514b35da",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "44b26b0583c242b2f125f1ff6ac2fce74c5b8cb0b4903aaf0ebfbc335d9080c6"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 233 (CC-233). Typed condition before overrides. Test: femaleCausesDeathOfNewlyBornChildByWilfulActOrOmission&notFullyRecoveredFromEffectsOfGivingBirth&(mindDisturbedByReasonOfBirthEffects|mindDisturbedByReasonOfLactationConsequentOnBirth)."
   },
-  "envelope_id": "1ab12d45c90c67772fe0da0a9f5ee2653a5e10b2e5fa95563e17d38ef98ea1a2"
+  "envelope_id": "a8318ae7f5b952e3a71cc0ff9388350a1f893b0351da4d604d34781f226c3b89"
 }

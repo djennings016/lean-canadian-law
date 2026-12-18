@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "497461a744daefcbf62ca498222d367b894c44752d2423b7e256c4e04221a17d",
     "interpretation_sha256": "b3ac7b28d158d8d45e4a6a738784cf011e5b489cc5355cc9451ac0cbadda2d4d",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "b2abd8dc8c54f74b970bcc942ae8c93b0ec08b91bf877d526194e59ce6ff4b3a"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 319(5) (CC-319-5). Declared findings for applicationGate before overrides. Test: coveredOffence&seizureOfCommunicationFacility."
   },
-  "envelope_id": "35cce52b3f1b226dc3d11b857c34468bc45e7a709b6f3410a41d509c34fced19"
+  "envelope_id": "9574ce2c323b6a690ff3d26dbab64958ad737f653689f45fc74202c0b15b5de9"
 }

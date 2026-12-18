@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "8d869cad3ea1dd291b41e07e979d61ae6d6c5369ca7f0d22780d1dd227255771",
     "interpretation_sha256": "1b31365ef2213f644bd6013e9542ece3a7c4a8e2b12537cd2d6a2f5aeb285aa0",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ca2a3130bba61fac2a26de5540960086f305f7ab8a7390e49ce2f6220dcfdda9"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 767 (CC-767-COMMIT). Declared findings for duty before overrides. Test: p1."
   },
-  "envelope_id": "eb304f5d5389066187facfc6d59a5f9d2ef3ba477d369b3d8aeadcc7309cf269"
+  "envelope_id": "2a31accd7f159daeba9bcbead065f0dc9a42c7284397e62e8545746845d546ab"
 }

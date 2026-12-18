@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "4b2a3e8fd9f67e077a59bd995729d0e6c95cf915c3d7428feafeb0d89f0c6930",
     "interpretation_sha256": "d8d2e7687a1930a0e59322ab612168ec9d70c2b31d2c2d94ba37986beb151409",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2b496b0659a904e9071391d5a7322e5f3f7d93768ece95239d5fd2b18df61378"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Section 145(3): the exclusion reaches regular benefits declared as paid for weeks beginning before June 30, 1996. Not the count of the remaining weeks."
   },
-  "envelope_id": "8f45a7a841c4cb3bf3fec888facb7bca41b5e9df59c4fa9d9bb168e2c6c532c6"
+  "envelope_id": "237d0578ac5e94cfc2b24a47fb3049fcf2ae2a6eb7b5f1ec25d5a8fcffe87fef"
 }

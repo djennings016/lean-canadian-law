@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "82baa9f31f557b73c382acc0c393b84c09924f4fc2230dd90a1d1805d0a80a5b",
     "interpretation_sha256": "03bf26af4239d57ad4ce2915ed39cbc35f1b841fc85b7e12691c20bab9cb9cfc",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "a9dbdcd7d4dd6e611b19e184db230a27d3dcde461c21638aa0c11df96fd3003a"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241.31(4) (CC-241.31-4). Typed condition before overrides. Test: practitionerKnowinglyFailsS241_31_1|preliminaryAssessorKnowinglyFailsS241_31_1_1|pharmacistOrTechKnowinglyFailsS241_31_2."
   },
-  "envelope_id": "0ed0da701ffacbb4e3c90e6155b297307e4c44656fe2318e0d2831c982fb21f2"
+  "envelope_id": "c8d26265bf8ec9c96a34f5d3813e349fabf20f6d89c08777c8b267d27ddf728b"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "537625df7d6e7d36c49b7051e37cc809709059f852d75ad17342bb10f611a33a",
     "interpretation_sha256": "bb37a987ab1150a7c009e0ec72d0357b026c2eddaf0483c777b17c8314b8af04",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "3644344144b43819e1e7ba995ce9d3292892d7ea10972990dc3248f653a9c4e4"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 716 (CC-716-ACCUSED). Declared findings for definition before overrides. Test: partXXIII&defendant."
   },
-  "envelope_id": "b19a85ee78a9923af8408ba91a8216bb8d44e02b61e73ffbab9f9488b79951f0"
+  "envelope_id": "b1e90ded86420077421e8244748f873781c72c54ff83cc00d3e851ac433bb23e"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e56f8472a7804a91b3edf6ec98b793fb3485e2ecd8cb50a9b3561443c11715b8",
     "interpretation_sha256": "65dedad83b1ab311686f8d5e13b7aad6d38efc339fc3b584aa88c210bc9035c3",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "15dd0e921784dc417e8292159f5d99bb5c8f4bdbaa20d8adc1c91cd4971044e8"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 342(4) (CC-342-4-TRAFFIC). Declared findings for definition before overrides. Test: cardOrData&listedTraffickingConduct."
   },
-  "envelope_id": "a7900d8b14a92833d0964b69215aeec9cbc5494f25e5f86faabdeb59ac95e2a9"
+  "envelope_id": "4656785316ab5514e9fa2324da435fca579e49081eed33872a751067239b9681"
 }

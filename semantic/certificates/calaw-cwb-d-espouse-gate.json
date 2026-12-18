@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6fababcd7e50a1e1280ddd6bdb5ce1493d07b8f41a128fcdbf13027b9f27c250",
     "interpretation_sha256": "e4a86b3dd397126af170604cc8d72c47c5de154917fbca75c837fdf8be4d4b13",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "b75a017a7fc2b8503653f097a1de261eeb764918fca31af8423e7e9b09f7c4cf"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Income Tax Act s. 122.7(1) (CWB-D-ESPOUSE). Declared-finding interpretation of the definition before overrides. Test: !ineligible & residentThroughout & cohabitingAtYearEnd."
   },
-  "envelope_id": "f026aea7bd6655c02af5a5fe51e55099dcdd3440da18fe59e8ecc1324745fa18"
+  "envelope_id": "38f365d13d41c1909191d7e044bf9e72ac3e1081f8378d985ce1646b50d4d46b"
 }

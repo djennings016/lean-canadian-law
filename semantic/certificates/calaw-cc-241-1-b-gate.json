@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "65f97ad68884a1bf762abdfcec7b22df3c04e877f310a29f7d520324544c21a1",
     "interpretation_sha256": "24455ec43a64c239ee7168d59f0be812273368f5686d94ae236f3de10d92a8bd",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2a913f10e2e4d9ce4f13fa87602acf1d6bd16bbfbfc7fb94478302b7cca847c5"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241(1)(b) (CC-241-1-b). Typed condition before overrides. Test: aidsPersonToDieBySuicide."
   },
-  "envelope_id": "21dfaf8093070e450e22e2041dd25bbfcb093bf572a0ea2b2aa75d3791ff51cf"
+  "envelope_id": "bf2f7353b39d46aa4337462042367a62e09d3660ab0a9aa5b6bc6c11b96fb15e"
 }

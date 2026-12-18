@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "38efe8e2732a1a2a89b29932cb5b2d592a92dc0b38b479afb33ebb76d2f2efa1",
     "interpretation_sha256": "104c4790e0e46dcab3735493c52ce5f01b71200289333af1da1e6ebf8f86e25e",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "762e9c955c78db4a719cd5be4a01b8edbe890c1629918efa630e84ec54eb7d20"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 715.45 (CC-715-45-1). Declared findings for definition before overrides. Test: respectForLaw&justPeacefulSafeSociety."
   },
-  "envelope_id": "0614f2c82e3f2d16b2f6a4460bc6ca8b823ee1bd18db979eb3058291c0645c47"
+  "envelope_id": "57874c7687cc2418c4d83830a1cd0a17b5ad5d026d6467f5c36429b3de88442e"
 }

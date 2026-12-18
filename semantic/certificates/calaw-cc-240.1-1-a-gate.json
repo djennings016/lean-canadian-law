@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "cb9a97da088f8cbb32863e336327d32d2d24f956325e5bc315215b8a8786f97a",
     "interpretation_sha256": "ade4dc4f5bf293231be425785ef55e4f39fe7672aa16d534a4c2758d8da6aaa5",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "af9ec0abaa9a4926b0e2737d4b6ba559cbc8e6cdf61e1d414b42bd765a30ce38"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 240.1(1)(a) (CC-240.1-1-a). Typed condition before overrides. Test: obtainsOrganForTransplantIntoSelfOrOther&(knowsNeitherDonorNorAuthorizedGaveInformedConsent|recklessAsToInformedConsent)."
   },
-  "envelope_id": "4e495d12ff6403342f1b713743af1d9806af3c053005e88ab624d1e8c453d2d9"
+  "envelope_id": "a93f9238199f55addc7953087a4d37142455412078be00ea0377140dfdbba248"
 }

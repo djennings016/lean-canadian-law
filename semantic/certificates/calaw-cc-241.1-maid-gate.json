@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "ab0d05c0c9dfd585671e3f526bfb4c1eb651473f4246ef738759e99d24632a39",
     "interpretation_sha256": "2f26778cac9c52c1c2449cfb3133961615e5c5f54b7958720bfdead04549580a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ba7e57a862252a261ee84788a8380830ccfa2aa46281d657ab4c8cd41bf881ed"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241.1 (CC-241.1-MAID). Typed condition before overrides. Test: practitionerAdministersLethalSubstanceAtRequest|practitionerPrescribesOrProvidesSubstanceForSelfAdminAtRequest."
   },
-  "envelope_id": "e29dd56e8bbe84be4f14853ef7ef10456b474a82f52c6fc16b9d8f3c3a2fdb0d"
+  "envelope_id": "75731547c6fd5d12d8f44a760295108b1744c7b4b979de196c20c7a6129cf115"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "3905d94d60945004a0b8f7ab4edfe50232930e4781cc55fa1905c3952eb44491",
     "interpretation_sha256": "157e6276bb846274342dc4161a2294a6ef6e212208809a37636790037fe48d5b",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "13b83336c03024f5173ca273e6a12ba5e5d13820b5bc2aa18114ab19000380f7"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 742 (CC-742-SUPERVISOR). Declared findings for definition before overrides. Test: person&agDesignation."
   },
-  "envelope_id": "54179c319b5b9fa4e4206fd151d349ec9cfe090d5d13a24c4d58235dbb3b6fff"
+  "envelope_id": "20011ed3b4b05d9485f4e262231adf41a4f3edfbb6d60de39bd6718e653bbe92"
 }

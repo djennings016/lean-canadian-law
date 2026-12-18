@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "ef6adeff39e81b6da7a8ffc57843cad62ff2d14fb42c319563bf739e8cf30b70",
     "interpretation_sha256": "0812c01acc631af7db1f0a9611365178638feca6da28c616c25a2132823bbc19",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "4374cdd5d46af6df4da500181f6b17d3843a0e69c3b419056605f40739e6c6d2"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 742.4(2) (CC-742.4-2-HEAR). Declared findings for duty before overrides. Test: p1."
   },
-  "envelope_id": "f42981390215f8cd695b36be8d64711580f6f4480e984b27591fb706c0981626"
+  "envelope_id": "89ee299fd1da39f69fb01b2248c0c755d11ed6a8ff2557141b39bc002d7954d2"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "794812f7684f5983be96e3cd2f21edd92483a74a1b621e61a0b4d3417797f12d",
     "interpretation_sha256": "3ed4d10a688fedcd4e6f5316c055e6ac1a6655168da0bf2e46cfe5533b9f8e5d",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "255d21de2c744fe3ed56900d6906e5ae2d7cbb48f5e7c7dcfa8e0dec2d76915a"
   },
@@ -153,5 +153,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 309 (CC-309). Typed condition before overrides. Test: publishesDefamatoryMatter&believesMatterIsTrue&beliefOfTruthOnReasonableGrounds&relevantToPublicInterestDiscussionForPublicBenefit&noOtherGroundForLibel."
   },
-  "envelope_id": "5e2de71a429aff8a97400c85a43df6f677878347acff1a2d0066993d7b7934cd"
+  "envelope_id": "a6f0e5a324302af001eabe25ea9a330d9e608d4327e4e342744d17f2877b4063"
 }

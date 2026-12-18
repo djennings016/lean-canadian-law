@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "62be6814dea1b4c30217174312b1829d16b7cfadd7f5881937147562b4a4ce05",
     "interpretation_sha256": "5339addc5e99e8160f100dca587002f3f078336a9c65176c16db07cd392bd775",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1961a2471eb88c424cb4d9a962543285b233aa2362e54e04db71579a3ea073bb"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 290(2)(b) (CC-290-2-b). Typed condition before overrides. Test: spouseContinuouslyAbsentImmediatelyPreceding&spouseAbsentYearsAtLeast_7&!knewSpouseAliveDuringSevenYears."
   },
-  "envelope_id": "8d5d6d5e6d682e2d194bc462cb557de8957b1d84a08eede279b5033192946504"
+  "envelope_id": "85a7a8c506530b92d54cce2e9541fe35b25bfc5a2a98d3754e0af7d787446a2e"
 }

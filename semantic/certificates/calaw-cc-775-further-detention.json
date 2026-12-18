@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "b7203858a00d8860387df4dd2d7b16aebe6166203233e30f5d4fa6851bf81f71",
     "interpretation_sha256": "c651c81121561c03cf3d42eb61646413e767bc82ba8c66062390d421205a3844",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "0c4cfa34b077457487c195cfd9bb2253778bc47ccd0dd27c7446a12b697fff9d"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Availability of section 775's power to order further detention without determining legality, on declared findings about the proceeding, the forum and the cause of custody. Not whether the power should be exercised."
   },
-  "envelope_id": "3baf1728b73cc3b0427b7fc4f78ee7c13f293e6da3dbc633900984eac8079d7d"
+  "envelope_id": "13dba1fd0aded190fd3b500dc972379846b2baca351f5f837eee096d2b6bb750"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "12fd456eae0c2d5da39c53b21768d874e96aa520d2325332f6fb43299edd31e8",
     "interpretation_sha256": "9636ddd2f85943d7aa9bdef979afeb5f11f591180f86da8fa71f77c93b907a31",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "386dde92fb1380d3093b4f50153790957147f2dc44bd2210bc6b5a6c762bb667"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 268(2) (CC-268-2). Declared findings for penalty before overrides. Test: aggravatedAssault&indictment."
   },
-  "envelope_id": "b4e947e27ccbf6bb181f3b63d018c354787c479cdeb74cb6916ecd1258c22718"
+  "envelope_id": "0ff162258fcabe9964b964ef323e052f26e4bef1182bfa85a168a90203d2a0e7"
 }

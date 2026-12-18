@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "84a7f42e3b8c42a539e7953b4ca13665e0a7536d80331b78699fc73b409677d9",
     "interpretation_sha256": "5eff57ded24070a9dc6ad96e1bf8e55ae41033c22ea5434cbdac034f91334161",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2b67b34ebb5c4f4b09c01e23d3e9360d6b08d979a200cb02da252c3693eeb3bd"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Old Age Security Act s. 2 (OASP-2-SUPPLEMENT). Declared-finding interpretation of the definition before overrides. Test: monthlyGuaranteedIncomeSupplement & authorisedUnderPartII."
   },
-  "envelope_id": "75cc3b458dd076f5f99e14c2cfe61347fb65ae5b5edbbd4abb147e916ed970c7"
+  "envelope_id": "c8e2b7c2a6a17167d332e197739d0fedbcfc725832af407c0c19baae179af8b7"
 }

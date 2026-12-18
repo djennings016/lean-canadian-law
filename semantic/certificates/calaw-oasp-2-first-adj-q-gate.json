@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "84a7f42e3b8c42a539e7953b4ca13665e0a7536d80331b78699fc73b409677d9",
     "interpretation_sha256": "21d027bb51b82b1333748b41d6af9cf4bee96cbd301fe722ffebc688bda09f97",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1d10f12fe6bb29265bf0cef5f7095d59f0c4694eb07b4359b9feb280e36f1299"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Old Age Security Act s. 2 (OASP-2-FIRST-ADJ-Q). Input gate for a specified quarter only. Does not select the first adjustment quarter. Test: quarterSpecified."
   },
-  "envelope_id": "6cdc5342e72fbcfc31c4e485f1a3e234838dd4c338f8eb7e3fdabf7f818fc383"
+  "envelope_id": "400590e2911c3f375990c9a20a0f7738f2d0a1e2a831142913a3d2b2ace5f21a"
 }

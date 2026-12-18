@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e583a7c5f17ba56994bf109a40b2e37d27ce335c1f1544bbea6af607b265c887",
     "interpretation_sha256": "b898f61cb9b4680c4f78cd69b623d62e6431010ac6e085ff9442242a65326f1f",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "3d4090337b49a37a27d5f7eb62d83d0cce28ef5aa029f51344efb4c6161b0375"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 327(4) (CC-327-4). Declared findings for definition before overrides. Test: section327&(component|computerProgram)."
   },
-  "envelope_id": "95076b4d3ed6302aebeb0b7f208395857f3eaa8257b5bfd518b3d1eaf089328f"
+  "envelope_id": "fe4e608437bb99549d84dd7c5b0be5a412e57b5147bf907655511d23f91a9f15"
 }

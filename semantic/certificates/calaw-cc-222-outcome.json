@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "c2ca4aff7123921a349fd6e481475094b7e84be4f1398126410325a6e89e4f03",
     "interpretation_sha256": "1c8fb43c7169f327295a3fa8eb120a9c233e168b5b50cd1af1368953ce3acf1a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "53b3d1771a19f60547f2cd6b0805c07541ddb65e9c3199cc7cc74ac3e18dd7a5"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Section 222(6) overrides (1) and (5) under both readings, with (4) possible categories."
   },
-  "envelope_id": "87b3827fb001f3c063f2fe808323cc5c6859471835e04220781e7e3e08fd2612"
+  "envelope_id": "25ff45db70932b5fd6e6678e7ec3291cf8e3351dc9ac4c9f32466b2766c5a6ef"
 }

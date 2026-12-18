@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "b332ae8e3cf6b06ecb5a633cd5d090a0df14ed5dfc4fc0b3c3a498d70c0b1a65",
     "interpretation_sha256": "a9b440c1ec37697053d54f35fffdc952d578a58482236cc9c235a0756aab3040",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "5e907d028205c89ac58dfb76df60c10ef9105011535aafd3968ccd9d0daa53fb"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 696.78(3) (CC-696.78-3-COMPENSATION). Declared findings for definition before overrides. Test: commissioner&governmentEmployeeCompensation."
   },
-  "envelope_id": "a78f7fbe6ccb171825c9be7573786b425ed388f12c0e8433b1382625af4bab28"
+  "envelope_id": "fd5eedde5a79366be95b56abfab6a2399d949ecb7d6e92314d03ab47447c94d4"
 }

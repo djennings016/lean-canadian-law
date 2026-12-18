@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "aaf9cad0bc742c37b095b0b0046311cbf7c392eb0effd21c3660295ece8d7de8",
     "interpretation_sha256": "a8c33f0ffca609686f93ad7046a206e6c64aed007960b756a7d541342f29113c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "90996fca454cec7a256f0b2724bfb9721e3b356aab98e6eb09df91fcb3292e77"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 696.84(1)(b) (CC-696.84-1-b). Declared findings for power before overrides. Test: p1."
   },
-  "envelope_id": "3985261a3145214aeedbcaedc924ba4002cf5bb9963d3047fda1916884c3b0c4"
+  "envelope_id": "cb47db26d7e098934a95c74ac297d0b13122955a8f6456976c8d539d8a6b6481"
 }

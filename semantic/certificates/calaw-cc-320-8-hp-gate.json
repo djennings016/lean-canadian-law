@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "8b9382b15cf634668ebffd22384a518000b580e35280287055f8c2c6d7031837",
     "interpretation_sha256": "9ea7bd7b715459f0511a060aa406217ab278fdaf8378afc28fff756bb980ddd5",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "00e3aaa4a9c60f878b056fa3a3c9bbcbf92cc602886eedbed14884ad4b34c298"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 320(8) (CC-320-8-HP). Declared findings for definition before overrides. Test: writingOrSignOrRepresentation&(advocatesGenocide|communicatesCoveredStatement)."
   },
-  "envelope_id": "f035586469b1b25c0ad1f1c1c77e7ccc96ea57a609b00910fae6c36d2da33bc4"
+  "envelope_id": "bc19c2179de8c9340bff51ca541fd8c172569fa2e09bb59c841b986e0b12d0ee"
 }

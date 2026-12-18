@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a62451615b2f4e620e9e1972a51b394df574ff72061d7b8b87d3e83cb9ab8ee5",
     "interpretation_sha256": "5f3b8387550ca85136541826020dd3e8e651574c910d36cb03ec41fa8c21bab7",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ec685efc8180fb6ee5eba8715d6e4c36ea5ceb308d83cd9402a9bbb30848d9ef"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 718.2(a)(viii) (CC-718.2-A-VIII). Declared findings for definition before overrides. Test: violenceThreatOrAttemptAgainstOther&similarConvictionWithinFiveYears."
   },
-  "envelope_id": "423f16950c22c0d76952f9590a87167ae0f84e36cf1cdfd7f1e5aa9e8107f360"
+  "envelope_id": "324940362130d235b7801eb6cba1bdf1651d801dad09ec962bb813613e526ee6"
 }

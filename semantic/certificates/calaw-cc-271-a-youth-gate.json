@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "22813402c5cd8e2bf16b6e6a488648358fc081a446c74e663ead29bc60406fbd",
     "interpretation_sha256": "6070ebb758810c394638cb617dcdfb4d9fb7c21477d93d8611e2f1e5932bda13",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e8c858a269c92d870e45872a885165904ccd50793eb58477d6a8d405d708819e"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 271(a) (CC-271-A-YOUTH). Declared findings for penalty before overrides. Test: p1."
   },
-  "envelope_id": "b5495dc833bc02b47d5abc5b456e296b7c28f407cab0982389098fb27afd2284"
+  "envelope_id": "1f9ecb341ca0fd669480ef417d010b69981386b7d61b834384bfc0748e729981"
 }

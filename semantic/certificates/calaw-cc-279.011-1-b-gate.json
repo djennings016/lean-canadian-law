@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "5fa58ad67b4a0358e42b2a39eefedf646c84a951d32a0d16df43ad8f2c1f0ab6",
     "interpretation_sha256": "216795f1966b473e0bcf87b2a0ddda6c0994f5e0510d710ef435559655f212c3",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "c042c4ffdf27b95f1f3034968e992952240b84bdbce8ecb634e4b50c832c41a5"
   },
@@ -155,5 +155,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 279.011(1)(b) (CC-279.011-1-b). Typed condition before overrides. Test: recruitsTransportsTransfersReceivesHoldsConcealsHarboursOrControlsMovements&actsForPurposeOfExploitingOrFacilitatingExploitation&victimAgeUnder_18&!kidnapsVictimDuringOffence&!commitsAggravatedAssaultAgainstVictimDuringOffence&!commitsAggravatedSexualAssaultAgainstVictimDuringOffence&!causesDeathToVictimDuringOffence."
   },
-  "envelope_id": "bad1bcb71671a2593015daf2bafad46fd95cb57b4aee33ece491a5f65cffbf38"
+  "envelope_id": "fa87079f51c1101fed9dbe5de46b96cf7f1856258b5450bc42f67e3f79b609cc"
 }

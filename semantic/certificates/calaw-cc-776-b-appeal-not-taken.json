@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7341ee3db662de3a881e2ab55eda604d00f688dd93cc6ee2962af8a654afe8b8",
     "interpretation_sha256": "407d6542d3ff4e1e244e116f816f5f10abedf2e9f4c9875aee79b5c4679e172f",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "4785c50d7e9c51ced7ce88a259f3bc6f0fb93cbac126f2ca7ee85579bdabe0fc"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Section 776(b)'s bar on removal by certiorari, on five declared findings about appearance, plea, trial on the merits, availability of an appeal and the defendant's own appeal."
   },
-  "envelope_id": "828b675dbb6e21a804d939e5f5f70564e2465b0bebae67d617efb842e6d0120d"
+  "envelope_id": "5e568c72e126ad98b71ebbdf57647e330c71aade681c606a4453e5196cbf195a"
 }

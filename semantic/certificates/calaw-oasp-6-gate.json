@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "5311e51a9ebb0fabc7aaa78eee68d0975529d72e90918030d8cb287dc7ad35a5",
     "interpretation_sha256": "69b464677b1cdd098032f02e463bd9570b49d905be5ac809cfe8e46c70370a41",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "cd6bd6362bea36822fe19e38628a3b039d85a84d1e684274d372b8b7513096d5"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Old Age Security Act s. 6 (OASP-6). Typed condition before overrides. Test: requestToAscertainAgeOfPensionerOrApplicant & censusOlderThan30 & oasRegulationConditionsSatisfied."
   },
-  "envelope_id": "fc551ccd26882849512a2359568800b8084af2148f523d26220265bd40f97b00"
+  "envelope_id": "f574ec82f0926cbf010de2137592282fed5ca9ba53a011d261e8474471d1cee6"
 }

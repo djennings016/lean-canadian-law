@@ -85,7 +85,7 @@
   "freshness_inputs": {
     "source_sha256": "3ebb66576cfe55157f6b4122cbbcd33a17b5bc1f4af1f6ae9a5ff55b09abced5",
     "interpretation_sha256": "fa977ef8efaaf580ae8818c13054e4e54318caa4da67db66b3913e8ce4d1888c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "cd60213a117d44ff3b8b5481869755051fb4c0388d82b3a83f41424343fa36e0"
   },
@@ -160,5 +160,5 @@
     "dependencies": [],
     "expected_scope": "For the base benefit, an agreement between the two otherwise eligible spouses restricts eligibility to the agreed claimant."
   },
-  "envelope_id": "a13bed474dc3c2ac843302583da1c6a2b1497fcab89ab606a8cfeceefd981d41"
+  "envelope_id": "67519725987ac45340e1d23be88474c5439b20d82d467e09e290a3f3834bafbf"
 }

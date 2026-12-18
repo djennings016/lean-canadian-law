@@ -85,7 +85,7 @@
   "freshness_inputs": {
     "source_sha256": "e334298ca1b49cba772ad590c5cbda6655b8b4391d5409bd4b9b3f7635e5e327",
     "interpretation_sha256": "f3c972cacf9fc94e0332bcc7b1604718406f60b7156cfac8e993bd7808a9d64c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "097bc656fc627f81c8f86407f0e12141a2248fd1b170dc4ac8bbba460746fd79"
   },
@@ -158,5 +158,5 @@
     "dependencies": [],
     "expected_scope": "Adjusted net income arithmetic once the spouse has been selected as the lower earner or the working incomes tie."
   },
-  "envelope_id": "2b7dfc8c3e3a7be9473fd130822ec4cb8999a9baa465b6b4f7ae9664ad2984f2"
+  "envelope_id": "fbe22a07eb0d4a85a5b1202550b9aaf1bcc684579cbd97332d0150f1606ba6b6"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a13a399ead4cd0abbb32b584d13435a0fd90f7e0036775be44d15ca00128a649",
     "interpretation_sha256": "6c29c7a4dd7a34074ecc18966ea4a19808ce017454ea09da035f9631ac5bc01d",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "be4b870b3825769509727aeb8c72f4ad8a3e9bc239d1dfc815deca6304b38cdf"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 7(4.2) (CC-7-4.2). Declared-finding interpretation of the definition before overrides. Test: foreignOrganOffence & (citizen | permanentResident)."
   },
-  "envelope_id": "1ccf5f9486bc7440f8d2443b806bf1788f6ce1a3cd62339f821279b5b35df085"
+  "envelope_id": "e16996963399e7b717273efce1bcbd5e3814a0afbd2ae7a253fe6f560b13b884"
 }

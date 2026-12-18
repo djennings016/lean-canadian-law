@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "1533d43aef3c583821317834e47f2066a781ed94d56c01f0ab39d518e5903a4e",
     "interpretation_sha256": "e73b62d729c831c6860528dee96eaa2ae479b0633e938edfe78ebd880e5292f8",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "fb93b711a94d069e0878edc2a690134fd9f9ff5b9c46e861d05025c16fcb2519"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 303(2) (CC-303-2). Typed condition before overrides. Test: proprietorGivesGeneralAuthorityToManageNewspaper&authorizedManagerInsertsDefamatoryMatter&!provedProprietorIntendedAuthorityToIncludeDefamatoryMatter&!provedProprietorContinuedAuthorityAfterKnowingInsertion."
   },
-  "envelope_id": "c0349d9071fd4131cd6373469f9488f9186ccda9a2aa940ee0f085c0a7aff6f2"
+  "envelope_id": "0f9963d1a6896f96a021b6be1a7d631566f8f4fc2896d3e416485379e7504e0b"
 }

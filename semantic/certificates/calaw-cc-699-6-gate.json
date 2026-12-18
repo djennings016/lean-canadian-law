@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "0a6d6959714770105d8e81bd22dcd5f422a14ceacff708e67c5abafc0acc5cb9",
     "interpretation_sha256": "3ee2ef028c711285a2bf01bbce631ca97ffbd1959eb52f470abfd325df6fc82d",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "a2333d427341c1a583812383a01e1017f939f28517425ec5522c0b0007c3a4e2"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 699(6) (CC-699-6). Declared findings for permission before overrides. Test: subpoena&!exception699_7."
   },
-  "envelope_id": "d8b6bb7ac59ffef9beae5818c2f44fa8e7cb050208337651086c3149613f5904"
+  "envelope_id": "3d968f1fd4358c30e6d645b3a68a645feb190365270736c310eb916e0787c51e"
 }

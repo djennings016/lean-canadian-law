@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "849d92b7fb6fe1af5268d4641d8c0cb15109657e54bde9e9a9cdf375888f990f",
     "interpretation_sha256": "099818b71fe51c33b34f79a50133860906fa137b256ebe06c059c1c14bcfb111",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "43229844fe64eb9bba5a394b99d85f9c1d089690627e6dd8602a295fa3c21a30"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241.2(9) (CC-241.2-9). Declared findings for exemption before overrides. Test: participationOrProvision&allegedCompulsionSolelyBySection."
   },
-  "envelope_id": "0da1d4903468ed2943796709ea14dcd364dc95196f6ff12303c0eb08c65679e9"
+  "envelope_id": "bdf389643c43919da51c51471948225ab11fde175caf0d4c9537555b34fba036"
 }

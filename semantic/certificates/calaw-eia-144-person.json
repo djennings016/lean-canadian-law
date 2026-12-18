@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "1535506136bcb8d7d6f9788fb17696889c543040364f768d95eb472845ba1084",
     "interpretation_sha256": "671a0e2dd135663ae945346e0c683f163890fadd027bb1bf27db53e9681d6c5c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e28ee8e4fc76a6b95d1899bfc3ebf0fcde37569e269558bacbaed874f7f929d9"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "The section 144 definition of person on a declared Income Tax Act finding. A reading of a prose record, matched to its statement and kind."
   },
-  "envelope_id": "093b94dff7e0c9b0f1e43ec9423075adf82260b447d8b793cc37dfb4b9acfbbb"
+  "envelope_id": "565fa2ff12f50dfe7acf3d084a703f8b39c957a5868435e319ca5c5c8a42bac7"
 }

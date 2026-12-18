@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "cfbad4ed81f8a5f80881daced81cac8657505e5a226cfc2740385f173aeba7ae",
     "interpretation_sha256": "e1ee14892de1a96efe6a502ef24a332e890fe42f3ad0c6a07f214d4d28fa74d9",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ba7aa9dfd0346ef1719aabd50abf4cfb35083c4a34968386dc48d3bae4f3f828"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 284 (CC-284). Typed condition before overrides. Test: (chargedUnderS281|chargedUnderS282|chargedUnderS283)&accusedEstablishesConsentOfParentGuardianOrLawfulCaregiver."
   },
-  "envelope_id": "9f9d857c8d3abe7a7b9c2c12eef803cb8955e38c15c2acfb8caa4036ab2dd1c7"
+  "envelope_id": "8fb4799550f47ff23249062560d5359db43efb66f8a5d7995fe55c04644e69c2"
 }

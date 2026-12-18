@@ -2,7 +2,7 @@
   "schema": "calaw-semantic-coverage/2",
   "snapshot": "855cdfc65207a6906c414e09a77d7f93267c5356",
   "totals": {
-    "encoded": 9466,
+    "encoded": 9528,
     "verified": 2799,
     "bindings": 2801
   },
@@ -30,7 +30,7 @@
       "verified": 0
     },
     "Criminal Code (C-46)": {
-      "encoded": 3160,
+      "encoded": 3222,
       "verified": 2683
     },
     "Employment Insurance Act (E-5.6)": {
@@ -201,6 +201,12 @@
     },
     {
       "act": "Criminal Code (C-46)",
+      "block": "cc-case-management-judge",
+      "encoded": 25,
+      "verified": 0
+    },
+    {
+      "act": "Criminal Code (C-46)",
       "block": "cc-conditional-sentence-conditions",
       "encoded": 22,
       "verified": 22
@@ -300,6 +306,12 @@
       "block": "cc-homicide-causation",
       "encoded": 19,
       "verified": 19
+    },
+    {
+      "act": "Criminal Code (C-46)",
+      "block": "cc-jury-challenges-replacement",
+      "encoded": 37,
+      "verified": 0
     },
     {
       "act": "Criminal Code (C-46)",

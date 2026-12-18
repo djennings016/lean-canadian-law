@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a52047524f5a10eb2c8e5b124b2d538fa910a4ce6cc0f0df03134ac04f1baf80",
     "interpretation_sha256": "388c2541246822a42308b9ea12693d33f6e2ed326c4b666835f7099bf3f5ad67",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "7fbee511256791c9fcc4594a8bbdfc2d0f06d349c28baf09abfbd2a728b1d29c"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 27.1(1) (CC-27.1-1). Declared findings for permission before overrides. Test: onCoveredAircraft&reasonableBeliefImmediateSeriousInjury&reasonablyNecessaryForce."
   },
-  "envelope_id": "6b95dad087ae9c4ca4eadb139f8d5a6dec3e4e2d7fdc29cddc48dafbccff6369"
+  "envelope_id": "de28e151214ebc34c390cdddc9e15c76a83c242b9645d367644781874bf84643"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "d9fe027777673033a6b43b1dcc864f7bf32224f525bfb8dfc65bdcb78e8e1cc1",
     "interpretation_sha256": "af72578ae494ad29489f10159a6243592cae0174d9e07a1591b8e4955a7d2461",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "b4cfc31a7e4af56e01a8640aa499615e0e5988456c5ac561e9d184f6f3c9fc96"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 227(2) (CC-227-2). Typed condition before overrides. Test: aidsPractitionerProvidingMaidUnderS241_2."
   },
-  "envelope_id": "0c05c6114711b8ec29b402264ab3cfb24374478392a1572b911142064bb6025f"
+  "envelope_id": "8fc6d3e9f61d2c6d64bb7ebd7ced2df2301c419b50fa1e134dfbf6b3b21da72e"
 }

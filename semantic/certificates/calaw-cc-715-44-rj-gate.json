@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "0ab030347f8e7bdd899f70bf8e772c30792af18fb30e7d5f74ab78b505e94621",
     "interpretation_sha256": "b3b7d296d3d3e797fd6f8efe38b04d644775b26ea8dad31749dfd801f66c809a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "df48d4e17c6327089fca093190a4ab3fd64211c29aca2497a51a4debbf4ea246"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 715.44 (CC-715-44-RJ). Declared findings for definition before overrides. Test: offenceHarm&repairIndividualOrRelationship."
   },
-  "envelope_id": "d0ef13286081abcadc846416fefaa2ebb9c770b25d2d7163dffc12a889afa1d0"
+  "envelope_id": "8600c9c3517db49789af9d9dad59957529f005f7c98e5c51f5c4679dabe90901"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7a5e99c7ed8fadb8ba740de204df74ec222cafeb2e5f36895de89af846342934",
     "interpretation_sha256": "19d3624040d470e11d12c863f9eaf04f8ffa766aea3c26528c3fe3c1c34e95ed",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "fb8296afd46dba6c6df91688d4f867c3e5c872e753fa0730f3aa0854ea9fa6f5"
   },
@@ -153,5 +153,5 @@
     "dependencies": [],
     "expected_scope": "Old Age Security Act s. 4(1) (OASP-4-1). Typed condition before overrides. Test: !wasPensionerOn19770701 & (citizenOnDayPrecedingApproval | legallyResidentInCanadaOnDayPrecedingApproval | citizenOnDayPrecedingCeasingResidence | legallyResidentInCanadaOnDayPrecedingCeasingResidence)."
   },
-  "envelope_id": "bc48cbaab85b58abb9a0f6fa4945e8759716ed608171782527d4f33ccb7b8801"
+  "envelope_id": "ab07f5264ce8dc250e1df365872e90a8bafaee7293e282d27d9723000e467b99"
 }

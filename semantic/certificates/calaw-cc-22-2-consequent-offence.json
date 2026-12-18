@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "8b1f39bc40d2e9baad791e77a2c73965c4590277a9b7c75a58e9dac87ee458f1",
     "interpretation_sha256": "0d7430b4afd3cd61eb18868507233cfe3d3e7f3fb3ac4cac97e838d5ff749bb5",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e08238c39204210c418c762d201ca28c171d6e98f540a5bf8c3028f8ccd74b72"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Section 22(2) party attribution for a specific offence committed as a consequence of the counselling, evaluated on the three declared findings."
   },
-  "envelope_id": "2b118e00bc476250829b60c09ce9631360e5c297dfbfb06029118ae1d3da9e7a"
+  "envelope_id": "f72965ca5a23333c9ab6e2242e6e0651e71419f8b376e9cbee9423b9ed99900a"
 }

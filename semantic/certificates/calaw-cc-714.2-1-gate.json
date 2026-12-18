@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "12b5a9e30f1b00d016b58aaa48f82e5572b38dfe6075183b53f13e6534d1f03c",
     "interpretation_sha256": "779266bba716a777871e6d79404a76bce328a97959a0ce6d606da258bc0084a3",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "7916b9675b571cddabe2a686995affeb7b1332a09908b8ba6045137d1fa359a9"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 714.2(1) (CC-714.2-1). Declared findings for duty before overrides. Test: p1&p2&p3."
   },
-  "envelope_id": "eff16b668550e9fb9e397da4995f76f15bbbcbf2f281b240cfb0b72ebaffc249"
+  "envelope_id": "4037664668bb9bcdd4cc60c354b1110cd74372dac6bc1b3d2ecb3a5d4de6b04b"
 }

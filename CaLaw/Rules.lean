@@ -9612,6 +9612,51 @@ def SummaryAdjudicationCond.eval (c : SummaryAdjudicationCase)
   | .costsOnlyDefault =>
       c.fineOrSumAdjudgedPayableByDefendant == some false && c.costsAwardedAgainst.isSome && c.costsPayerDefaulted
 
+/-- A statutory cause of submission or non-resistance under s. 265(3). -/
+inductive AssaultSubmissionReason where
+  | force | threatOrFearOfForce | fraud | exerciseOfAuthority
+  deriving DecidableEq, Repr
+
+/-- Established findings for one accused and complainant under s. 265.
+    Consent is unknown until a legal finding is supplied, including any effect of
+    subsection (3). A submission reason records a causal finding within the
+    statutory scope of force or threatened force. For paragraph (1)(b), ability,
+    purpose and belief all relate to the same attempted or threatened conduct.
+    For paragraph (1)(c), the qualifying conduct and open wearing or carrying
+    must coincide. The conduct finding is assessed under the bilingual provision.
+    The last field records that the evidence would constitute a legally available
+    defence if the jury believed it. -/
+structure AssaultCase where
+  intentionalApplicationOfForce : Bool := false
+  otherPersonConsented : Option Bool := none
+  attemptedOrThreatenedForceByActOrGesture : Bool := false
+  presentAbility : Bool := false
+  causedReasonableBeliefOfPresentAbility : Bool := false
+  openlyWoreOrCarriedWeaponOrImitation : Bool := false
+  accostedImpededOrBegged : Bool := false
+  complainantSubmittedOrDidNotResist : Bool := false
+  submissionReasons : List AssaultSubmissionReason := []
+  accusedAllegesBeliefInConsentToChargedConduct : Bool := false
+  judgeSatisfiedEvidenceSufficient : Bool := false
+  judgeSatisfiedEvidenceWouldSupportDefenceIfBelieved : Bool := false
+  deriving Repr
+
+inductive AssaultCond where
+  | assault | submissionWithoutConsent | juryInstructionForBeliefInConsent
+  deriving DecidableEq, Repr
+
+def AssaultCond.eval (c : AssaultCase) : AssaultCond → Bool
+  | .assault =>
+      (c.intentionalApplicationOfForce && c.otherPersonConsented == some false) ||
+      (c.attemptedOrThreatenedForceByActOrGesture &&
+        (c.presentAbility || c.causedReasonableBeliefOfPresentAbility)) ||
+      (c.openlyWoreOrCarriedWeaponOrImitation && c.accostedImpededOrBegged)
+  | .submissionWithoutConsent =>
+      c.complainantSubmittedOrDidNotResist && !c.submissionReasons.isEmpty
+  | .juryInstructionForBeliefInConsent =>
+      c.accusedAllegesBeliefInConsentToChargedConduct && c.judgeSatisfiedEvidenceSufficient &&
+        c.judgeSatisfiedEvidenceWouldSupportDefenceIfBelieved
+
 /-- One hand-encoded rule. `provision` is the designation of
     the provision encoded (for example `"25(3)"`); `sectionLabel` is
     its section label in the structural layer (for example
@@ -9758,6 +9803,7 @@ structure Rule where
   recordedEvidenceCond : Option RecordedEvidenceCond := none
   remoteAccusedCond : Option RemoteAccusedCond := none
   remoteProceedingCond : Option RemoteProceedingCond := none
+  assaultCond : Option AssaultCond := none
   summaryAdjudicationCond : Option SummaryAdjudicationCond := none
   commissionEvidenceCond : Option CommissionEvidenceCond := none
   ccBhtCond : Option CcBhtCond := none

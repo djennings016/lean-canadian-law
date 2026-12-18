@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "f7a97d5183cacb76c8071cb41e315a02ea4224432d056918b82d2d3c52c16444",
     "interpretation_sha256": "435d2f391f36bd93f890931e9ef100cc59a5536ed26c48ebbd8232e32a7c2630",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2f21fc26bdafe2d5d43ddd9a38b10c041bab304f5d6bd884b5421fae8271f40e"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Section 151(1)'s permission on three declared findings: the information was obtained under the Income Tax Act, it is necessary for administering and enforcing Part VII and section 43, and the recipient is the Commission or a person it authorizes."
   },
-  "envelope_id": "c9705e0ce66b8f3815138219361d372242022fd44517fc0f1d6395d2b2503b30"
+  "envelope_id": "56feddf0e3ef1ed7ee4ca6b0bfeb609b5ad47a0ed95371f6c8b92924c737279c"
 }

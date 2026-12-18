@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a8b124fe6a39a9ac10390a09190f8aec7627055e5baec0495db1f40068e5e2e9",
     "interpretation_sha256": "63e960ea98191fe68c36f4d8a21e5d3093c620deb8d9f902144d616a6e3bb785",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "5a9e48313c58ed24bd3a23b54a2de81631a5c97c87d3225379f5bbbc46449e40"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 737(5) (CC-737-5). Declared findings for duty before overrides. Test: victimSurcharge&victimAssistancePurpose."
   },
-  "envelope_id": "f5fc342d2c8dd2743724bebd225e049cc9bf309f3502ab1ab48426bc671947cb"
+  "envelope_id": "7e5ed26d815ccd9fcaa7075b8e1380ef01421c154f5f59229fbc507381c4300a"
 }

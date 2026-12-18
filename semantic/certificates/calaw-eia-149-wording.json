@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "841c5ac3a994584b9abe15f7c479faedb4ce6343b5acebea602d492cd405a030",
     "interpretation_sha256": "73f953daf178225e76b7d9eb1490ebaa1d0805a07db5b01d692de22cb62410b4",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "99959fa112c52637b7d44a7b710d0dc98b192c36f06ce3ca68574730cad4302f"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "The five read-as substitutions in section 149(a) to (e), read through the record's deeming edges. Not which Income Tax Act provisions apply, and not the other modifications the circumstances require."
   },
-  "envelope_id": "1ab36e02b7800cb62302482be153180e849ce4eb4f2609c2593a54c87bb2e84e"
+  "envelope_id": "2db983779cece46f18c767bb4d63140061428ec604a207f8a1ba11286a201e93"
 }

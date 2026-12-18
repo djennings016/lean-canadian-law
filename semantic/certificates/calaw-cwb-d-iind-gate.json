@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6fababcd7e50a1e1280ddd6bdb5ce1493d07b8f41a128fcdbf13027b9f27c250",
     "interpretation_sha256": "1af3171f697e5db4f4ed1479bd1b1ab168e35ee5311bef29def33dad1c6664f1",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "9af53c375c621c4a4a3b22762e88f497ef389de458bc0936be18df5aa7c64331"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Income Tax Act s. 122.7(1) (CWB-D-IIND). Student weeks are cumulative on the English reading. Continuity under the French wording remains unresolved. Test: listed149Status | (fullTimeOver13Weeks & !eligibleDependant) | confinedAtLeast90Days."
   },
-  "envelope_id": "ce0696baa516d9089cb5a1b5daa6c0be71d952073a1a2978c6b3eada5d307cd9"
+  "envelope_id": "4c180a3cb021d84ff0b96eb87e50f2bf06d966dffab931f6bf10f2ff66d1bf4b"
 }

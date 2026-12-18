@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e3339c7d4c712f70a5b7e4d32356d7cb1c5fa659796696ce8a437f705139ae50",
     "interpretation_sha256": "187ad4fab5ffa2f2cad678174b574256568dfe1c25fcdaf61d92acae81601910",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2705542f050f44127a83c483fde2e7760eb6501c267151f50cfd012976044bc7"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 2.3(3) (CC-2.3-3). Typed condition before overrides. Test: subjectToDppAct."
   },
-  "envelope_id": "b70767d52fd8d6261bfbf13bd35f30441806611044d2123c0a17fe7beebaa162"
+  "envelope_id": "9dd1f4432124e2f899e473ec3348504e694eb4a5336a657dc673573c096666dd"
 }

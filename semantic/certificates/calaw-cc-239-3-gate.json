@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a778404aa6fb75b3374df24109e696fb047c86b4622c3da1250f6bae0cb9712a",
     "interpretation_sha256": "e38b84984290d91ed61ff31aaf0397f9c878d79966d48c73c6722d2fa32d742c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "c81f8fb3820c62b20ce624508d84120fd97852e15d051012696b0854d342cc3a"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 239(3) (CC-239-3). Declared findings for definition before overrides. Test: repeatAttemptInquiry&convictionSequenceMet."
   },
-  "envelope_id": "d3480022a9fdc0dcf0c15f3d4e51f6370e15648ede1adea390c1f4e4b326875a"
+  "envelope_id": "7a53ff4e7fd3e424eed718d47a13df166ec19e15ad89f387bf2978707d95d6db"
 }

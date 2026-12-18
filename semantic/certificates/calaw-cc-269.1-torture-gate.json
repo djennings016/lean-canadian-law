@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "43324b1091f9b13ec72f5b7cac0ebd9d4e328ddbe40f990149d6849e1aeff098",
     "interpretation_sha256": "2c02d958884ed43d6a0cb5a905f1466e9d337b2a6c130eaa18a70de91af2cb10",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e34af59067332b2103da6d673ac6b9ac8b97d860c90627af7acd67dd91013b35"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 269.1(2) (CC-269.1-TORTURE). Declared findings for definition before overrides. Test: p1."
   },
-  "envelope_id": "df086233c01964486347f0d62e06b5617b86a721ea44bf57b4b1b0f9501340fc"
+  "envelope_id": "6dd031ebe8a284b6af3eadd76c8aa1a1db27da5f101bc424306276cb12a24737"
 }

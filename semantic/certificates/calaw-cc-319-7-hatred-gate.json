@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "0e6508cb804e1025051854cad8d391631b472f7752f421bc5d410afce3cfc1f2",
     "interpretation_sha256": "d4766f96e68f2e44bd4e8987374073641fd91aca6c93fa06ccc76fcd22934db5",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e103243fae7a0d64c1acb63ab784e3967cbf02527b7080cbc34a8c437a65e3d2"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 319(7) (CC-319-7-HATRED). Declared findings for definition before overrides. Test: intenseExtreme&vilificationAndDetestation."
   },
-  "envelope_id": "a0d3b174578aeb94fac87526054482772f49f6ddb5a36eac091ab5ed61173b3b"
+  "envelope_id": "de6381785871d59a27777dcfe5d0ef2b5f9e90b33a975a41c3acd15a1dea6ca0"
 }

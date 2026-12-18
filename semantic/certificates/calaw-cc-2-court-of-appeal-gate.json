@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7dad85b9a650f53720111c7470b212107034177ad68a26fa78ba07d6f103323a",
     "interpretation_sha256": "222e31001f574c771d1c816848e955ea85ce30256e4df0e3ad861d5f459b5fb3",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "8396bb873a52f5b3eec7ba43bdf722b6312cb4d2fcf0aacfcfc8fda2b2284168"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 2 (CC-2-COURT-OF-APPEAL). Declared findings for definition before overrides. Test: provincialJurisdiction&provincialAppealCourt."
   },
-  "envelope_id": "15c6ebae042f4b0a25d81920df427a2511330f1e67087dc3b85eb08e5d0f8782"
+  "envelope_id": "0a76fd94b1ce5deaf80f2ece706fd4fe7b1a6f0deb439ab48bd19e4fadeb772f"
 }

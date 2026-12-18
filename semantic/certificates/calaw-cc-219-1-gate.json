@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "411b0b78476bc321ad1b7b43b2e8b0c5db02c70e87e6d16a0645ab88e7659e13",
     "interpretation_sha256": "253b3dcf5083d0915bd8c551c0ee62841ac8880fbd76079f15a62247201d8fb5",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "d8c3ef1cc0270da664576ce530e41c83cf2fe368257e75d3f0682d2c04a682c7"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 219(1) (CC-219-1). Typed condition before overrides. Test: actsOrOmitsLegalDuty&showsWantonOrRecklessDisregardForLifeOrSafety."
   },
-  "envelope_id": "59cb4adbda7b30e6784fff2f115c42d0cac1687b4ac6a9cfa88a6ffcc8c2fb76"
+  "envelope_id": "3897173e09d7bec718f7c005bce38276a25798ac0e819c171c9bdccf8d9eaf84"
 }

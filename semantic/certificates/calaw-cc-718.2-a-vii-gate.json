@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a62451615b2f4e620e9e1972a51b394df574ff72061d7b8b87d3e83cb9ab8ee5",
     "interpretation_sha256": "400b0c2f19f886cfc152e27f7e24ccb101307aa6b8c1d1c31082c2119d02f769",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "b28335f3168eb9cf777d210fcb22ab95ae65b364d906dc12d5583c95259905e0"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 718.2(a)(vii) (CC-718.2-A-VII). Declared findings for definition before overrides. Test: evidenceOfImpedimentToHealthServices."
   },
-  "envelope_id": "dbb2db3d8938412cc1ac1293d6776e12be1c9f996377fa90122e092e6da3ef1d"
+  "envelope_id": "1771f9dc3860e8c85999647072d6ea25738c0bc4171df91cd8c0a0b0442dd32f"
 }

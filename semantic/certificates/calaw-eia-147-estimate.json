@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "981328eeee1db47790af560b28fcfe4c953df3f35346afcd21f6e45f90cd722f",
     "interpretation_sha256": "9769126dd604c4e363425c9a2792a486c1303437820abe48aa0e357e57b32260",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "7e5913a4406baa218c84964d3aef79adad44e79d137af262ef4790f6a1df5e1c"
   },
@@ -161,5 +161,5 @@
     "dependencies": [],
     "expected_scope": "Section 147's duty to estimate applies exactly to a person whom one of the three paragraphs of section 146 requires to file. Not how the estimate is made."
   },
-  "envelope_id": "7f702122ec27812e549c8e98f0a2052feb7cbd2ef4a9c5dd93d9501f891a366d"
+  "envelope_id": "35bf5707003042cbb21ef5a5793a8d9be58c2d079fd8753fd99c5e83613a09ba"
 }

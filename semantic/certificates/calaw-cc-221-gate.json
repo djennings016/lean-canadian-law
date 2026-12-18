@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "158ac82c8c37d09acb06f10782d6010c1c219e5423a65e7ca3df86cabcdb1136",
     "interpretation_sha256": "040181eeea4b308302f9854560256ef4ac735411a59be6f6d2e365a8e5d48278",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "935ab2039308bca4ece3183bbed9eeaba92579ee10470e1c16c74bddea55b57a"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 221 (CC-221). Typed condition before overrides. Test: causesBodilyHarmByCriminalNegligence."
   },
-  "envelope_id": "9c813093e74c69d69f9bc82046687c04bf3eee2761bd3dd09736b6aa74959e9a"
+  "envelope_id": "d832ad6cfe13a7fc1f5ffebd434127f48e92c01f2f0f34bcaf48fd59b7bda2d5"
 }

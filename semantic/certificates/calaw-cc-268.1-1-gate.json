@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "4e1086de61d760d169633066200274198503826b5953b1da5d8ea6153abe9618",
     "interpretation_sha256": "7d5ed1cebdbcbafbaaa5dce64465a7e3b9ee6afdd9b8ed81d69decfb443e4543",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "0decaba758a41dfa98516bffdddd349365f50bc127b299757e9f26557bab6986"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 268.1(1) (CC-268.1-1). Declared findings for definition before overrides. Test: sterilisationProcedure&section268Inquiry."
   },
-  "envelope_id": "9b8fa061448b3654f5666ff6295b4b449cf0723ac505476faab62ec3974d3977"
+  "envelope_id": "453bc5b7b87155eb22a20077d2ef96dee28a6cac9e100c95e05c8764436ba926"
 }

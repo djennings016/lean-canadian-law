@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e24d74e11c9849e806d261bf45f196cd60c88ccbdbfe3de8800387adf98125aa",
     "interpretation_sha256": "58b31a44c0abe38112575cebb5b3e1086879a7ef1947970bcb6c9772870fc802",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "9dfc4657af97e7d407fe12f2a454ef5c761b8a59c2d38bc138a2c9f88fca96fd"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 748.1(2) (CC-748.1-2-PRIVATE-COSTS). Declared findings for prohibition before overrides. Test: p1&p2."
   },
-  "envelope_id": "f08c49cece5fb31a30cf354eb663bebad84097b991ea489b43f63338149c7b52"
+  "envelope_id": "4deaa6847dd9ba8e976b829e0f2573aae2e4a9e8abf795581c509b4b95182831"
 }

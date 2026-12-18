@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "d1c4b72ae9800586549766290198e2be51313b83a559fbb7ed042f8b8e9da477",
     "interpretation_sha256": "43648748ae6ae883fca9cd6f5c6ca4c3751e6883462eed555e67eccbea0507b3",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "f86a7c06062e6c274f694c9e8a81a81f290c83e5639958138ff2e0dd2f21c338"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Section 150 on declared findings: an amount payable by a claimant under Part VII or the applied Income Tax Act provisions is a debt due to Her Majesty, recoverable in the Federal Court, another competent court or a manner the Income Tax Act provides. A reading of a prose record, matched to its statement and kind."
   },
-  "envelope_id": "d3e58b1c8fe5be1622a06e147dbdd0debb7779457269bc2561e98ee50204585c"
+  "envelope_id": "78f369d31f340f3b6f915333439831a607cbef161316079ee7911c5f2114d5ca"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "c7324f923628301f2a8b9be57474efe857a1bb5868ba0b50c656eda6afb701da",
     "interpretation_sha256": "34bd32066fc849791d606e1cebc5ef73c1972849cc0ea52a3dddfec7fe17dc98",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "49d2cd22cf96747783c89f8deac8ff020eb68581b845eb5db95fc0b67c6897c5"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 32(3) (CC-32-3). Declared findings for permission before overrides. Test: peaceOfficerRiotOrder&goodFaith&!manifestlyUnlawful."
   },
-  "envelope_id": "e6632ad41b900df416c4fd038b48a646456f7a40e3899dcdaf83aa3752991e04"
+  "envelope_id": "4031d5fab2fb508f78638ac018ec6517dc3818f56c9f05698f2c7feadc21e45f"
 }

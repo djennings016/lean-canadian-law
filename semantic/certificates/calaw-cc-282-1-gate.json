@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "5997c7a8a06cb301cf6261089a05c92a3df82f8b9604b1cc9a9bf9f9320939f5",
     "interpretation_sha256": "583c423b15998f38da2337e89151c5fbd73af81527acd3941b6ce4d3f87c1087",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "b2deb49b905175d73223161be5ccff5c8c819566b46143d00fcb4b9bf495c0d6"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 282(1) (CC-282-1). Typed condition before overrides. Test: offenderIsParentGuardianOrLawfulCaregiverS281To283&victimAgeUnder_14&takesEnticesConcealsDetainsReceivesOrHarboursChild&contravenesCanadianCustodyOrParentingOrder&intentToDepriveParentGuardianOrCaregiverOfPossession."
   },
-  "envelope_id": "20c258fcb5d6e8898a0dbbd16bd8da967b4263cc07877aea355d255dc42513c2"
+  "envelope_id": "4b7386609aa1e1c53f4e4da424d914e9ce87c9216751010ce7131e491bd63f67"
 }

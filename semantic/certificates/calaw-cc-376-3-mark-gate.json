@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "b6de4ac741096ac6f47d6a8470f14b59b8a720fbf92ee682876a08b76e72275f",
     "interpretation_sha256": "96d84b20c604ba71e96acf7a54ec1d9573dd3483ba63b3b73d89f78c87aecdc8",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "9e4ad71cd1cc193ece2f735855849ece256e7338f232a8c7ec7c03556c0c968e"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 376(3) (CC-376-3-MARK). Declared findings for definition before overrides. Test: listedMark&governmentUse."
   },
-  "envelope_id": "d1fbe81cfec29ac68982fba1b3284f83fd1384e8c131075afa1acdf995074205"
+  "envelope_id": "6d0d50ca7c7deaf437a2b91c0fefc856eebc1be122adf359c4137e5dc2ca16ee"
 }

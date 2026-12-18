@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "dddb8945fc66f499e7fd5ad7dbf1af286f4d9ae210c1175a15088abee6a10671",
     "interpretation_sha256": "703e4f134c9c869aa9b670c863da23500438141644a629681494160912b84364",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "132bf132ef51451d94b543b70f5eb5ba544cbf6d17fd93e10fbee267fd0039f4"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 339(6) (CC-339-6-LE). Declared findings for definition before overrides. Test: (boomChain|chain|line|shackle)."
   },
-  "envelope_id": "70775b90fee3bbad8cf8521930f05a1cd7af7cbb6783fe0cd5543d2d7d9ed6d6"
+  "envelope_id": "f69b24efaacca08b4d10e0dfa7ccc37d2b0a7c9077b6623728eb2d5954337438"
 }

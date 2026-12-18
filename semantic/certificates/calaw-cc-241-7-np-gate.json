@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "970ca3536339e9d7a2a1c6e0d521948dececf3ce24572fbbf64abc360706223e",
     "interpretation_sha256": "0c4bc3dcb58164de6ccb35240bdcbd4117a65dbc8fe6b9a9daea66bfeefd795c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "8268db73a03ddbb1257fcee54f48593e076fca79b852f79e0ae3fecbb9ec3152"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241(7) (CC-241-7-NP). Declared findings for definition before overrides. Test: section241&nursePractitionerWithin241_1."
   },
-  "envelope_id": "478bd6283a70b1e67b87516b891bbe66fa8b2973324150a87bb602d8037477e3"
+  "envelope_id": "d21d0d1020b8a576e39cfef6f1fb52bedd5c0798b5b4ab00ddb572fada1dad1f"
 }

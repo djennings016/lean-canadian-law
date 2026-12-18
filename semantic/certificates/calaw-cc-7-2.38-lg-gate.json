@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "b0ff1cfffaabb6cbe71e0a9e6dd5dadc24d854559ad58abd9e4a07b9eba8a8f2",
     "interpretation_sha256": "81727cadba82447344da33bbd6a68ccf90ab959d1756219f4cd62e2664aa242c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "9a49294e669379907f85d66a252fcbcf597ed693c047bad32f01f271b60887ae"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 7(2.38) (CC-7-2.38-LG). Declared-finding interpretation of the definition before overrides. Test: civilMultiUseGateway & lunarOrbit & qualifyingFlightAndGroundElements."
   },
-  "envelope_id": "589fa2545bf2c6330f6256cae29c9ccfdc1e52d72589c0d1d1a96bfa4be6e959"
+  "envelope_id": "b12e55938affd8a4950cd277f2ac9d6c57edd837afbab46fe0c2b08507336a48"
 }

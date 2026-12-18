@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "d8d23f4076fb74c36f8d831e5ed28ed0c59fac6eb0aa0f3a6d700af65416a371",
     "interpretation_sha256": "26ed394ba8e450f6b51b218500ff85ea61349917d94302b9437a3298acf80550",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "d413e122a38ad180ba0e427665bf92736921f1fecb4a50d004005e23ee78ec54"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 23.1 (CC-23.1-FGC). Declared-finding interpretation of the definition before overrides. Test: coveredPartyConduct & (principalConvictable | !principalConvictable)."
   },
-  "envelope_id": "f741c2bc7657f4520973c177fb8e733d8308a6e54e76a00a8720ba2b6fc4dc79"
+  "envelope_id": "93746caf66fd1e1b4f4025a140f4a4681e01bcaaceaf75a339d408643b2e771a"
 }

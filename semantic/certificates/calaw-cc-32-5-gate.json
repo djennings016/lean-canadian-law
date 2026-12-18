@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "87c3ed041b1b9a5a3e54eccf35e13a6597030b02300333aea1a5972d8c6854c7",
     "interpretation_sha256": "e8904fb941439516543e2b0e5f47c20e34ca0993bf8cccbc70c8fe9aebf2745f",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "a6368d45650c415c807b91834cb48ee07e607b2cc5c35d1e91967f7663439098"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 32(5) (CC-32-5). Declared findings for definition before overrides. Test: riotOrder&manifestIllegalityQuestion."
   },
-  "envelope_id": "e7c4891f900fd30c1032f36e18956d1f0f87885c8898b9271d6b57eee57481f6"
+  "envelope_id": "f6a224598e5bcf29e2d3e6bc8583d6b7073e8c1b468f9bfc66aa9950626edcc6"
 }

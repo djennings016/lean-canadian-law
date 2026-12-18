@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "fc434fd3428a8e3a038121782fbaea7014b2867758a7efde2021cef2788dd9ae",
     "interpretation_sha256": "d27e7ef8092680f0ced494794fecf002df52d4cfc050b041b532ebff14f6ffb4",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "aac11d9933fbed0bd2f1bda4a14674fd234bc9dc3dae027c2988da7cc91a0088"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 225 (CC-225). Dangerous injury causing death, restricted to the good-faith treatment setting in section 225. Test: causesDangerousBodilyInjury & deathResultsFromBodilyInjury."
   },
-  "envelope_id": "8ac74c72afa55d2c85fc32f89e97d7069f7818c993470dac42e0a97017862296"
+  "envelope_id": "a00da0a5b1ba5a5caec6d2a8c595d547634db1971233fecba6817131ccbf6161"
 }

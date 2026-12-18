@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "76cbc2d56eb1ecbd790f14745a75425a4ac2648359cba9ec358484b98f6be823",
     "interpretation_sha256": "a2ef22a9b226015cde9f000da7521247e5a8dc714bdb92cc19e319c3620b67c1",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "be2ceb4769f681204e88f46aa8b21329020720c671b73c30f45e7d42526fad7f"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 785 (CC-785-CLERK-OF-APPEAL-COURT). Declared findings for definition before overrides. Test: partXXVII&localClerkOfAppealCourt."
   },
-  "envelope_id": "afc28c63e1c0fe8079d0a233a4fb3669db53c2bc5e1e14dfced82d31378cb733"
+  "envelope_id": "52343b386ff8d2f677ae6af9d4952600c6a79bfcbe314be88f64691ae044fa4e"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a62451615b2f4e620e9e1972a51b394df574ff72061d7b8b87d3e83cb9ab8ee5",
     "interpretation_sha256": "a5fc80f78dd9ac62149110a5a4c2495175aa6fd010f8236ebc899a46fc667a0a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "784a008038d5dd93b6c9cba04961e727399c40106f5688be10f8c619917a69a8"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 718.2(a)(ii) (CC-718.2-A-II). Declared findings for definition before overrides. Test: evidenceOfAbuse&(intimatePartner|victimFamily|offenderFamily)."
   },
-  "envelope_id": "866df555d9a66a218884e015a3303fe316487bda8204a5c8102b2d4950996a26"
+  "envelope_id": "f637cd277d7d72cd755f919c07230ab007122ed6d42a30910104d77c702a7732"
 }

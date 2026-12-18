@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "f746861b124a7a1e165c51350fa76b6e27da701e550b487372d44404cd5d6a5c",
     "interpretation_sha256": "4fa0f6f827552d8345e935de2686e2f71e7610e50c6d9c87c650afcb698d57ef",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "fb55dee827f6c9eeb741024c2968b8df6340bef596058cfaa38737c38b8bb477"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 445.01(4) (CC-445.01-4-LAW-ENFORCEMENT-ANIMAL). Declared findings for definition before overrides. Test: p1."
   },
-  "envelope_id": "acb924169b63a55e7b8986ff13c799daf1f7a5fa989c6d87efb3508e6066f2ef"
+  "envelope_id": "5014dba0f7e41c4dea399425a5c25d5e31f43721dc18feccb871e70f50e6b4fe"
 }

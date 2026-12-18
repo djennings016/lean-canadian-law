@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a85d91038cc70b5b771e1b232b840c703af91979fba4e98afb1120885cb9d9b8",
     "interpretation_sha256": "a046725a3eb6ee32e23e270ecb73f8d8a3f4ef3ff021f1e2b29e527eea179723",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "5df641e368e1b9e5e860944df310182105eda70a95d19441a7b89919d5f5a145"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 263(2) (CC-263-2). Typed condition before overrides. Test: leavesExcavationOnLand&ownsOrHasChargeOrSupervisionOfLand."
   },
-  "envelope_id": "358d0e6a320a18788ba2c8d3a41651a2fa5b75dbb44393ec7cbef12d431c6eb6"
+  "envelope_id": "8fbe99b2a0b3607cf38608ec86b7fa55d3fd5db2d47df02403b4dbbb466886ad"
 }

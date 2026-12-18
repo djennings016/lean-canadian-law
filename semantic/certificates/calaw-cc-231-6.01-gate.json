@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7bb008d61b5e1fc1fe750d14cab347c593227f4567970abbe2fa21e40089d86b",
     "interpretation_sha256": "6e9b2da9616bbed3f3d869c526b84423a3913a3c6c80b45ac00898de9326ed96",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e0f9cc3c716b1117a082ea71a7f552cb3a1552044c416aff9a9894caa30b44b0"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 231(6.01) (CC-231-6.01). Typed condition before overrides. Test: isMurder&whileCommittingOrAttemptingFederalIndictableOffence&offenceActOrOmissionConstitutesTerroristActivity."
   },
-  "envelope_id": "1ce5ebc5c328320f33d0540ecca58f1748d1bfb811dbad5e8a956378b7f90b8c"
+  "envelope_id": "4528abeffba7588f871af6cc051c65de7d04b865faddbe84b49c4bb9dad35f3c"
 }

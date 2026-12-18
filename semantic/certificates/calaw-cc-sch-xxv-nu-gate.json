@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "093e3632dcd63ef97d90a32374588b0494185204c90770a44cb590c241aa4d98",
     "interpretation_sha256": "ba1298a6c013306265b4a900221cada2fd69a3486efde1a85c80aa7f426a9336",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "53e205c8299cbc7478851ab6c1cc3ba82fde06f812744f98153c80bf50bc4a9e"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code Sch. [to Part XXV] (CC-SCH-XXV-NU). Declared findings for applicationGate before overrides. Test: p1."
   },
-  "envelope_id": "b16ff064fd74ecf771ca41e450824797fdc214daddd601fc72632ddd787d3692"
+  "envelope_id": "3f3fc98521a258bf1c1d5682f290c44062ae814f54a2b27e5fc3f363af9a2480"
 }

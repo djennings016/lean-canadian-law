@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6fababcd7e50a1e1280ddd6bdb5ce1493d07b8f41a128fcdbf13027b9f27c250",
     "interpretation_sha256": "af559f82380422069c5dbb30d29c358ee2196d5bb6f188a53d7d04167fb5bd37",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e1ac5fc90af2c83c7ae2a4532e9df061083ddec98be3bccf294b2f61b9497b4e"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Income Tax Act s. 122.7(1) (CWB-D-WI). Component membership for one amount only. Totals and monetary arithmetic are outside scope. Test: employmentWithoutSection8 | listed56Amount | (businessIncome & !specifiedMember)."
   },
-  "envelope_id": "dc2528fa236b8caf88d101543228a98e0e71e7719c258f7b973db3ab7cfc9f7e"
+  "envelope_id": "e779b440808081c636e48f528c9eee49755a65dfa4606f5a50a70d828f01e6ee"
 }

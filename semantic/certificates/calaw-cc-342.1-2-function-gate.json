@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "57d1084e192af6c8bda99cf0ea91d9de62413d2e9590e32a814137758f24dc5f",
     "interpretation_sha256": "99d1623dd6e8e4309ecdda5f0bd55a6515ebf5be064139b79c641885cb04a717",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "9ffa0a0affd252b00dbf933cc0cdbbae38a2917a9941d115305c8007cf41c90a"
   },
@@ -156,5 +156,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 342.1(2) (CC-342.1-2-FUNCTION). Declared findings for definition before overrides. Test: (logic|control|arithmetic|deletion|storage|retrieval|communication|telecommunication)."
   },
-  "envelope_id": "afe04ae6021f2b93fff92a3d7ed4c4375a1e7e87336dd6bf0df4c54ea9e93919"
+  "envelope_id": "8ffbbe1383f1723d56cc21879fd21e501b40d6d340a59120ad1326c8e2bc867b"
 }

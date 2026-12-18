@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "0ca07e7ec778082e644c4807f75b47ca4603baefe8ac9f6dd71211ac19ed5972",
     "interpretation_sha256": "98e21a727f0b6218182e68a0d0c247fef78bd1dd51195929c0ffbe1fb20047a4",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ff847a16c936b234d808f956bd5c96b41bcff4deaa3a7a97e9ed0ecc85960506"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241.2(3.5) (CC-241.2-3.5). Typed condition before overrides. Test: lostCapacityAfterSelfAdministeringS241_2Substance&enteredWrittenArrangementForPresenceAndSecondSubstance&selfAdministeredFirstSubstanceAndDidNotDieWithinPeriod&secondSubstanceAdministeredPerArrangementTerms."
   },
-  "envelope_id": "20c9637584eadff7997e413a434068c38d1506d37f8da8be8e65281dfd9f4611"
+  "envelope_id": "b1fc7d1aeb4b0fbab6f298692612c65a0252765d53cb0c0846d6a495f013a6d1"
 }

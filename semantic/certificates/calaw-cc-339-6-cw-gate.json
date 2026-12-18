@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "dddb8945fc66f499e7fd5ad7dbf1af286f4d9ae210c1175a15088abee6a10671",
     "interpretation_sha256": "19474902c618b4716cde1b8e16632b981f8e139350d9cd52b50e9ae45202118e",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "4f1dda0804cda0cfbdbedb7e6a4dcd8600e975ef755494819e8fd3515fd62538"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 339(6) (CC-339-6-CW). Declared findings for definition before overrides. Test: (queenCharlotteSound|straitOfGeorgia|specifiedCanadianWaters)."
   },
-  "envelope_id": "ea4127ff062b43b91d47ba6de82ca7b91cdf0e5e14026122a032bfccecd6ffd3"
+  "envelope_id": "765e22b7c69c9117f490ae5677e32702f7afbe4954f430f2fda0b8e861b71b73"
 }

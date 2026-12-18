@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "496f165afd624db7edac01047ec677c3fcd253df49fcba3f4da9eb3a42d2a2b8",
     "interpretation_sha256": "78d3bfbd12d38e3371f0ef106780e1624e49fc99e91042b9c7734795859b962a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "d57978d2f790888f6654065d5aa021432ad8e4c4ae92b467a18de5b58df5eda3"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 744 (CC-744-CONVEY). Declared findings for duty before overrides. Test: p1."
   },
-  "envelope_id": "f57252a7c56b5b903c089b390cfda6d35e3796478a70d24ff636a6991511de59"
+  "envelope_id": "0d618eaa2b820958f4dc4fa94d64e2de5aa00699006de853139d03ed5c12de95"
 }

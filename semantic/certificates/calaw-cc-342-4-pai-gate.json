@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e56f8472a7804a91b3edf6ec98b793fb3485e2ecd8cb50a9b3561443c11715b8",
     "interpretation_sha256": "c5d95e5360bcecb5ac9e37f47a6f2affddda046fa8b0c0ab1ee5f60d5caa6ded",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "d26489c9f47fcca62d566c1106503b668312fd6a0a43a5916747fd075d4f9827"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 342(4) (CC-342-4-PAI). Declared findings for definition before overrides. Test: (pin|otherAuthenticationPasswordOrInformation)."
   },
-  "envelope_id": "d67594d1a01a1ef5f0e74a47b8a03fa2ed0df55083f3f6759a73e49bece6e745"
+  "envelope_id": "d9fac3d185a0989b9f7b589d9fb56befd7ffc2d68a7b892844afcdc9653b14f1"
 }

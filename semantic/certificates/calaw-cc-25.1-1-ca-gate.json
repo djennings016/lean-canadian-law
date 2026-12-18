@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e7ca967fed363a4f79d69be70109e7c3a1ec1dfeb00348ea9f0df2a1c897a523",
     "interpretation_sha256": "5100a925dff173731a587897b7a2c7ff40f8fe6fb77506346b477774be5558b8",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "b87b57e98b9b0aacc93c4fd5c09c584e0fc74a727e4d1569b56be24c43e5dbe0"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 25.1(1) (CC-25.1-1-CA). Declared findings for definition before overrides. Test: (rcmpAndSafetyMinister|provincialPoliceAndPolicingMinister|otherOfficerAndEnforcementMinister)&ministerPersonally."
   },
-  "envelope_id": "4d7ab65bfa4c10724acf33306321fe5be9296414a9f7782ce8e29747b536a5bc"
+  "envelope_id": "fcaa6622bee7124514ad85c7e7f57b24d0029fc830e3c5f34f742cd19a7ab464"
 }

@@ -85,7 +85,7 @@
   "freshness_inputs": {
     "source_sha256": "be701ce6f93eaf44acd48386a0e62c48ca452b1d09b58a91b07c5632381a5441",
     "interpretation_sha256": "066447ed2f620232e035ab8ceef14ea7b893486e84b40ccdc2d3d2a98f5d1d08",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "5f1e8f23c1ae934e6dcca2a24b3386de38e574b88a4aa263c11231e402440f97"
   },
@@ -160,5 +160,5 @@
     "dependencies": [],
     "expected_scope": "Any of the three statutory findings disqualifies the individual for the specified month, including confinement of at least 90 days in the taxation year if it started by the first day of the specified month."
   },
-  "envelope_id": "01d9eaba822ed73fa58190da4021ec3359e8abb8a18e102094513070f536e1f0"
+  "envelope_id": "e76126373b3ad32e34b6bd77be90124dc98f4622befd21da0fba059c8a686ec6"
 }

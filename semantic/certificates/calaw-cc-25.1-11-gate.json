@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a3ba3c76c0f85d8ee69c9a81e35d10497af4ab0992c6a18904d6cff703f1905c",
     "interpretation_sha256": "a565b1d65e5e4535a840dfc0b3a55330718e2d58b304bdd691d4da2d9e1956ca",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "3cdaecaead93f9a8022d2f86e480d550f49ee0ba080cb7f926b2b42afc6766fb"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 25.1(11) (CC-25.1-11). Declared findings for prohibition before overrides. Test: (intentionalOrNegligentDeathOrHarm|wilfulJusticeObstruction|sexualIntegrityViolation)."
   },
-  "envelope_id": "343b35cf1d41eda2d0d16d020001efb493525184cd383f619bb4e5fd1773927d"
+  "envelope_id": "24bce115c5b36ddf9f76d4feb4bd364744277ec3d9bc77732b81b993e095d108"
 }

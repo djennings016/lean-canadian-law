@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "1535506136bcb8d7d6f9788fb17696889c543040364f768d95eb472845ba1084",
     "interpretation_sha256": "9a3504cdb61ce1243df6991d6caa1ab659874e9e0ee08ce2a6ab1560d23488da",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ecc70973ca643452f2363b784b158b032e40a37cb33ab2425d4675ff8a7ea935"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "The section 144 definition of taxation year on a declared Income Tax Act finding. A reading of a prose record, matched to its statement and kind."
   },
-  "envelope_id": "a34eab7e88130f521600e3c75ae586a35ff8b4c8f851818e5d1d1d44baa351e2"
+  "envelope_id": "04fc64ac875ec2b5c0eb8dbcade766824af8e1d6dc30e8e9a5386d278dd0f35b"
 }

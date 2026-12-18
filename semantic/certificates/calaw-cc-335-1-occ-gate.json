@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "83e7f9f80eeccf57a70a6f8961a21628c761e19e064711536c6f32282bf6fecd",
     "interpretation_sha256": "9c98b2fcab568b8b4d0afea108e16b85096ba11c45215ef84352a1ee9f294e3c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "323fdf3107002c14cba8792c49bf2fa8f58c42ad669cd6810ac0de4d1d0fbc41"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 335(1) (CC-335-1-OCC). Declared findings for prohibition before overrides. Test: p1&p2."
   },
-  "envelope_id": "fa17fe42edfda42e5b42775e53169447e66e0e4d9ac134bd73a360fbb539e42c"
+  "envelope_id": "13c78e75c4df18c4c197d79321433dc8f26d7a7a1a168a672ed39fba439aab90"
 }

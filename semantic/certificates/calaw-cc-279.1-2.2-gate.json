@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e847feda33fa3a7b4cf6524aa26eaeb91ec74efd53f91fc94cc8f5e98a899835",
     "interpretation_sha256": "e2c03f85508f6d37d086c3a2b97e195f36a1da3514102724155044149d24fef9",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "d97b0fb95d6490cd2e61ffce14735f43ad113f51dad7d163968a07f674acd3c0"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 279.1(2.2) (CC-279.1-2.2). Declared findings for definition before overrides. Test: hostageRepeatInquiry&convictionSequenceMet."
   },
-  "envelope_id": "abff63082128baafb54787717b3978987b98bd1b76c9374aa4c872e1cc09a459"
+  "envelope_id": "a05e599320a71a19ebe70d2c303fc4071dd9fa583b3db28bcd1dbd9ad7b9c109"
 }

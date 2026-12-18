@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "66b6af4dc376486df1862cbb18ddd07d7f88abff67792a06dfcbf2c5edc6483f",
     "interpretation_sha256": "dde59bb053ee8042a5a6b24cace175e5eb8e050091d4797d51a242201f4cdc74",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "bb2d77fe74f354eebf7ee6c519d94ab23ed73a35b7a4075af6e0145a530e6163"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 223(2) (CC-223-2). Typed condition before overrides. Test: causesPreOrDuringBirthInjuryToChild & childDiesAfterBecomingHumanBeingFromInjury."
   },
-  "envelope_id": "03397e3c772795ce4a6883706cccabcfdbd611b62ecf3638e0bcc18abe29cc9a"
+  "envelope_id": "3d9bbc5e0fe800a4c646293dcf703d8f916cb2c1fb17e6877addda9298a0f0cc"
 }

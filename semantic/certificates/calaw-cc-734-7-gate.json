@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "db02d097b7e471e6c52abf50cec7d129aa10c14d13f8335da33816f7b43f0884",
     "interpretation_sha256": "b3cd920f94194ec73393d623d1def23c12d6a60652acc1aa8fe8f8f9a6e0ce5c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "7fa5a727f7cde638fd6b0869dc030e577026af596853e86077b0bc3cb4dd49ec"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 734(7) (CC-734-7). Declared findings for power before overrides. Test: provincialExecutive&costsOfCommittalAndConveyance."
   },
-  "envelope_id": "2e20c1ccfd6f082785f3b84e02bd10069e329dbe49160acffac2c30561f6b656"
+  "envelope_id": "e8566697b2d593ca0f7a817440fcd7c7af49dcf3e491d7d4673ca8d4cda85f86"
 }

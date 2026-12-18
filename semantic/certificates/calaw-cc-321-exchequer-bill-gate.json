@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "686f7cc6d5541abd945be2d63b3644fce37e16cd65373bccac6595f9d1135aa7",
     "interpretation_sha256": "711fa66ac2d5e0ccaf55b84b7603b3e018abe53dc8e723314d2218143d997ea4",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "0768bc79bf62348e679fe5527d4bc009e1da8b08190b8969d0af13028741b168"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 321 (CC-321-EXCHEQUER-BILL). Declared findings for definition before overrides. Test: listedSecurity&issuedOrGuaranteedByCrown."
   },
-  "envelope_id": "84dbed374685c27109ee985f3b0b1c6e8b1f7517c7c6bd18bbd028b245fe40c6"
+  "envelope_id": "b08081ec07387bdbd17e9b08b9dca020fd0f907868dc5dada61571effc2877f9"
 }

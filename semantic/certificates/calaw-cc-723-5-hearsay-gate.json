@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "c3bcdcdf501ff332d1277d90218128f4a4e5b7f89fb00738785f96778b39064f",
     "interpretation_sha256": "563a11aa2675e29450c5288baa597d075a0a8d28c92b9d3aa44ba74fb279134b",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "96c639014de96824cfe536bc736db5f1c24da16cc62f1aaa73564439db796b8a"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 723(5) (CC-723-5-HEARSAY). Declared findings for permission before overrides. Test: p1."
   },
-  "envelope_id": "fc926db2961ceb30df2d170f3eda052261bb0ee790791744cda94564e24ea3f9"
+  "envelope_id": "599b5edae977cd8281ce7ff1b878b620ffa2dcf3c4d5980cbc0444f250e36dfc"
 }

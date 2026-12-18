@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7dad85b9a650f53720111c7470b212107034177ad68a26fa78ba07d6f103323a",
     "interpretation_sha256": "e6031d7cddb6125b6c08784963f50273db8c07256e2ac6698eeb7b5db7b2c05e",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "c1cda41b41b400fe306d73a8e1dfd05a8762d8f9fe0836a08cb57be7c3775cba"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 2 (CC-2-PROVINCIAL-COURT-JUDGE). Declared findings for definition before overrides. Test: appointedOrAuthorised&provincialJudgeFunctions."
   },
-  "envelope_id": "2a660753cf85bd0bd6c5180d90431c183be656943981e16ff8dd76dc3446109d"
+  "envelope_id": "76c7b660f506098f1cab77c1824d4571f9d528c1c0b553db425518932bf99d8e"
 }

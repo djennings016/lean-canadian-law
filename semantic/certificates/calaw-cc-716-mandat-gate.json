@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "537625df7d6e7d36c49b7051e37cc809709059f852d75ad17342bb10f611a33a",
     "interpretation_sha256": "ebdf593567bbb1e104e170be81a2e5a933f6a30a7716f87d73311fa13686b0b8",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "a1975aa42a007ca63c493be1f7105ea6b9565afff3017ef8cfca2690cf1a5d7f"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 716 (CC-716-MANDAT). Declared findings for definition before overrides. Test: partXXIII&frenchCommittalWarrantTerm."
   },
-  "envelope_id": "5edb39179ee553900452ca6c31f0694e07ad52a6d7d29297faee30b4d386a0c4"
+  "envelope_id": "947b35e5d52879e864fa7450bf4ba8d76840e8292a67ecbde19ced1f1c122392"
 }

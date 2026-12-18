@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "dfcc1cadbb63f8be66d20d2f895a98bc9f8e1db0fd118d1035c351aff741f817",
     "interpretation_sha256": "20c755a45b498892432feb43da8274a28aa52fa81200d12561cf589d779860f6",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "dee1ae2eb41cac1405513d7461f63a0d4691f0ece9770da710fb954bcca7a316"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 28(1) (CC-28-1). Declared findings for exemption before overrides. Test: authorisedExecutor&goodFaith&reasonableGrounds&believesNamedPerson."
   },
-  "envelope_id": "b507b7af47587b140421fc3ad746ab9e080c9069a7445997c125c32181dd6ef5"
+  "envelope_id": "be11767724101c1713deb0bc4b54465df49403cb428484e91491a6fbf1d24cf7"
 }

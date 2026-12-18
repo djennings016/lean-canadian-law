@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "0fbccf4ada52dc5549d09b2779018b402f60500851c4f4c6a24665145e0386b7",
     "interpretation_sha256": "d1e0811ab5300b6b04d15e258c9b093c5f76364e01e50d16f42156a5b382459c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "0aaaf3f27c9cc1383367865c777198293bf4af2e156540ac1cecc99a85c109fe"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 291(2) (CC-291-2). Typed condition before overrides. Test: certificateOfMarriageIssuedUnderAuthorityOfLaw."
   },
-  "envelope_id": "5d47775dc20e5c3aea933b828a64e2b3a5a57e9d7949c5dbc679dc2adfc15926"
+  "envelope_id": "8e8324d85a3a485612d7871db948463b04f145ed3fffe5b9ebc463fb366e90de"
 }

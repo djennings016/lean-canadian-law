@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "5f599339d53f7900a07e9395a28fec3107465663f34b4a82a4ab10aeb023e406",
     "interpretation_sha256": "17e7f512f0474a8edc2db6caa3c4822a26e0319dfca1ae187bd188812e35ef8b",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "785d476ee345af89c7b0a81d07e9741a97429eda9796328e0a900a68ee429cb9"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241.2(8) (CC-241.2-8). Typed condition before overrides. Test: practitionerPrescribesOrObtainsSubstanceForMaid&beforeAnyPharmacistDispensesSubstance."
   },
-  "envelope_id": "1a73d98d5a398531d9949bc5b6401a4e1fc08cbaf71158f06b3d17190be8f55a"
+  "envelope_id": "46b0cc7ce627595904829d351e170f4a8574aa5b5e7d05af5079c8b2ec8dc693"
 }

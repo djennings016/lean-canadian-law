@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "2b0f1c54873b3b3f77338adf2797a64626641199922767bbe39697f0bcaeedc5",
     "interpretation_sha256": "bf7ad4829ec851090df9f42be6f1a7bcb2b913008880e230366bc8a5c3689838",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ac6a1eeecc62fda827e5071988684d6e9b4bf32f14c2ab2c129e078f0f741eb5"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Old Age Security Act s. 5(5) (OASP-5-5). Typed condition before overrides. Test: ministerIntendsToWaiveApplicationUnderS5_4."
   },
-  "envelope_id": "6c17f1fd442f8e084643bd51dbcf2423f5fe951a764cf7b395edf6dc96dc9af3"
+  "envelope_id": "ac3e5916efef4b2c06b184fccf01fe31e3c7f365a8c2e051e595470124a74a00"
 }

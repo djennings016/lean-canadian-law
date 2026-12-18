@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "13375da95986c23bdc212557df0117c147f6ff2dd67c19eb1b344ac7c35f8d26",
     "interpretation_sha256": "0cd5d98dc93e577aabaf51224a4f3cd11f92c899070312e3c61e9b10d3f377e5",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2538e4b34802e65dca3993ae1cda29e64cbdd31e9751bcdc93348865707314cf"
   },
@@ -156,5 +156,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 308 (CC-308). Typed condition before overrides. Test: publishesInGoodFaith&publishedInNewspaper&fairAndAccurateReportOfPublicMeeting&meetingLawfullyConvenedForLawfulPurpose&meetingOpenToPublic&publicationForPublicBenefit&!refusedConspicuousReasonableExplanationOrContradiction&noOtherGroundForLibel."
   },
-  "envelope_id": "a6e6410ca769a9da22fdccc80bc2796777396e500247123fa9a56aadbf09c1fd"
+  "envelope_id": "0d83d4c14a3ae41fe795f4563092c3138a0b40ff3d6f2e2458074fea0c45e456"
 }

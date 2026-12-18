@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "5e782fb34c9abd6d352ac72a3d3de73b5d8904b31671c87a4e434bcedcb70d52",
     "interpretation_sha256": "0a4a201204c7f0b374c5b4f81295d3d97916f53bc74011888156c9f6b2998748",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "c7b1ec5024eb0a8d113b713a7936bd571d83e0d1471dcbd1dd904f220489c098"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 732.1(12)(a) (CC-732.1-12-A). Declared findings for power before overrides. Test: governorInCouncil&bodilySubstanceSubject."
   },
-  "envelope_id": "6293d0132e9dfaa5a871dd089332ec2e46f1a5c2da31aed385b297dcd52b7691"
+  "envelope_id": "efc288a68f76d04dd6eda7f946e58f2543b6d9ed2eeb462838c0107a15b34753"
 }

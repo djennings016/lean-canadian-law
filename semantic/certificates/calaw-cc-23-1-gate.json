@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "009339cecdd16f1bb7eaa3b839d1e8f0ae0a8b0d7a5b500cb5fb7eab2f66208c",
     "interpretation_sha256": "c53132afe1fb5ba2ab3a76ac6e9c6581e56b81fd912c92952f08be1044aa60af",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "8b991c2127026180ef3a8ed3882cb92060ccde5116ca69bf6395fcec5f0d5dc8"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 23(1) (CC-23-1). English accessory gate. The scope of comforts compared with aide ou assiste remains open. Test: knowsOtherHasBeenPartyToOffence & receivesComfortsOrAssistsToEnableEscape."
   },
-  "envelope_id": "e95d112747beec208fe350c3af95e1e7523e31b51603d394117a6551032080a9"
+  "envelope_id": "672df988404c52d395d044a68fbc40cabb6a6098d561e284fb9548a544b51284"
 }

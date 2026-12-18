@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e35b0ef64cbe9e502d8dc12d883c4343bc098cb0c7c869267e5a35f5f738b284",
     "interpretation_sha256": "18538e8f755c723b15c08e682589ad085017c076c9bc91b30daf0e77452d35a4",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2d9d66c8e751c790712b3c059f26f2c549df4e4159bdaa72b9d283ebfa40981a"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Section 145(2)'s exception on a supplied whole-week count for the ten years before the taxation year. Not how weeks are counted."
   },
-  "envelope_id": "9124444423a9b2b6c3e89a48a65b99f122434eeec493534ccf383ef1d7225256"
+  "envelope_id": "57c22880a00e658e05e815e692876ead625e9beb5711df91ae6f2e7af59f68da"
 }

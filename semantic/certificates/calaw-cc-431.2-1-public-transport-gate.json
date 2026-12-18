@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "03ac9d7fc7512dd533a27fae0b3ff7ce265209e65eb2dd27525a1d3c93406bd4",
     "interpretation_sha256": "379d59cb555d0540c8892401fbd907d67efb36b82a0b213de27e793dbedc52b3",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "18a8218b991734319c02d225ca23bfa3982f166d704b42d606728d8cba9e01fb"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 431.2(1) (CC-431.2-1-PUBLIC-TRANSPORT). Declared findings for definition before overrides. Test: p1."
   },
-  "envelope_id": "3b4c4e84146b7c92cda19dbd95f30b71cecd7871355fe98a409a6d3b64c24b33"
+  "envelope_id": "0c7181f0bc131885884dd91e1b0c8ee254617709d832051d0eb8b2adb4327c5c"
 }

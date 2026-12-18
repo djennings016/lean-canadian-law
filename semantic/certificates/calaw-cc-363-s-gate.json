@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "22b642ee2d074339a92a762622ff79e2f155921413fde0acbf3fd92e5aaf29fa",
     "interpretation_sha256": "1eb04fe236d5e05dae5f93a86a7d5a366b831ddd255525f4f81f2054a6ede386",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "19f381b3e23113f0011663a47b0975a41b182c976218d7b03a63e0903516e2c6"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 363 (CC-363-S). Declared findings for penalty before overrides. Test: p1&p2."
   },
-  "envelope_id": "d993a46e2fbdd569a2faafa7b0925bcee07822f34b05e495c7dc605b61518076"
+  "envelope_id": "65ce3a100b9bfc62b41fd36c5fd6a8c4fe4fc34c77d83701b71d99e41041f2dd"
 }

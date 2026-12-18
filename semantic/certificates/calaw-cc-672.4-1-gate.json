@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "427e2775cc892c62ba16cceffd2127e6527974001a52dabba78d04cf50830f55",
     "interpretation_sha256": "2480a8a0490039ea2560efa066e7e9464541e42b761529ecfb6229d14921a04d",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "d2d9f2b9818aa4b478cf88cc2520c7897ff07f0e024edc2ab15d2babe54e5006"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 672.4(1) (CC-672.4-1). Declared findings for duty before overrides. Test: (servingListedJudge|qualifiedForAppointment|retiredListedJudge)."
   },
-  "envelope_id": "28b0d550bed178aae1d5009cae9e408b16f351affb8928a930d5d4deddb58bb3"
+  "envelope_id": "52c254c804b6f12a28c0f0d501a945c1dd5e9147e7196242c1674cb0bcd7e273"
 }

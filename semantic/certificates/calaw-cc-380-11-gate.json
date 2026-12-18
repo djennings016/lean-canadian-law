@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "2afb670c457de6f2003f65e05ae40c5e5ca0bfa4f70fd0466a481f5e43ef57e3",
     "interpretation_sha256": "c1451863b5e6d6cce12af250b154ded3510aef2f06eff9aac336e327bc11b0ec",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "31a8920a659c2d60c48d71d6d33b7046cc2c641877f276d980258bcd071cdca8"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 380(1.1) (CC-380-11). Typed condition before overrides. Test: prosecutedOnIndictment & overMillionTotal."
   },
-  "envelope_id": "314d66d29756f1e2edb606cbaab5b45c3562b8b850b048affda1ad800bce03f3"
+  "envelope_id": "197984029482af12cab4f303bd2bee6194f53a8190691d689aad7de508c2480e"
 }

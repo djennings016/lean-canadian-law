@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "1da006b2821ebed1e350c78abc8d14633b5bd538629ff8fea9540de72c3d37e8",
     "interpretation_sha256": "ddfb4e1e42c14cb0d91ab1e8e1fce5887ac7cd02dc98c3e09478f84c6aaa3f2b",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "8e41b589ac1e16449ae6388f685f14ae30830239ac3052b9df286b141d59fa5d"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 33(3) (CC-33-3). Declared findings for saving before overrides. Test: (codePower|codeDuty|codeFunction)&riotSuppression."
   },
-  "envelope_id": "9e4a1f8e5a6976bcd4344277a1d6c7c4e07d52d6b3312cef8e4020cc3e94396e"
+  "envelope_id": "ae16da8766783dc056b47534661033c72777a932871d9c32a4478cb90cb5d347"
 }

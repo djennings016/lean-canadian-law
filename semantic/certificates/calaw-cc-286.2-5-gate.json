@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "cad0508d62095d07eec766c7d727f634ec92d18908b6c432d09a4b1e2b1b1742",
     "interpretation_sha256": "74963fec37967c738c6f01c92ac0be8f4441f1bbef70da565808e32cb4ef9e55",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "dd63c5114dc5a08fadfaace0120f4dd5fa174e74c5dac444ea05a47431ba3ea0"
   },
@@ -154,5 +154,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 286.2(5) (CC-286.2-5). Typed condition before overrides. Test: commitsOffence286_2_1Or2&(usedOrThreatenedViolenceIntimidationCoercion|abusedPositionOfTrustPowerAuthority|providedIntoxicatingSubstanceToAidProvider|engagedInConduct286_3Offence|benefitInCommercialEnterprise)."
   },
-  "envelope_id": "675eb22b760a8502992247cb9f0152a269b4a39c03f12d02ab27b136219d22a2"
+  "envelope_id": "1cf383e3188dccb7afa9fc507f70e5a1bc7c8d9bb6eb0d2f23bdd59c6a5b8b13"
 }

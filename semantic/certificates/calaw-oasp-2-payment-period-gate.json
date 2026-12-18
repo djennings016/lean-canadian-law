@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "84a7f42e3b8c42a539e7953b4ca13665e0a7536d80331b78699fc73b409677d9",
     "interpretation_sha256": "961823902a20bb17494f558eaf770d778cfaa4b50663f4139e1b7d91ec775d56",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "7670d28aa6912b5d70d98ea3d9d0d5aef0fbd1eb27c836670b412e0d563816c5"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Old Age Security Act s. 2 (OASP-2-PAYMENT-PERIOD). Period branch availability on valid calendar months from January 1900. Does not compute start or end dates. Test: beforeApril98 | transitionPeriod | afterJune99."
   },
-  "envelope_id": "4fc16edec8c2631c68f4f2c3f328d70677f6fbd66f865ed14daf7977a3f61a44"
+  "envelope_id": "396372a6bc26f1dbc1b28f4974d20b3ea696de50cf9b80c1a0829e82920dcb01"
 }

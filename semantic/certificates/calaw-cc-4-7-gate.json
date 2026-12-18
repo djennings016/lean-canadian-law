@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6a28094e71d153951a950f1a46d759db92fef097cf7c73016fb8d68a4cbed1d5",
     "interpretation_sha256": "382097451881fbb95f46ee3ca905d8467a2c7c1d7d06763ddb26f1aba7bb8da7",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "562e5e89136bb9db4d0b0271e51d513debca1fdb0a41e7a6f8124d19253dfb04"
   },
@@ -153,5 +153,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 4(7) (CC-4-7). Declared-finding interpretation of the power before overrides. Test: apparentSignatory & (affidavit | declaration | writtenStatement) & proofIssue."
   },
-  "envelope_id": "4bc4126bdcb40868a59f31c1f0df593ac2bb8c9a5e367d6a92898fc3da03fef3"
+  "envelope_id": "6a3e2583b2d52fc4bc2ff838850103c5af2676534647d090a9e12e0a2dc42665"
 }

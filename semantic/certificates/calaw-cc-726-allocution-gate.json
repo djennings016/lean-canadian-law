@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "ab4860b1d71b41988ec9be624df32798a81bed2fe9388db9352878396249d68e",
     "interpretation_sha256": "28b1038361f4717f22bdae33ea3d5fc7f6343ddedc3f042fb3b8f4e89fc3de03",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "06fbec7948ba9c1cb69f1ecd7f864f3487e4660762bc90eea1708991c61e0b95"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 726 (CC-726-ALLOCUTION). Declared findings for duty before overrides. Test: p1&p2."
   },
-  "envelope_id": "9b82575ef259e1544a67600470324d795728ce731cca861a93a9da07c4f22747"
+  "envelope_id": "e04933a0329ac6bdc7e6905ff578c28402b941f28c833751c7c25d3247d2f6fe"
 }

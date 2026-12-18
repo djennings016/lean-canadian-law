@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "d147443c97bfed59ca8781930e987530c3ac387ce5e6d92e6bf80ca6d550e32b",
     "interpretation_sha256": "61009a72eb880c336bacb549bb30f777ca296f38b8fcf0e82e95bb3b640208a1",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "4cdf880d6cdd8b48cda43847e3fa1e118579ac1cd8f26c0354b9d97bd6b03e12"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241.31(3.1) (CC-241.31-3.1). Typed condition before overrides. Test: ministerConsultedProvincialHealthRepresentatives&guidelinesConcernDeathCertificatesWhereMaidProvided."
   },
-  "envelope_id": "4fc7d5a11e9e558e8be6ebe0f69aa4f41aa1e28e033ce845f0deebe33aecbf61"
+  "envelope_id": "c251d40b7b876b0d019e445567839be6431ee58a3173a5da675be03667cc9a16"
 }

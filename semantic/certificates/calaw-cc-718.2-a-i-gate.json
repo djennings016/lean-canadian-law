@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a62451615b2f4e620e9e1972a51b394df574ff72061d7b8b87d3e83cb9ab8ee5",
     "interpretation_sha256": "741fa5ec23f2a6a8a1613d44231703bb487bef8dcbe8a34ca5e2c0e64478c610",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2f3f071258d220f80b75e952bbcdedf1f0610c0bdd7eaae8331c12b00c2bfcf3"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 718.2(a)(i) (CC-718.2-A-I). Declared findings for definition before overrides. Test: evidenceOfBiasPrejudiceOrHate&qualifyingGround."
   },
-  "envelope_id": "808bf89f7a940a5b6439d5fd3b1259c54a5695e24a805b405c4d1c1b68b40508"
+  "envelope_id": "3460f366715a08f5a360afaf497bdc6c05810f5ad3748d182d444e65df0cb093"
 }

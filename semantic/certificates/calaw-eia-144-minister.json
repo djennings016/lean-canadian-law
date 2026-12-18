@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "1535506136bcb8d7d6f9788fb17696889c543040364f768d95eb472845ba1084",
     "interpretation_sha256": "19c1470eef803b9559872e9c6e5f30a87918a8b2c8fd618931eba755cb376a11",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "dea88c9fa3468f9b040cc06da231bce92cdcd57f85f904d8e2e2a070197b4df1"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "The section 144 definition of Minister on declared findings: in Part VII, the Minister of National Revenue. A reading of a prose record, matched to its statement and kind."
   },
-  "envelope_id": "4f6e37e070ff881e494e920276d493f2d892ae2fc04f32509b495fa7117268ea"
+  "envelope_id": "8af22be4f9d61e6c4cd46d8c0a38bcd513a76ed0ee4b584904c170fa5a981618"
 }

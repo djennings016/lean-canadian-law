@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "840ba1f22bbcc9d353ded6392e42b3aaba0f2f5ba6c30a9171c0961dbb510b33",
     "interpretation_sha256": "3f42d946371b62061336a7626addb4ffc1bd901833e687b9d900afbf6e5132d8",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "186244194ba7408d104579fb03677ecf44da7f4f4d76c99e641124eea7128cbb"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 696.8 (CC-696.8). Declared findings for duty before overrides. Test: commission&(applicant|potentialApplicant)&anywhereInCanada."
   },
-  "envelope_id": "cdffa924d8293e72b9e9ed45e04f6674de6006b5a5b82b8d870c7941934edf4b"
+  "envelope_id": "6634e34c80ebb87b0599063731b4f8537a905fc5bd00ec6a9087828c505c7ee3"
 }

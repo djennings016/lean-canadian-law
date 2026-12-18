@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e1b3afeb4390e18c04d70adc6b7791bc13b27d802d6e561bde7b666bfccb64e8",
     "interpretation_sha256": "54542456f2d67bf47ffcd49add4d9828ff0c7423df90b5a8d62ea8e73f55528a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2d9523a049113c3f7527f74348715e9b6f296d4a30d4dac7284122bc16c9d438"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 28(2)(b) (CC-28-2-b). Declared findings for exemption before overrides. Test: authorisedExecution&keeperRequiredToDetain&believesArrestUnderWarrant."
   },
-  "envelope_id": "a134f91e8374dc0975651a78de3f3bc57372a6d9c8dc8f719449efd44f720ea8"
+  "envelope_id": "a297438cbd2a16ee06cd9a69f178c5979ff5207d2780523ee7fb4ed2ea268288"
 }

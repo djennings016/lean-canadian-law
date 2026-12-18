@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "ea343d928fb07e2531cc0e6d99588d7d8019665e02f3ead2e96ea60ab8442689",
     "interpretation_sha256": "fad143cc70f8e16e1bad55514ea79952f89af5ddabb15aefe4b6a7319f675404",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "33e3ed76c49a8f41d96448d974cecc9e1298240f99ac121d59d5aeaaacd6a6ee"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 310(a) (CC-310-a). Typed condition before overrides. Test: publishesFairCommentsOnPublicConductOfPublicAffairsPerson&noOtherGroundForLibel."
   },
-  "envelope_id": "fcdfe3b43b434cf30e37e55591e914c9e5d89d6f622bd00f2bf860f27b674a8c"
+  "envelope_id": "e29ad5ab8b92c416bb8b22ee4ca799d3287f7cdc363a6c8c1dc0c9d89baf093f"
 }

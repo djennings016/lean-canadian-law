@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "de6ad2aa4d072b32fdc7f17f656d30124377c9797b797ed85a357db88d42f30a",
     "interpretation_sha256": "309c4333e984a670c3e612735474aa376a63f7577a95d3c52cc0ee0593d8723a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "26b5b19c38db474daec07734778a6788bec17dff51f82798d177dec87f5b8157"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 683(3) (CC-683-3-COSTS). Declared findings for prohibition before overrides. Test: p1."
   },
-  "envelope_id": "65d41e64ca73d39ad9469b1424b78a339cac6b578d8a20c337e4ea1dab43a218"
+  "envelope_id": "43eeac806df1437fc720fba8e195b159076e4b394444b6e9e9c3b22050cd22ad"
 }

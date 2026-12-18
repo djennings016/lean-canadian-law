@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6fababcd7e50a1e1280ddd6bdb5ce1493d07b8f41a128fcdbf13027b9f27c250",
     "interpretation_sha256": "de5e6e492e47f112c8a2d865ab8106ed2b3040f0f92e5709af82ac96bd6e9996",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "8bfa33131402e725d57790899e8788ad2dce79785414c0a3025ea79bf2ff4ae8"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Income Tax Act s. 122.7(1) (CWB-D-DEI). Declared-finding interpretation of the definition before overrides. Test: section122_7Inquiry & designatedUnder118_6_1."
   },
-  "envelope_id": "faf51c83c2769a7d04b65ad967f8dc18c62eb3363535b359df635b704d2ac42e"
+  "envelope_id": "476570a17b31cd757fe92bbe4808ba836afc399209490882e95a6d348473547e"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "2ca6e6fdb857de812e8d14970ac90175f800642f2b9b71c1948c451278188f51",
     "interpretation_sha256": "42e72b4eb5c9f6b11788cafd2dba14802af827173ad2aef324af380fbc74c94c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ef9d4b7f92728a86e1cfe6729049e65fe5e967f304705058907911dfdc8d9cbb"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 33.1(4) (CC-33.1-4). Declared-finding interpretation of the definition before overrides. Test: intoxication & (unawareOfConduct | cannotControlConduct)."
   },
-  "envelope_id": "e66ed168ce837b39df2ff1e587a27f02b4e68c108f56e2c12fe25eb4954c0b8c"
+  "envelope_id": "dd445ad63c1179c9bd4bd1d82bf552c155abc6851a147c456680e863488250c6"
 }

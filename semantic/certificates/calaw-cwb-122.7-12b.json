@@ -85,7 +85,7 @@
   "freshness_inputs": {
     "source_sha256": "50ed54a080bdd5dd52ab57cf9e197ab7cd292ab5cd4285fb0aaa2894638455a4",
     "interpretation_sha256": "da23d4713f1f6d3283be45833a9e338241ceedd6f2d305dbdb4adadd1a495208",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "93a8d62e8789bf1879331b1e31ce07c5824e5e4cd2533e80c7186284048c397b"
   },
@@ -158,5 +158,5 @@
     "dependencies": [],
     "expected_scope": "For a death after June 30, the year-end age is the age the person would have attained if alive on December 31."
   },
-  "envelope_id": "5de31b217a54a4ef893dafe2d92504fcda25ebb0b2ca6fbfc73050487ebb4576"
+  "envelope_id": "42b06ed5b0fc048bb6436cfe757b56c10e3997d91408212d29b6e538abd5abd0"
 }

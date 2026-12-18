@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a18473bd82f14ef38dee1e7782d64ef2e26015dba8f74f3ee668b0c86311259d",
     "interpretation_sha256": "946d71e2987b1f4ae766aa4e916617f167c571589500f9e015a45a4c095aa6e6",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ca6dec02ad44f3a62a88cc17aed37134cc826198be62387ac02ee5cf84656423"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 730(4) (CC-730-4B). Declared findings for prohibition before overrides. Test: p1&p2."
   },
-  "envelope_id": "418942e280e3799dc83375ed89dc0ce5aa3e2f0d36e2b54069236dbd985c8b29"
+  "envelope_id": "a4e28d44f6dced388aecd16d84202492b4e9a05fdfa811660b9078045f6a321d"
 }

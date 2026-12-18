@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "5031681919b2c0e06e40cd08b1d34bfeba15618dd2295f04760c16b31a35d291",
     "interpretation_sha256": "0496d8cc75990f842063c86470d3cbce8107abc16b81b515f05e1b59473c19db",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "8a691a2cea3cca45baa7276102304e33df0128ad8e13455d3839c033b3774331"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 236(2) (CC-236-2). Typed condition before overrides. Test: committedManslaughter&(victimIsIntimatePartner&coerciveOrControllingConductPatternWithSafetyThreatIntent|controlsDirectsOrInfluencesMovementsWithIntentToExploitS279_04|whileCommittingOrAttemptingSexualOffenceOrForSexualPurpose|motivatedByHateOnListedGround)."
   },
-  "envelope_id": "1145728e0c3dec61c6956772ef98d1d489cd1464bd57f5327d25cf6a7cf99f07"
+  "envelope_id": "5a93f8aeda82ddaf9d7eb653baaee1a8a9bb535a4f512812c9c9aad82481952e"
 }

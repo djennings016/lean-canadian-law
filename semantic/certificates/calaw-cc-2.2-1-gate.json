@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e4fb7824923a0ce8dadeb4d1d19e360974fbb1ed621e76328597d495f6f71ec3",
     "interpretation_sha256": "05fe00fb73d2683970087d73447fc24e26c4b89703378d6188e70751d10ac225",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "761a5d4e1e04b953887b8293d09067168f2f82cccf67a35c84ece4ef11449d7f"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 2.2(1) (CC-2.2-1). Typed condition before overrides. Test: provisionInListedVictimSections & victimDeadOrIncapable."
   },
-  "envelope_id": "b415690f9def14941559e5dd18fae9c3a394bb6a3555507832287f4ba2fb2028"
+  "envelope_id": "8580060c1fb0d59255f57a64eb744b3f5f5ee7489661076ffe4486cf94ddbfdf"
 }

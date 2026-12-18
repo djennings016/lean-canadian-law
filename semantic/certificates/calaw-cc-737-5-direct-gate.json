@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a8b124fe6a39a9ac10390a09190f8aec7627055e5baec0495db1f40068e5e2e9",
     "interpretation_sha256": "88d1c15641636215ed06c56d77ed199acf82fce09993b9fb1da0c955525fe391",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1ebf684b0a9f84f34d6f7e15422e1b74b8bdacacc0eb414a24fb0e75ca9720b9"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 737(5) (CC-737-5-DIRECT). Declared findings for power before overrides. Test: provincialExecutive&surchargeInProvince."
   },
-  "envelope_id": "1ef24065f632f0f70fda4c3764b57ae0427f6f702ed719f8dc6ec22d9227d196"
+  "envelope_id": "fc14b5fa9d0f99d554f70e54d9cab50c8e14b3455f014517371552924bebbbc9"
 }

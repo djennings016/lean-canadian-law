@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "8bb746ce9bfa92bf2806efe840afcf9a111e1cac228a0a1d11942432f6da384a",
     "interpretation_sha256": "44c404765df1bdb80de8435dd2e1c46d283d27db17feb3be7dd32c210b019dbe",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "a93dd58ecfd8dd62a414fab0ed6f2ca8fbd7362d1c6f43acc1f8cf2295222383"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 696.87(1) (CC-696.87-1). Declared findings for duty before overrides. Test: fiscalYearEnded&chiefCommissioner&reportToMinisterWithinFiveMonths&requiredContents."
   },
-  "envelope_id": "d17720b27964589c1670e60afa5bb4d442ec427f98ed40349ea5cb5a8ca2a736"
+  "envelope_id": "c6cd7238f98da69d4091af02dfc1ef02a352235976dc9466898118c6a1241e33"
 }

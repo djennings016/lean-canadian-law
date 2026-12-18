@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "4eb8575461fdac367817aaa5d960ac51b6f38df75b09cff201ff1878905cdcf7",
     "interpretation_sha256": "7de39babed55f2e6dfe36b937b7acae25c549ca8cfe973c506ce7edaa57de356",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "29febc57a3d79e72869172d066a9d88e1b3db9fed7de05b7b42021c1607be10e"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 270.03 (CC-270.03). Declared findings for penalty before overrides. Test: listedOfficerAssault&otherSentenceSameEvent."
   },
-  "envelope_id": "c3ab1e62f6add72e7a2ece8d4cc1584c74c33ddb16eacef6fad21f924a887dfd"
+  "envelope_id": "cd10aecde25bbc9f4723e0ff09f610d9361c2ad1baaa405f6f6c144b8925faae"
 }

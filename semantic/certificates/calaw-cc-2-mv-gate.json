@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7dad85b9a650f53720111c7470b212107034177ad68a26fa78ba07d6f103323a",
     "interpretation_sha256": "2a2e8f2a4022ffb853f7d111d3005f0ef13a08e48dcaeb2de78dcfea45f49a92",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "428bbf94bff3138d24d03d53215e761ddfe25db56ffb3fa07fa58addcbe2d100"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 2 (CC-2-MV). Typed condition before overrides. Test: drawnByNonMuscularPower & !isRailwayEquipment."
   },
-  "envelope_id": "568c79c111f3e623e3f46d722be2335b982e66e64a69cfe11267e052fbc29233"
+  "envelope_id": "cef8ba158dde4939850ae6b1980ec6f4598f2aec92c0441e9a34c5e9a232c7d5"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "798584cad30992b0b09ebba38e1eed231c89f80aeea48a06d44bbe3147adb328",
     "interpretation_sha256": "c32d480c6db576635fe67acc031490f4d5f2d1f0b7e01a8275216c4d787140dc",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "d1ee2174b4d1544059c5f6941b885f5aa5175166ec3ae731bd69d06521abffcf"
   },
@@ -154,5 +154,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241.2(5.1) (CC-241.2-5.1). Typed condition before overrides. Test: ageYearsAtLeast_18&understandsNatureOfMaidRequest&!knowsOrBelievesBeneficiaryOrMaterialBenefitFromDeath&!ownsOrOperatesRequesterCareOrResidenceFacility&providesHealthOrPersonalCareAsPrimaryOccupation&paidToProvideCareToRequester&!isProvidingMaidPractitioner&!isSecondOpinionPractitioner."
   },
-  "envelope_id": "f5af03a3e897cf3d86b7e767e44c0be29c126d5ca829e994635265c949dca882"
+  "envelope_id": "744bc3f53f303cf34e58f6357bc144416c0bf2ebad0ddf5675e36d7d4311d0a3"
 }

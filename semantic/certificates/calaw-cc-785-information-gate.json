@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "76cbc2d56eb1ecbd790f14745a75425a4ac2648359cba9ec358484b98f6be823",
     "interpretation_sha256": "000015e66e83cc7dc5f64a66dc0f2a664842e1e3a0a3657d502a5ffee85d3230",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "cb3fdd6672fc912de561b8f4966e587142175f103bb6ba9ef18b8273a7543758"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 785 (CC-785-INFORMATION). Declared findings for definition before overrides. Test: partXXVII&(countInInformation|(complaint&justiceAuthorizedToOrderUnderFederalLaw))."
   },
-  "envelope_id": "f308116d4bfbbd3891075e3f6e1a6b3729a81a3016307738f7fc176be1aac914"
+  "envelope_id": "a6ddfef6996a5f3aebad636d644c383f9b20354f874b5a9c91ca687a0541502b"
 }

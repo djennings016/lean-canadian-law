@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "ae7d0cade375dad20ac21c9061a06d83ff7eafeba8348ccffeeb7571555b939e",
     "interpretation_sha256": "16c6efd2e347d7d81279956fad840c96e534d217090241b0318b768e47e12a78",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1e508a793d1245e5d3a9669b547153925098478bd64f71fd71b64187304757b0"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 749 (CC-749). Declared findings for saving before overrides. Test: royalPrerogative&mercy."
   },
-  "envelope_id": "9caee552ab5ec950698bd9a44abb4b5050b87148f8d99391c010373327a95572"
+  "envelope_id": "01a82d67134cb7e77ad1db244c396d265ad12ecea533d2a2791235db0fa17503"
 }

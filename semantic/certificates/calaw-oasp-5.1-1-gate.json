@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "666979ba34dc0af3c71cc2666812eae9476029b33f0dc238bdea4d3e6dff1f98",
     "interpretation_sha256": "ef99a5d1b6a42eb24767d837698863e4dc84e887502259ebeead05cddafec9d4",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e482b0c706901345e9ec70e167d5854d1dab7312dc4dd8c1dfb2cc6c1b1ddada"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Old Age Security Act s. 5.1(1) (OASP-5.1-1). Typed condition before overrides. Test: writtenWithdrawalNoticeGivenToMinister & beforePensionPaymentCommences."
   },
-  "envelope_id": "d775d14d9ae53be329be6eb246e35288d4ffea72e861cd15928215ac16c498f7"
+  "envelope_id": "776fddb4094e1eadf67b9ec285f35d07b351931917a4b2d4a84984593f46d87c"
 }

@@ -85,7 +85,7 @@
   "freshness_inputs": {
     "source_sha256": "56d9d48c43ca86cb416af4adebfc73090ef510a65c67d449133f9ecc5c92331e",
     "interpretation_sha256": "084f7fb9a6fb612be3ea8cdf253f4257adddcb44777306c8c1d5874ca498b161",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "f7760ebded9b07af787e7280a0d9ed53afb024a96c28d3e6f054703fb362612c"
   },
@@ -160,5 +160,5 @@
     "dependencies": [],
     "expected_scope": "Section 7.1(1) arithmetic only: the supplied full monthly pension increased by 0.6% of itself for each supplied counted month. Not the counting of months under subsection 7.1(4) and not qualification."
   },
-  "envelope_id": "0dc79982e7b6e6552f5671589cb2a6aae69a70f51355ea28ba87f7f94aea16fb"
+  "envelope_id": "f5985c08b577e382e803983e05240ab72345c6260dc38a4571f34807e28bfaa8"
 }

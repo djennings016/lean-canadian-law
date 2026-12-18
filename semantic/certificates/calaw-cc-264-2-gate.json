@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "2dcc2f9d210b6c530cbecfb540c483b8801317fdec2e519cf818dc5997f18fbe",
     "interpretation_sha256": "e2740dc099a25e6cbd43616687a148d5201b1fa6264679a3903d15a7d6b84fac",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "53058972129dfbaef8278dbd352e82d6a9cc2bd7fab84f8045e24de1321d6144"
   },
@@ -153,5 +153,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 264(2) (CC-264-2). Typed condition before overrides. Test: repeatedlyFollowsFromPlaceToPlace|monitorsLocationMovementsActionsOrSocialInteractions|repeatedlyCommunicatesDirectlyOrIndirectly|besetsOrWatchesDwellingOrPlace|engagesInThreateningConductTowardPersonOrAnimal."
   },
-  "envelope_id": "fc592b1c8f504b12c4574317edeb962099d20c78231ae27e456d0067a5928a4c"
+  "envelope_id": "59aec052363d4d6b2c14fb8795c7038c728ec6fc785d108f2955d5cd0d18f0fe"
 }

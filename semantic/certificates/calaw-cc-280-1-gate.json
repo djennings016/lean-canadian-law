@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "d27fa55bbcb16d2a6e643c32d01ee618ce37c88308d081bcdd380dabdfeb27ad",
     "interpretation_sha256": "7edc5915740bd301c40a7338370a61e5ee452ce5672e2b540ff59f03cce81530",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "504385304122e27b574c86c3d792186d8232885367a681980224c2ba67cb19a6"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 280(1) (CC-280-1). Typed condition before overrides. Test: victimAgeUnder_16&takesOrCausesTakenOutOfPossessionOfParentGuardianOrCaregiver&takingIsAgainstWillOfParentGuardianOrCaregiver&!actsWithLawfulAuthority."
   },
-  "envelope_id": "8900ffd5672e9743eb35eb65646eacbede27da249befdb12e427d1e3674015d1"
+  "envelope_id": "18ea1c511dcc5d5280a934e25463fec79ec0d8197b49da7247632b3383078b33"
 }

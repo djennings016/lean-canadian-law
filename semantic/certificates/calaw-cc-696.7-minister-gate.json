@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a13c519d799b1d4f111544a213023dc617647b621379ec948d28394d4db88829",
     "interpretation_sha256": "0ed85d1f4339f8d8d94c2fc4eab57d390c0204510c383c654fbc955423f1d4de",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "78b3ed1ce291c6799a85c659123548cb473d1ae7c4a45df643bc1c0cee62aec7"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 696.7 (CC-696.7-MINISTER). Declared findings for definition before overrides. Test: partXXI_2&justiceMinister."
   },
-  "envelope_id": "734ad0048d15b41f934aa7c63b422252ba5831f2035ca60023acc7938022a6df"
+  "envelope_id": "f1174406d31df147d67b69342e772583b3cba6fa93fc7c41e86bd14863d24f84"
 }

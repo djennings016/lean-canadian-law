@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a3bf27e6907a6990e07819772e59014edf77ebac59b07cd8d456279b33ea2a34",
     "interpretation_sha256": "2b4331df1cc2b066f9491859755acab9775aa5341eb50c1ad3398b2f188a035a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "0f50058db465c81fcdcb047eb70486cabfa058a0beeaa883116089e3c47b7fe0"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 223(1) (CC-223-1). Typed condition before overrides. Test: childCompletelyProceededLivingFromMother."
   },
-  "envelope_id": "81d9236089d9d47f5dd0501936908f03135080e4be2c3b3a8009189758e57113"
+  "envelope_id": "c048255e05f497d496b246e909b1e752f869d6e22541bd36e708897ff5b06bc1"
 }

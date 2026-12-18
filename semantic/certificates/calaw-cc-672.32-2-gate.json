@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "f6a4356c17e828d79a25e5603effae15957276b62d173e3e9f3ad57c166a3307",
     "interpretation_sha256": "a4460f8fad8363f5dc4ead02a802a6fc61373d333aceea3fc45601ba6cc02917",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2829dd0bbabf03dc6fdf18b6cb66d578710c71cf7b88bb175150e38ecb983617"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 672.32(2) (CC-672.32-2). Declared findings for definition before overrides. Test: p1."
   },
-  "envelope_id": "941703290545e002d73df2b8e760166b6137be5f03329875e1e491843bfc3d7c"
+  "envelope_id": "be49c22af910020c743e027f0cd67909346fbd81bd9e88f99db3639734b10618"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e6d745b06d05dfaa36715567d0b3808f80ab3cefc91022aed125c0fbf1073383",
     "interpretation_sha256": "61bc9639de62a0ba263868ba600451e9ca46741fe9573dab9ed36417c09c232e",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "4b47e906ae5ebe17a63fba62f9e794a44e33a3c54d857497490421bd27290630"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 320.1001(2) (CC-320.1001-2). Declared findings for definition before overrides. Test: hateMotivationInquiry&hatredUnder319."
   },
-  "envelope_id": "381cfa80c46df4da5cb7ea64b48038ea3315a6b47070f9f90488338f476ac73e"
+  "envelope_id": "7adf5fa3b6b6ae21b3e9178af9ebcbde5399cc61a32c35f1934ddcf73f506a30"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7464741bf9fd1fd35d3ef0180edf688a6817c0b98d1d7d4ad83f5bb11ab0fa76",
     "interpretation_sha256": "cabfb68b292e18f03e01a47b0c8b9434114026724d32801dbd61b1cdebc8e0f6",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ee75d9f7e6bd90c2a5d3d3c65b8407a3bd0ef788638370a78b130b78b2331c80"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 576(2) (CC-576-2-GRAND-JURY). Declared findings for prohibition before overrides. Test: billOfIndictment&preferralBeforeGrandJury."
   },
-  "envelope_id": "9bf7c63e79f36773ae1f347ba91ad60ef7862c8956832df49bc669b2be46c91c"
+  "envelope_id": "98a871183d28aeca624401828c399c9440c835a4c3a9a21e9b859676d06c0c00"
 }

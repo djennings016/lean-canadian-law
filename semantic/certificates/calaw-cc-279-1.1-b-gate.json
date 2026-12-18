@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "04af48b3f59acb4f923168b252904cfdb0689fac84533036b0b75d168d9fde63",
     "interpretation_sha256": "6c8a3f93acbf61344162d86a99bd5acebe6673eeaa6463a43ccd168debe123da",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "9a7a399dac323b33bb2d5faeed2ba6e5604833516e28b1f4473ab51da5c19acb"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 279(1.1)(b) (CC-279-1.1-b). Typed condition before overrides. Test: committedS279_1Kidnapping&!anyFirearmUsed&!restrictedOrProhibitedFirearmUsed&!victimAgeUnder_16."
   },
-  "envelope_id": "a5e091334b737ae205f2df8d22f2b29105b9fb2473bd6b8b7fd3e053663bb150"
+  "envelope_id": "f8cd3791de0ea91bc4713220407a38a92586a8787268cc81cc04ae9912a84725"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "b807f0dc5c9dfae8796e8b532cdef29c576d3bd2b375af359b6f1d807428b2b8",
     "interpretation_sha256": "2132e2bce746edb6508add70c93526b5d461cce3b17d68b11273ab0aacb5bea4",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "d6b52f119154d4bc8626a4e7a975c4c289c936b7fb7bbada13a245d9026fe404"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 334 (CC-334-B). Declared findings for penalty before overrides. Test: p1&p2."
   },
-  "envelope_id": "6380acc496d3f8dc11cc9380ec0aa58a0e3c494fd7ef5aff72ee4e58b8a91314"
+  "envelope_id": "e9e75e321c1fca98c29489e749135e386c8134b7b67f880a72e6aedb10b78907"
 }

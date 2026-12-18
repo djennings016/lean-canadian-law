@@ -3354,6 +3354,22 @@
           ],
           "statementHash": "stmt-bf97569f",
           "clearsJudgementQueue": false
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "independent cross-family blind bilingual judge, Google Gemini (Gemini 4 Hydrogen (High) with isolated Gemini Pro statutory advisor)",
+          "date": "2026-12-18",
+          "sourceVersion": "Justice Canada EN and FR C-46, commit 855cdfc65207a6906c414e09a77d7f93267c5356, point-in-time 2026-07-18, current-to 2026-07-21 (EN SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518; FR SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679)",
+          "scope": "25 of 25 rules and 200 of 200 fields (kind, actor, statement, conditions, amounts, formula, overrides, defLinks) against both EN and FR XML packets, plus applicability preflight and EN/FR accounting verification.",
+          "found": "14 of 25 rules ok on all 8 fields (183 ok, 3 wrong, 0 missing, 14 contestable of 200 fields; 0 anchor failures). Wrong (3): CC-722-6A actor ('the victim presenting the statement' narrows enacted 'the victim'); CC-722-5C and CC-722.2-3C conditions (conditions[1] drops 'behind'/'derrière' into 'uses a screen or another device', and substitutes 'the presenter'). Contestable (14): CC-722-7 and CC-722.2-4 kind, conditions, and overrides (applicationGate vs conditional prohibition, positive safeguard polarity + FR 'son avocat', and (5)(c)/(3)(c)-only vs (5)(d)/(3)(d) reach); CC-722-9 and CC-722.2-6 statement (unnoted EN 'other evidence' vs FR 'tout élément de preuve'); CC-722-8 statement and conditions ('decision' drops 'determination' and conditions[1] restates operative duty); CC-722-5C statement ('the presenter' and uncited safeguard pointer); CC-722-4 and CC-722.2-2 statement (FR 'the program' without noting EN 'a program'); CC-722.2-1.2 conditions ('other evidence' imported from s. 722.2(6)). Bilingual pass: 10 agree, 13 diverge-shared-meaning, 2 diverge-escalate (4 escalations). No rules were modified.",
+          "artifact": "verifications/cc-sentencing-procedure-impact-statements/google-gemini-4-hydrogen-2026-12-18.md and verifications/cc-sentencing-procedure-impact-statements/google-gemini-4-hydrogen-2026-12-18.json",
+          "notChecked": [
+            "case law",
+            "guidance divergence",
+            "provisions outside the closure",
+            "versions after the pinned date"
+          ],
+          "statementHash": "stmt-bf97569f"
         }
       ],
       "dependsOn": [
@@ -4541,21 +4557,23 @@
       "id": "cc-nunavut-court-of-justice",
       "title": "Nunavut Court of Justice",
       "scope": "Part XIX.1 §§ 573, 573.1 and 573.2",
-      "status": "unclaimed",
-      "holder": null,
-      "claimIssue": null,
-      "claimedOn": null,
+      "status": "done",
+      "holder": "chorlacher",
+      "claimIssue": 1651,
+      "claimedOn": "2026-12-18",
       "landedOn": null,
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "statementHash": "stmt-2549595d",
       "dependsOn": [
         "pilot-cc"
       ],
-      "comparators": "not-applicable",
+      "comparators": "run-clean",
       "boundary": "not-applicable",
       "properties": "not-applicable",
       "verifications": [],
-      "notes": "Unclaimed child registered under the Steward-approved ten-child split recorded on claim issue #1342. Statement hash stmt-2549595d is computed from this exact child registry scope; no claim or draft is recorded."
+      "notes": "36 rules cover every operative provision in Part XIX.1 ss. 573, 573.1 and 573.2: 18 applicationGate, 10 power, 3 permission, 2 prohibition, 1 definition, 1 duty, 1 saving. Five override edges: 3 resolve inside the block (573(3) exception to 573(2); 573.1(2) exception to 573.1(1); 573.2(2) notwithstanding 573.2(1)), and 2 are marked unencoded (the s. 573.1(6) extension power over the rules-of-court period; the s. 573.2(1)(a) and (b) exclusions, which are internal to that subsection). Seven definition-link occurrences point to 5 distinct s. 2 definitions in earlier slices: Attorney General, person, indictment, justice and provincial court judge. Definition closure: 12 terms; 5 linked, 4 named gaps (justice of the peace, court of criminal jurisdiction, superior court of criminal jurisdiction, summary conviction court), plus the s. 552 judge definition (block cc-trial-jurisdiction), and 3 court or judicial roles used by name. External dependencies: s. 548(1), s. 552, Charter ss. 24 and 24(1), Part XXI, ss. 784(2) to (6), and the rules of court in s. 573.1(6). Thirty-five rules carry 64 prose conditions, which remain Design Plan v2 debt; that debt is recorded here and not in the statement fields. Five golden fact patterns were written before the rules; 0 formulas. Accounting: 36 rules, 2 items adjudicated: the T1 trigger 'in the absence of' in ss. 573.1(3)(b)(ii) and 573.1(3)(f)(ii) describes the absence of evidence that a statutory requirement was met, a ground of review, not an override of another provision; it is carried in each rule's statement and quote. Comparator accounting: 0 formula rules, 0 unaccounted items in EN and FR; no boundary suite or formula properties apply. Bilingual differences recorded: 573(1) justice or justice of the peace / juges de paix au sens de l'article 2 et juges de paix; 573.1(1)(d) publication or broadcasting / communication; 573.1(3)(a) split into (i) and (ii) in English, undivided in French; 573.1(3)(e)(ii) jurisdiction to try the offence / compétence; 573.1(5) express 'if an application for review is made' only in English; 573.1(6) except that / sous réserve de prorogation; 573.2(1)(b) review or appeal / recours en révision ou un appel; 573.2(2) confinement / incarcération. Source window recorded as [2003-01-01, 2026-07-21] from the pinned XML in-force metadata; the 1999 amending Act was not independently read. Reviewer of record: rules-block drafter, Grok Bot working for @chorlacher, 2026-12-18. No independent second reading is recorded yet. Claim issue: #1651 (filed 2026-12-18 after the earlier claim #1643 by IntoTheDerk was released by the claim-cap check and closed as not planned). Statement hash: stmt-2549595d.",
+      "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; Criminal Code C-46 English and French; point-in-time 2026-07-18, XML current-date 2026-07-21; EN SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518; FR SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+      "date": "2026-12-18"
     },
     {
       "act": "Criminal Code (C-46)",
@@ -6070,6 +6088,24 @@
           ],
           "statementHash": "stmt-e0f39e28",
           "clearsJudgementQueue": false
+        },
+        {
+          "layer": "second-reading",
+          "who": "Independent lawyer agent, OpenAI Codex GPT-6",
+          "date": "2026-12-18",
+          "sourceVersion": "855cdfc65207a6906c414e09a77d7f93267c5356; C-46 EN/FR point-in-time 2026-07-18; SOR/2002-416 EN/FR current-to 2025-07-24",
+          "scope": "17 rules × 8 judgment fields, bilingual C-46 Part XXI.1 ss. 696.1–696.6; point-in-time 2026-07-18",
+          "found": "136/136 fields ok; 0 wrong, missing or contestable fields. Four gap calls record closure and commencement limits. One T1 accounting flag is the false positive already adjudicated in the block notes.",
+          "artifact": "verifications/cc-appeals-miscarriages/openai-codex-gpt-6-2026-12-18.json",
+          "artifactSha256": "f62238089fa70209746607fdb8c1216df28e5fa1caa32a58393de5480eaf6303",
+          "notChecked": [
+            "case law",
+            "guidance divergence",
+            "provisions outside the closure",
+            "versions after the pinned date"
+          ],
+          "statementHash": "stmt-e0f39e28",
+          "clearsJudgementQueue": false
         }
       ],
       "comparators": "not-applicable",
@@ -6265,6 +6301,22 @@
             "case law",
             "Criminal Code Part XXVIII Forms 10.1, 17, 18, 25, 29.1, and 38",
             "provisions outside ss. 704-708.1"
+          ]
+        },
+        {
+          "layer": "second-reading",
+          "who": "independent cross-family lawyer agent: OpenAI Codex GPT-6 Luna",
+          "date": "2026-12-18",
+          "sourceVersion": "Justice Canada laws-lois-xml snapshot 855cdfc65207a6906c414e09a77d7f93267c5356; C-46 EN/FR both lims:pit-date 2026-07-18 (expected 2026-10-29 per prior verification); source-version mismatch, substantive review withheld",
+          "scope": "Source-version preflight and mechanical layers only; 0 of 25 rules and 0 of 200 fields substantively judged",
+          "found": "No substantive field findings. Review refused because the pinned EN/FR XML pit-date (2026-07-18) does not match the 2026-10-29 source version recorded by the prior verification. Rule generator, golden, counts, accounting, and applicable comparator checks pass.",
+          "artifact": "verifications/cc-attendance-process-b/openai-codex-gpt-6-luna-2026-12-18.json",
+          "notChecked": [
+            "French version",
+            "case law",
+            "guidance divergence",
+            "provisions outside the closure",
+            "versions after the pinned date"
           ]
         }
       ],
@@ -7193,20 +7245,94 @@
     },
     {
       "act": "Criminal Code (C-46)",
-      "claimIssue": null,
-      "claimedOn": null,
-      "holder": null,
+      "claimIssue": 1633,
+      "claimedOn": "2026-12-18",
+      "holder": "richardsondx",
       "id": "cc-summary-appeal-transcript",
       "landedOn": null,
-      "notes": "Unclaimed child of Steward-approved split on retained claim #1512, from cc-summary-convictions under #975 (published parent statement hash stmt-972498b6).",
+      "notes": "Completes Part XXVII §§829–838 under retained #1512 and #975. Restores IntoTheDerk’s original draft from commit 19307592 under the active claim. 24 rules, 6 priority edges (3 internal), 36 definition links, 37 prose conditions, and 25 Lean golden assertions. The separate initial and integration readings remain recorded. The latest independent scope reread cleared 56 fields in 7 changed records, with 17 unchanged. The three bilingual reservations and the external S.C. 2019, c. 25, ss. 357–358 transitions remain documented. English accounting retains the whole-section §831 definition flag accounted for by its custody-expedition companion. French accounting reports zero flags. No typed formulas. Statement hash: stmt-4860c964, from claim issue 1633.",
       "scope": "Part XXVII, ss. 829–838; Steward-approved split on retained #1512, Ref #975.",
-      "status": "unclaimed",
+      "status": "done",
       "title": "Summary appeal transcript and hearing",
-      "updated": "2026-12-17",
-      "verifications": [],
+      "updated": "2026-12-18",
+      "verifications": [
+        {
+          "layer": "pipeline (Layers 0 to 2)",
+          "who": "OpenAI Codex (GPT-6 Luna), drafting agent and reviewer of record",
+          "role": "drafting agent and reviewer of record",
+          "model": "OpenAI Codex (GPT-6 Luna)",
+          "date": "2026-12-17",
+          "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; C-46 EN eng/acts/C-46.xml (SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518) and FR fra/lois/C-46.xml (SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679), point-in-time 2026-07-18/current-to 2026-07-21; S.C. 2019, c. 25 EN/FR amendment XML hashes c49e501565b9d3e4f50efbc7c7a7cfc71d55217c57d8a67d3ccc78c77566395b and 777bc90b3bd40abc05ce3c3f87703027833b212eaa27bc05048770635bd6746f.",
+          "scope": "Original 24-rule contributed draft covering Criminal Code Part XXVII §§829–838 at the pinned source.",
+          "found": "Original generation, source, committed golden and counts checks passed. The recorded original pre-draft cases remain in the preserved slice. See the current PR for the corrected export and integration checks.",
+          "artifact": "tools/rules_cc-summary-appeal-transcript.py; CaLaw/Rules/CcSummaryAppealTranscript.lean; results/cc-summary-appeal-transcript-rules.json; verifications/cc-summary-appeal-transcript/",
+          "notChecked": [
+            "Case law interpreting the grounds and final disposition concepts",
+            "Provincial and territorial court rules and their time-computation provisions",
+            "Versions after the pinned source snapshot"
+          ]
+        },
+        {
+          "layer": "second-reading",
+          "who": "OpenAI Codex (GPT-6 Luna), separate blind second reader",
+          "role": "independent blind second reader",
+          "model": "OpenAI Codex (GPT-6 Luna)",
+          "date": "2026-12-17",
+          "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; Criminal Code C-46 EN/FR, point-in-time 2026-07-18/current-to 2026-07-21.",
+          "scope": "24 of 24 rules, 288 of 288 field occurrences across id, sectionLabel, provision, kind, actor, statement, conditions, overrides, quote, defLinks, amounts and formula; blind packet limited to corrected data, statutory text and docs/rule-shape.md.",
+          "found": "Final re-judgment: 288 applied, 0 sustained, 0 not sustained. Initial sustained corrections and their fix cycle are recorded in verifications/cc-summary-appeal-transcript/second-reading.json. The interpretation questions in ss. 829(2), 830(2) and 830(3) remain expressly reserved in the corrected rules.",
+          "artifact": "verifications/cc-summary-appeal-transcript/second-reading-final.md and second-reading.json",
+          "notChecked": [
+            "Pre-draft definition closure/gap inventory, excluded by blind packet limits",
+            "Case law or sources outside the supplied statutory text"
+          ]
+        },
+        {
+          "layer": "second-reading",
+          "who": "Separate OpenAI Codex GPT-6 reviewer",
+          "role": "independent corrective reader",
+          "model": "OpenAI Codex GPT-6",
+          "date": "2026-12-18",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, paired Criminal Code C-46 at 2026-07-18",
+          "scope": "Exact corrected 24-rule export for §§829–838 against pinned English and French sources.",
+          "found": "All 24 anchors matched, six priority edges, 35 definition links and 39 conditions verified. Corrective review cleared the changed §831, §832, §835 and §836 records.",
+          "artifact": "verifications/cc-summary-appeal-transcript/steward-corrective-reread.md",
+          "artifactSha256": "0147e14f0174b999a9f3f3e3bf09f843ef2df69bb21962b4c39dcf900c6bc1f8",
+          "statementHash": "stmt-4860c964",
+          "clearsJudgementQueue": false,
+          "notChecked": [
+            "Applicable court rules and individual appeal outcomes",
+            "Competing interpretations outside the reserved bilingual overlap"
+          ]
+        },
+        {
+          "layer": "second-reading",
+          "who": "Separate OpenAI Codex GPT-6 Steward reviewer, bilingual corrective reread",
+          "date": "2026-12-18",
+          "sourceVersion": "Justice Canada C-46 and I-21 EN/FR, revision 855cdfc65207a6906c414e09a77d7f93267c5356; C-46 point-in-time July 18, 2026.",
+          "scope": "All 56 fields across seven revised records with 17 records confirmed unchanged.",
+          "found": "Clear on all five scope finding groups and exact corrected rule data.",
+          "artifact": "verifications/cc-summary-appeal-transcript/steward-scope-corrective-reread.md",
+          "artifactSha256": "ea73586ed5f89d1fd4fa3bfc1e1b8dae684db9592dcd297116f978a81894679b",
+          "notChecked": [
+            "Applicable individual court rules and appeals",
+            "Reserved bilingual and version-specific cases",
+            "Independent cross-family credit"
+          ],
+          "statementHash": "stmt-4860c964",
+          "clearsJudgementQueue": false
+        }
+      ],
+      "comparators": "not-applicable",
+      "boundary": "not-applicable",
+      "properties": "not-applicable",
       "dependsOn": [
         "pilot-cc",
-        "cc-summary-conviction-commencement"
+        "cc-summary-conviction-commencement",
+        "cc-appeals-supreme-court",
+        "cc-foundations-general",
+        "cc-jury-prior-convictions-jurisdiction",
+        "cc-jury-qualifications-empanelling"
       ]
     },
     {

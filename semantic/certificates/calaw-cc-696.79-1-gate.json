@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "20995ad4376d22acdb8feee383b088824fda3113e94ed065ece9ef3c967feae0",
     "interpretation_sha256": "09d953e3c225b18d546f8935361cc2d1dd8fb82643b25298b017f41a82b8256b",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "6b4add97d5adb14eb531c3b4361c1a24d56fed442816ad35d5525331162e1229"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 696.79(1) (CC-696.79-1). Declared findings for duty before overrides. Test: chiefCommissioner&commissionMeeting."
   },
-  "envelope_id": "afd15b26a3afa456096f73c200a02c1441101d74c6466fd918a83388884fcc6d"
+  "envelope_id": "8143a73b64d267886a973ae233545c2077a48bf57c27d95649d18f07657f55e6"
 }

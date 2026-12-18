@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "278fde5826c130f82784aee72ca77c25ad7dba3c2fc529991619dcc5fa963fe7",
     "interpretation_sha256": "41176fe173cea56e504af41ee84c5873724e416933d150ae0fdb66e11aae09d0",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "b4663cdf15f47c9bf34029b1719a47b26111767c35345c869299f371de7d256e"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 762(2) (CC-762-2-CLERK). Declared findings for definition before overrides. Test: partXXV&officerInApplicableColumn."
   },
-  "envelope_id": "7ed6701faf138a29f75e14078446b1636ea9ca67ab1425fd16dbd90154000401"
+  "envelope_id": "5401da8c6024d1496e2b7c9a808e9e5c7dc8700a966c2be55d96d080456fe776"
 }

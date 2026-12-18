@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "686f7cc6d5541abd945be2d63b3644fce37e16cd65373bccac6595f9d1135aa7",
     "interpretation_sha256": "bdcbdfdc8264e32c44345e56ecb76f0f5c0daf6f79e3755d3bfa4a3bb4d48e39",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "9caddc9d6404b123f0fe2bbb16240609e90b19835f06aee8feb56b8b0725a779"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 321 (CC-321-CREDIT-CARD). Declared findings for definition before overrides. Test: cardOrOtherDevice&issuedOrDistributed&qualifyingCreditPurpose."
   },
-  "envelope_id": "f37d779eb6485bb9d77c04e1aef3ed18b3f1134f3853c74d3451ca23f86595ca"
+  "envelope_id": "b4d7501465ef8010044cb7067dd55a9acd22180541e4bf2791fb7c8cc25a6ab2"
 }

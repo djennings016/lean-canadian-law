@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "4627a931746db5d2bb5924fc32cb483a7278a4f8c2a4cbeb51eb76b7a8da8a0f",
     "interpretation_sha256": "ba2620afb6d39ad20df073072c6af82491be9a935712d4bc4585317fca2e84bc",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "031a6aa9abba708423961dc7c9e82085e61e57ae4faf76cde08b4e5f837fdca8"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241.31(3) (CC-241.31-3). Typed condition before overrides. Test: ministerConsidersRegulationsNecessary&regsCoverMonitoringProvisionAndCollection&regsCoverUseAnalysisAndInterpretation&regsCoverProtectionPublicationAndDisclosure&regsCoverDisposal&regsCoverClassExemptionsFromS241_31_1_To_2."
   },
-  "envelope_id": "1c9d6e5dff51154837064d96e70e707b2e9c9e9f909d2f438f5ad237daef46cf"
+  "envelope_id": "1f7d0a7619ddabebd194ab9606f9cc8485f3454759e2f5422d921e7889e1f8bd"
 }

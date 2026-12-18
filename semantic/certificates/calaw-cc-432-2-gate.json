@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "bbb8161c8ae13ebecb2dc47d567029ffb54dc377732fdbe7d4b815a0342213b0",
     "interpretation_sha256": "8df1a7e283ef3bc0a6d341671e3bad2d70f6edf42875257b7c737e2b47c588ae",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "cd598679b6a68e12ae8cc7940b47505394d384a340abceb93302a560eb562b24"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 432(2) (CC-432-2). Declared findings for prohibition before overrides. Test: p1&p2&p3."
   },
-  "envelope_id": "30f2f92bc06883b699cf1f6e0039c8e0eab10bb909c2340291a8d845a36920cb"
+  "envelope_id": "bd00eef3f6a2b596f550ab098e1711af5dd8d5f85f0c0a4ffb1e39549f48845f"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "496f165afd624db7edac01047ec677c3fcd253df49fcba3f4da9eb3a42d2a2b8",
     "interpretation_sha256": "d0a399de588204af6bb48f46b9536c8693de575e97ffdcb2f636ea9c808bae02",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "96316d474ebe6ed8fd58885b2488593b916ffa10966b2ce9f8f9903b5357de31"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 744 (CC-744-ARREST). Declared findings for duty before overrides. Test: p1&p2."
   },
-  "envelope_id": "397d01b398fd1bc0bbc2363671dac142cfa974538b078db67cb608e98b32651e"
+  "envelope_id": "711bd7251ba8d82ff518eec1482de9ff8a36368a4606bc95bca03a56d1d2de81"
 }

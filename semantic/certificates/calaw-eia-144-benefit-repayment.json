@@ -85,7 +85,7 @@
   "freshness_inputs": {
     "source_sha256": "ba4e8ed99a2f22788a0974bef277eb43aed707c2295c06688ef01a0fff350e5a",
     "interpretation_sha256": "3d6bfe4b1fa5692c1b6c2ef2a5bdb616ef5b1b1a3ff2dcecc8674bd29fe27f76",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1d2cb01815dc7515d1e88546321b5ee047b1f3f7f8cba26b178902a44ae87105"
   },
@@ -190,5 +190,5 @@
     "dependencies": [],
     "expected_scope": "The section 144 definition of benefit repayment as the amount determined under section 145: subsection 145(1) on its own condition, unless subsection 145(2) excepts the claimant. Uses supplied benefits, income, maximum yearly insurable earnings and week count."
   },
-  "envelope_id": "b8eef6e9c988ea95b14cfef0e75ba96c486bbaa43cecb4de57bbd78d1edd355f"
+  "envelope_id": "c6d40a0fba2aa4b1d32c1a17e8fdcd6dbc5c0b5d71452055088d0519e7a42dd6"
 }

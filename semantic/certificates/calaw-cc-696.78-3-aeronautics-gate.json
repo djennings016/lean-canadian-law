@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "b332ae8e3cf6b06ecb5a633cd5d090a0df14ed5dfc4fc0b3c3a498d70c0b1a65",
     "interpretation_sha256": "835ce8df4190e8c572ed1f69573cc0f112b6d8080b6bba9f58d8f718a4d36646",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "fcfe55f28f69a83faf8d36dd85c401908e5baf7ba128c5fa9ae903849d3546ad"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 696.78(3) (CC-696.78-3-AERONAUTICS). Declared findings for definition before overrides. Test: commissioner&aeronauticsPurpose."
   },
-  "envelope_id": "c611e8e03ccc61b75e1d340952bb55d0501c7bfd7c29343599a5274ffab244de"
+  "envelope_id": "c226c93d4dc4fd98e3c4e650ea89c3845bfe2869318a6749b1b0c68fbc58b2f6"
 }

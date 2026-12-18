@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "5e782fb34c9abd6d352ac72a3d3de73b5d8904b31671c87a4e434bcedcb70d52",
     "interpretation_sha256": "6896b94619d9ff76ac5d042a2a930aa5aa6c0098d073ffd34f7237059fc3b5bc",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "c4378455ab3588755f7ef31c713e28e72f11c53b4226c14a1e0c29a0107bd2b1"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 732.1(12)(c) (CC-732.1-12-C). Declared findings for power before overrides. Test: governorInCouncil&destructionPeriods."
   },
-  "envelope_id": "5b67261c7c2bcea0d1b898138cc9f0151bba616b604fb2ed55a222f91bdd70c9"
+  "envelope_id": "b6445ac4b1ec681aeefbf3f270651e28c0dbe0ab137be07d9f56c44a7e3b2321"
 }

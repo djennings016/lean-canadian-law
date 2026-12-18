@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "400be8eaaca81accb9d516c300bff4f0721531221e5fe510cd9e8b0b83c5e3fb",
     "interpretation_sha256": "ce4b1963ea02695e3dd4e6005ed8371765307ea0bcef232e5f9b883c6b7f393a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1be41235b5ba4a4b379cb2b64088d45211130e7d84ba95ff6dc6000678a95917"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 715.3(1) (CC-715-3-AGREEMENT). Declared findings for definition before overrides. Test: prosecutorAndOrganisation&complianceForStay."
   },
-  "envelope_id": "269b70821f9554448f4999943fe450ae2d319f0f2663663537f52f3c5a0da18e"
+  "envelope_id": "c5fbf673ed875ef14a9e5d175b99a474e327099b572a2f19736123a0427a25b3"
 }

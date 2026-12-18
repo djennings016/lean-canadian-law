@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a62451615b2f4e620e9e1972a51b394df574ff72061d7b8b87d3e83cb9ab8ee5",
     "interpretation_sha256": "8be999e808bf3b5ec2a2cdb0b64e8493d99790f60a17869ed68de3a7c8dbf04a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1ea85bc165c2e76dcc6eff2aeee099045bb1da297d88f940b3bd0f007bdefa1c"
   },
@@ -153,5 +153,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 718.2(a)(vi) (CC-718.2-A-VI). Declared findings for definition before overrides. Test: offenceDuringOrderOrRelease&(conditionalSentence|parole|statutoryRelease|unescortedTemporaryAbsence)."
   },
-  "envelope_id": "a96e3618d1cee7e6f75fe6265ee0a2afe3a5a093dcdba05a7e934ab0ab7f4051"
+  "envelope_id": "867c4d43396223a7eb2265dac219652e334530a360242474c4a7ebda0d93a3e5"
 }

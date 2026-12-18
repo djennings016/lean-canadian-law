@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "27faab3e53e5ca5491299c5be3627ac97cca58d9838a09b5e02d3382038aecdf",
     "interpretation_sha256": "c93cc007acc445d3a2f899dca62cf951d6b77deeef9af4bef01f2dac4974a43f",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "740c73e36a14a02ef0d2b3cc11e5207c7afaf7e782358b9a587e526d92029390"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 685(1) (CC-685-1-DISMISS). Declared findings for power before overrides. Test: p1&p2&p3&p4."
   },
-  "envelope_id": "9dc7680688fc9c3fc402b5e444d1a0f319893656fba29efcb31d0dfc8c055d25"
+  "envelope_id": "b56995ce570bb4210b0ceb5c669e46efca6a3d83dbe862a0cc7502962b68d85b"
 }

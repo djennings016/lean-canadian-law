@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "2b91f27f26ee015ef9c3cb6c8f2d24aa74ce0e70aafcbad403c936c9bf7e6265",
     "interpretation_sha256": "95dd08fcb35dee50382314579ba65230e2e325cdd7aae252479e0376442017d3",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "35440d2d1a338e085fcbbe7dddbcd739a49bd00b836450d0662fee5200bfc560"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Section 151(2) reaches a person on two declared findings: the information was obtained under subsection 151(1) and the Commission authorized the person. Not the Income Tax Act rules that then apply."
   },
-  "envelope_id": "9f29f0f6bc4d80607cbf89505614e6c55349ce1de3623451d0b5e8fba28d6e70"
+  "envelope_id": "7643594d8a8642c5e3f49ccfda5b6d719eb88d3ba727c0ab907292fc03893784"
 }

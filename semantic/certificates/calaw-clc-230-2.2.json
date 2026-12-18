@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "3f94cf904be35b26859bf231ee5f043aa20dce37b4d2836b38fed2567b5818be",
     "interpretation_sha256": "6e82292ef5e6807a1776c83ba581378280a326261e21b1bdfeb723da77ccbacb",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "8b08aae359c670d6a1d80fc3f880bfecea9095e0482b1c10d8574d26b4e55b23"
   },
@@ -188,5 +188,5 @@
     "dependencies": [],
     "expected_scope": "Check the outer deadline for the written benefits statement by route, using the notice day for combined notice shorter than two weeks."
   },
-  "envelope_id": "9fa69fbd263361778d34f8c539b867ab1e2d503556f64b1f4dda023995ed85e9"
+  "envelope_id": "9310877a66924a3d91e679074b8ca3774fe53492d1cf5044d836eab314798c3e"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "cbc224f07466644190c9047de7d84fed4e68848649a8e574a8d67ebbd122244f",
     "interpretation_sha256": "30f3ae856b2947f64841b5b2443f7559585cc2032aec494171ede00605ac2bf3",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "7fd30830d20f43b408e022f25e1977b1bf8ffd66227ea12d5ca3f51764c9fefa"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 780 (CC-780-ENFORCE). Declared findings for power before overrides. Test: p1."
   },
-  "envelope_id": "4b351022aaac33c73f6667684a4cba2b549d54cbdd6ba6cdc9fdc546d78b3832"
+  "envelope_id": "31e3f624ea0aed948efa174968b7f9eede326c2d76cecf07285d718bcc2ca140"
 }

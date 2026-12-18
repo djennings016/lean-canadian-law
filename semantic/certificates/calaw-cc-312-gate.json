@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6991f752640d39cffa7f120dee945418a2a92bcd35506bf44484e494d688aea2",
     "interpretation_sha256": "fd1bae76ebf3d4c8f4cd2076b6414444a29283b90711806505633ae8c3460445",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "0fd95fe77da1c611899df915ee3f5e8042349f80f682b7e184768aad2b37049e"
   },
@@ -154,5 +154,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 312 (CC-312). Typed condition before overrides. Test: (publishesOnInvitationOrChallengeOfSubject|publishesAsNecessaryToRefuteSubjectsDefamation)&believesMatterIsTrue&relevantToInvitationChallengeOrRefutation&!exceedsWhatIsReasonablySufficientInCircumstances&noOtherGroundForLibel."
   },
-  "envelope_id": "9dbef57ec0f86b9b91f6dbc138f186069e95accd7cd50f990a568836aabb87f6"
+  "envelope_id": "f2bbd54644e32d79c9b1b4de3b93bc0982d6225d3cff5cb9db771e44952d5abb"
 }

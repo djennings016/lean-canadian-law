@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "934814a70458ae49b1638ee1ce8c3b8111937eb49b31af90c214c66a61d9dcdc",
     "interpretation_sha256": "6bda3558ababd3c1092259532e7cdb814011afabbfdad6b3f8ae9382c82104cc",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "50675a1da33573c58ac10ceef5cc42a3148e5780f3df5b043565195a01f06606"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 672.63 (CC-672.63-DURATION). Declared findings for saving before overrides. Test: p1."
   },
-  "envelope_id": "45a64a5e5092df3b6018fc337270543f6ec8cfe9a45bfe057629c09f7d66f435"
+  "envelope_id": "498f3bb9bf2627c4e70f836a4f9c170e1c30a96f67867e90c53ef3f95567850a"
 }

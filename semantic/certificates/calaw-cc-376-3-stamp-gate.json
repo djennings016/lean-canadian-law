@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "b6de4ac741096ac6f47d6a8470f14b59b8a720fbf92ee682876a08b76e72275f",
     "interpretation_sha256": "3ed69cfb563aecf435e2e86d24875ca933e2e266ad4b2b72341579e77bf88ee8",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e0aa9c71f94e0db43f489e4d2e665b97fbdef68dbea0a720d7ed65f2feed72e4"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 376(3) (CC-376-3-STAMP). Declared findings for definition before overrides. Test: (impressed|adhesive)&governmentalRevenue."
   },
-  "envelope_id": "8a0eda2ce000c2afac1c45ed356fbbc3e0c4ad61c7be9148cca5c035e3975094"
+  "envelope_id": "ed32df423e8a90db233d57e9311c8b562ee130e6ec742c879eb501386d3b7099"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "2356d00e918f6c0fde0b67ff89490f7821636fbad389ea654a28d708c9bdd41a",
     "interpretation_sha256": "b8d1d5ecfb80713468ac42812d0fce619fdba2dca7933c5fb1b1d3809c7293ae",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1f6a84f6ab7a02ad8ae4b6ab4e2aa087483339f11af3ff991c6bb9bc14f00358"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Section 146(a): the legal representative files within six months after the day of death, where a benefit repayment is declared required and the claimant died in the stated period. The six months come from the record's own amount."
   },
-  "envelope_id": "640b3dcf7cdadb9ad9da05c657b9d485126e869e060c46fa5f96af20bbcae6b8"
+  "envelope_id": "5608a6b7ef8a165b65a34fc041a72bfef5e573d2a4d5b3d1be4c96e23f8448c4"
 }

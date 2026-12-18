@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "016ee1c49d13201d779d033f1ea50e3211bfa6b6622c24ec2fdc9bd463795287",
     "interpretation_sha256": "720d9a66c61718d78a6bd4229f6e54e69f7c3fa31a8cc0e301656ce6a638f1db",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "6093359112612df50c470bfbd9f92bb56280d10645b55287823d60ed53296a4e"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 238(2) (CC-238-2). Typed condition before overrides. Test: causesDeathByMeansInGoodFaithConsideredNecessaryToPreserveMotherLife."
   },
-  "envelope_id": "684dba57c605a0f16c45caecf1effb1d6d1711a33a817899950154afbc25ccda"
+  "envelope_id": "8ebf6280fbc48a453b0af79abc1477da0222d2f7542308a67a6f6a9b77e57c13"
 }

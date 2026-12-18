@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "555dfbef703122d4ae76da8d72a4fcf51c3266636b84c2663b78539acacfcbdc",
     "interpretation_sha256": "c9bcb18e0170145502eab06528a9a1739ad8e8e1be399a9a92ad82e85f5f3968",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "edba931db063bedbb17afe11336a58fa269f03933c54b3326dbab0c2d6659de6"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 366(5) (CC-366-5). Declared findings for exemption before overrides. Test: p1&p2."
   },
-  "envelope_id": "73b58538569948a89f4674f1f0387fd0faa976dd2a4753e1fbd14c7ce3a8a33c"
+  "envelope_id": "6c2f8031be7d555b4a69e0cbf1f340442a3a377e43a9468b3f8e13b945df1cdf"
 }

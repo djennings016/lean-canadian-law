@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a62451615b2f4e620e9e1972a51b394df574ff72061d7b8b87d3e83cb9ab8ee5",
     "interpretation_sha256": "fd23d0a7fbd3cdf8c9dceb97b2068ddf36dfcf3bd2ad2715eeeb656e73a27d8c",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "7d7323befd931486233110aa573606965a2c61c8e06c09fa096a4d2172158f72"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 718.2(a)(ii.2) (CC-718.2-A-II2). Declared findings for definition before overrides. Test: evidenceOfCounsellingOrInvolvingMinor."
   },
-  "envelope_id": "02f5d7d3ce162942ead9cedc2faef6476b624edb2fc8ecbcea2ba5fcb7da9219"
+  "envelope_id": "2981c447663b84e179db141eed278b764e7c8b0062ff6ba08b3c201d682f8bc2"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "22a260d8a2d3d9e2853c3c7b239811695ed4210012102962e203f1421c1d4998",
     "interpretation_sha256": "8a37271484db9b8b55965279d797bfb97c21ac7e1869b9261e0f4e51caa82541",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "faf0cd2437b532b1592a6d9ce716335783c3a15b578aab2f8bb7009d3f3ff0e6"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 674 (CC-674). Declared findings for prohibition before overrides. Test: indictableAppeal&!authorisedRoute."
   },
-  "envelope_id": "d9eba8ed56a9eaadb540bc6c4063a255616a250a5a3ca7362d6a34d2edb04b8c"
+  "envelope_id": "f61979620f8d92562e8ff54675bf1bcee40fac8eb728935229356efccf9b8b2e"
 }

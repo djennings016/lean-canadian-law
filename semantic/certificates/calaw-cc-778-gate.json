@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "7be8a67361ee38d809e1477498bf275e128ab9273e90a18bc90f6eda29f7d588",
     "interpretation_sha256": "4120a2b92b845920b06dcdca8b364ed3a9279abcad34b02869400b5ea182677a",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1dec2ea2bc57275435f8ee3f463793f3c26d2a3de3663655ad7d1655ea26df3e"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 778 (CC-778). Declared findings for definition before overrides. Test: p1."
   },
-  "envelope_id": "4e55c347396fd55d916eaa95fa308e3f6c90714e4e7563b2123487f6a3917df8"
+  "envelope_id": "a344f1c1a84baed5af8f36404f21b2ef28d84687acbb2bd468ea2ee656e1930a"
 }

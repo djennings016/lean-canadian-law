@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "2cd37b426c2b72ea81bc13dd8398f127a99e665e3bf098cac27c4fefe482c7dd",
     "interpretation_sha256": "41b9f9a61055b3970c1ac25852463a57525a73097efc50a7b2c82cd33ebc9314",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "477197b7a741b3bb98b787f96553642a63f6ad13deb63f88354135e734595bff"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 672.61(2) (CC-672.61-2-ECT). Declared findings for definition before overrides. Test: brainStimulation&inducedGeneralisedConvulsions&treatment."
   },
-  "envelope_id": "1b9478194d8a7113aca2ed067a14e60a9ab6018056dbaf534a5997b1b7a89c64"
+  "envelope_id": "89b2f92e4daa28334e0efb5dd6649c46de4a5c9a405f718a79f35aedd52c3ef8"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "d82ed0a15de496fbc23f493efcde29b450b1fe93eb40375af1f60bc808ddd7d0",
     "interpretation_sha256": "b7376e68760078363934ce5e854928bd1d8018f9971c743235939c85426af88f",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "8a179abdfa98e7d96ebf0abcd73c3118a80778f51fb7619fd8a4bd2b8ad80888"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 672.84(3) (CC-672.84-3-REVOKE). Declared findings for duty before overrides. Test: p1&p2."
   },
-  "envelope_id": "35d2967c6599335040e3b8d6562b2d7b98d9c3cef6139164f43f9b411be5ee85"
+  "envelope_id": "d64dd67be9ae40a0eb5ccc29bfabc623eca86b7e7c86c40284aa015009acd4d2"
 }

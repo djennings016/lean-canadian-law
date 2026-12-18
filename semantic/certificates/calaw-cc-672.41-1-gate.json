@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "2a61c84f62f7619ceb6cdf71fe311bf6ef566f8f15b98b688010fbdfabe424f6",
     "interpretation_sha256": "ce036e774ca4388b9a3c38fe7c294e427b7779121de68df8113b2df5a556f9a6",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "919033946c73272df17761202ba655f3c4afd334def045f1be1187e8407bbae0"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 672.41(1) (CC-672.41-1). Declared findings for definition before overrides. Test: chair&psychiatrist&otherMember."
   },
-  "envelope_id": "5928c61dffa670db2d52a3e31488491bc3e86b380fff148958159f667a9fc171"
+  "envelope_id": "eed4a52ae40db44da3b09e3aeb7d41da0f6ae7800a2df7accc889b6792c22a99"
 }

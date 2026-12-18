@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6d36e226ee05afc74e40682520fe6c61b4a955037f42757878a998c2f0eb296a",
     "interpretation_sha256": "072acd48dc4501b6b288028c6689d64b91d1639ba2608a9ab17a2111fcfbe9c5",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "f17492edebef7889f88479d1e481b05a72a2560ec494556fa4ad8e7d6a089053"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Section 145(4)(a): repayment within six months after the day of death, where the claimant is declared to have died after October in the year and before May in the next year. The six months come from the record's own amount."
   },
-  "envelope_id": "b12fa0b41f1ef916cb995fcccae81708a1b831f7df66133e097b4f9fab35e070"
+  "envelope_id": "202cb0230da11a11039c970fe8bb077ee1a37e44f873060a5eba95655daf5740"
 }

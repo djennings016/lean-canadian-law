@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "a51d3c0c70839bae669a7090c93458a59dc9e311001875eb7a5701e3475cc23e",
     "interpretation_sha256": "8de9d4bd83ad61111a5ab6a4431919ff516a4b8eacb516c81a9ac5703a867d49",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "15f9ea01524422c2cd15ab8e58b4855e262bfb2dde9ec8818bd46f3e7866b4fc"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 278.32(1.1) (CC-278.32-1.1). Declared findings for exemption before overrides. Test: (justiceAdministrationWithoutCommunityAim|permittedPersonalDisclosure|otherStatutoryException)."
   },
-  "envelope_id": "3725577184960468f4d6cee3e0f433821ef47fe3da29903745ff4739358e3af6"
+  "envelope_id": "6e460bdf36494dcb861aaf0f00ba2ec970c03249c7cbcf30c4eba7589aeeb3a7"
 }

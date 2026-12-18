@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "638d2d650342b6808b956cfe58f35f7a8e2a9027a4ca030014dff16afcc15a3c",
     "interpretation_sha256": "bc86ce5e497f143d60d7c6fb335c1fa95be694c164cdf6afa995a59d2847f269",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "c25eed84c84583e01737bde37a51052e7214604828ce06d81b2638b81ccbdd95"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 291(1) (CC-291-1). Declared findings for penalty before overrides. Test: bigamy&(indictment|summary)."
   },
-  "envelope_id": "6673c8e12015ef9060c8ab191a57ddfc1da0eb00fd09678bf8fd4b77c72c8f4b"
+  "envelope_id": "df7d83b6c3302c688db3608daa13f73115d71eddd5dd34810bc31caa7b1ab6e2"
 }

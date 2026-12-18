@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "4df68aa1396228a8a6a069bfeeb2f195999e6801aa1bf40724bc8bd28a28e2d4",
     "interpretation_sha256": "7b988c0c7af5fef17a0583c9029fce9cdba0745d6249e5d7a996b03143970b6d",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "52c83fb50dc037b015f6e26bdf842297090904eb30c5b13af6d04c0297b49efe"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 319(6) (CC-319-6). Declared findings for definition before overrides. Test: communication&mereDiscreditHumiliationHurtOrOffence."
   },
-  "envelope_id": "b2ff784355029128e863047bc2906013d1c744853c73f1f6c39d3cfd04b96b57"
+  "envelope_id": "2f148b6f33032216f893835cf48bd12b03356dfe0974be123aac25a11940f347"
 }

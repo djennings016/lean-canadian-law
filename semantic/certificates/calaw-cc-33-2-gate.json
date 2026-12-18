@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "5d30225b8acdfa094912e7526ae3026f4f85c2d533063c9d0e09a76945c60164",
     "interpretation_sha256": "697e3f61806018aa9a4aee684e6708ac78a5846976ef10ffb49138c5cb2c8feb",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "5aba6a87ec256236be9fb4c2cd55afad26757058a0e9545384ca5c19e91206df"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 33(2) (CC-33-2). Declared findings for exemption before overrides. Test: officerOrRequiredAssistant&deathOrInjuryFromResistance&performingDuty."
   },
-  "envelope_id": "f091e2ac7a90c6d7f2d2c349f5dfb8e94935f00bcaccf279e7aed3478a735f28"
+  "envelope_id": "b2bc0418a27870612ba1e98c44940fe2bf8289dab492f0ae7b9ee3eb90e252e3"
 }

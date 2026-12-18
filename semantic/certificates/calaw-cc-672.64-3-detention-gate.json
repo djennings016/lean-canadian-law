@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "98fe1813648d46095bf6c55b7f3bb96d3b49e5b7456831c3de813ce1814797cf",
     "interpretation_sha256": "ef9f52d5eaa8a073b589c77ea26a74160928ffef2eef037b6bd25910ebffdd7e",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1674996f86d8004f1e3b0034eec88c75f15c476be8e74992a5e20d5716d7fd89"
   },
@@ -147,5 +147,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 672.64(3) (CC-672.64-3-DETENTION). Declared findings for duty before overrides. Test: p1."
   },
-  "envelope_id": "fd608dd618e1e69f973f92e6a811fe3bf65451125375147c05159fdeb5c3459a"
+  "envelope_id": "fd77c36f52f7c021aac58f8fb9d0b15ec1d5d491e1de5de17518d713a134b28c"
 }

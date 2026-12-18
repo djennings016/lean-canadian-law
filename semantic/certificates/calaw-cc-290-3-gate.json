@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "ed63835941b6e68cafd782f7620619ba1361ec6c483445c40f431fff409d678f",
     "interpretation_sha256": "43e4fac4b95a6cc44294de4dc4d56823c78a3dc51d08449673993a2d73e5c3a9",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "dbd8b4354329e42ede15ec5fc2061f2b78c2da0723c5ceb326813d1a50f5ec3e"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 290(3) (CC-290-3). Declared findings for definition before overrides. Test: bigamyAlleged&localIncapacityIfUnmarried."
   },
-  "envelope_id": "f2910a43d8672a4dcc5f2fa13bf8e773d34bcd4c7acf31fcedfd8e965e97350b"
+  "envelope_id": "6de8e7dc9bf825dfbb6d7e4ed54a8daeda2fa77e60808af9406078e0d7133de4"
 }

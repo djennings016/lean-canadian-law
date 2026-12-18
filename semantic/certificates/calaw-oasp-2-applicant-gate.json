@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "84a7f42e3b8c42a539e7953b4ca13665e0a7536d80331b78699fc73b409677d9",
     "interpretation_sha256": "f88add9775178098c2d3ce79f07250281988c711d8ea3c93b2b8053cea37d8c8",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "2fc8e502d570d3ee64877960bceb9ba2c9b238900f82510e3c6184b806a29aee"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Old Age Security Act s. 2 (OASP-2-APPLICANT). English applicant status. Deemed receipt under the French provision is not independently decided. Test: applied | deemedApplied | applicationWaived."
   },
-  "envelope_id": "4d8a9588ebf7b91ab01bf192f945b79b08fd851f60e9ef036f6523d1c364922d"
+  "envelope_id": "39ecc0129ac66e7e3967786773c4c1e6536f5cfb5c671d663b163bec03d5524e"
 }

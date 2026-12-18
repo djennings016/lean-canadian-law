@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "46347b74227c527f4e54ef0ae9da0d3da58e6b7ff15e0433b236cab3c8ee8f00",
     "interpretation_sha256": "f4cc490a745ef72ab4013b2369a5bb52b9e3ea106cb92202f2ae68ca68ed7c4f",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "7e1399e34838d45561da4692a30e869dcb9b614153bd2add5ca110047cc1c724"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 672.1(1) (CC-672.1-CHAIRPERSON). Declared findings for definition before overrides. Test: alternate&designatedUnderPart."
   },
-  "envelope_id": "1ae0644226ee1da187f42ee43453da44b2c011566f8d4d4c8ec09ec98e593610"
+  "envelope_id": "9cbd6a3af17c63cc807cb8b68e2d9bf6c2d55aeadb3b1c4ff490eae6ca08512a"
 }

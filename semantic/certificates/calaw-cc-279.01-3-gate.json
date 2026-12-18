@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "d6c963a96ccb5f1869b8d81402c6ff5297c5876470cea76a532c0d6225892117",
     "interpretation_sha256": "ca30178974004086a32e5da7e5106eb4f49821d1aa78bf3882e9f1777117fbbb",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "0c48c344928205e27b4db373c58d61ff2242b5ddfe2e4aecdb1bd10c6edf31e4"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 279.01(3) (CC-279.01-3). Typed condition before overrides. Test: evidenceNonExploitedPersonLivesWithOrHabituallyInCompanyOfExploitedPerson&!evidenceToTheContraryPresent."
   },
-  "envelope_id": "d880ca8ccf1e1805dd3fa617e25b053ae0c9e765c7f33b52943c0917153e36a4"
+  "envelope_id": "dfe8617b6c49968e05396306d1339cab854053b6ab4dcd47cb06c50823a406b8"
 }

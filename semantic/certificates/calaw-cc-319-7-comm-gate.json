@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "0e6508cb804e1025051854cad8d391631b472f7752f421bc5d410afce3cfc1f2",
     "interpretation_sha256": "c4a6b3c81ccb8c83e71d73d82c5b212d9f38f9fdcab8d59d9c91bb50d21c3ff7",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "d665510bda4364b01d5f1df149a0388c4cfb233a3d79b60aa13d6295f0d501d6"
   },
@@ -151,5 +151,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 319(7) (CC-319-7-COMM). Declared findings for definition before overrides. Test: (telephone|broadcast|otherAudibleOrVisibleMeans)."
   },
-  "envelope_id": "2234f5c4644409fa184ea1d6993bc444c42945f21d334e0364f9b8b452d262c7"
+  "envelope_id": "2785fa3dc8c90fdc54ebbac72054797b37db867c478c5848ddad5927f1a6199d"
 }

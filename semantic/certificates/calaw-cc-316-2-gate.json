@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "b3d6703caf7e368a50e15bb64a710fd2cd1f8caee596f6ed1b177636b99b2cf2",
     "interpretation_sha256": "75f1b7d8229b4c4db0a463d18055164e98462d1952b32e28f557b14890328174",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "954cd207e6dc9f2f8df7681a4840cd95708cdbddd55d164e29cb942286ccea55"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 316(2) (CC-316-2). Typed condition before overrides. Test: accusedAllegedToHavePublishedDefamatoryLibel&courtSatisfiedMatterInLegislaturePaper."
   },
-  "envelope_id": "a0575d55366b39f13a83b616b25de8d6916bfce6f7773b6d8c2206f91f3ad2b7"
+  "envelope_id": "42beced071e0a9554f1d0d139bf6ea37b85ea88bd17c8ed454718266e2800085"
 }

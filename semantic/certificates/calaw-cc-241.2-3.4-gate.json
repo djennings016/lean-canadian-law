@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6df9448d5bdeae62d02a4d5ea6023cb975a9ae157b9594d0b72aa1875acf3bb2",
     "interpretation_sha256": "1ad6f39e765dd0af6e74cf10575b1da49c20d82b8dcfcf34639960a210663cde",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "22cfd9c4e1d2fa85bc7b7da43719a79d9b21f89c755ae674ea24e79302cd56de"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241.2(3.4) (CC-241.2-3.4). Typed condition before overrides. Test: demonstratesRefusalOrResistanceByWordsSoundsOrGestures&!wordsSoundsGesturesInvoluntaryResponseToContact&maidProvidedOnBasisOfAdvanceConsentS241_2_3_2_a_iv."
   },
-  "envelope_id": "fd9291a7841cc1c5050c152749034cba7d6cc863817e6154820111082e6642e7"
+  "envelope_id": "9abed817c391ceec3ead079b7ae23c4a6713a2b54701700f235e39be446a1a6a"
 }

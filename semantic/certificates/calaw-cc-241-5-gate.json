@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "6331169ae09950f85c04a7c8bb81cf9019c60d9dad8ac6ccc7ff4c6c9439984e",
     "interpretation_sha256": "1fba7a92abac8bb1ac7e46c4d33d538b93528266af4791559dc30b21d540b823",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "661bccf9170f9cbac076fbc8273e76bf5ad96eabc5744d16dd7aa01d472581c7"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 241(5) (CC-241-5). Typed condition before overrides. Test: actsAtOtherPersonsExplicitRequest&purposeIsAidSelfAdministerPrescribedMaidSubstance&maidProvidedInAccordanceWithS241_2."
   },
-  "envelope_id": "f7ee04d82e1510c91ca65b0796cfc375decd0bdf9f5b9536ba19764581a61b16"
+  "envelope_id": "de0fe462ffe4005b76be0d8b2961df66b6db47a548d280dc09975b630686ea4c"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "e758b53cfef4bd02a16adc399f6f3f37fc3ec00d12a7da9eac07ac9fc31317b3",
     "interpretation_sha256": "fabd7fd3db8f0316e0d8d8a22f944da0f12cf6c48a2f2321f75c5c623e5a1a42",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "dfe6ac217cdbef4e8516654c235d95185720ee67ec24dd623b6c1830662f17a5"
   },
@@ -148,5 +148,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 700(1) (CC-700-1). Declared findings for duty before overrides. Test: subpoena&attendanceForEvidence."
   },
-  "envelope_id": "0322737878354237e56d1363cea02c430ecf812a43df6b9b65318cd5adaaa2c6"
+  "envelope_id": "4fb0e5ea1c11c72a48db2da1afa94fe87048ce60ba5d1fb9ed45543a52679bc0"
 }

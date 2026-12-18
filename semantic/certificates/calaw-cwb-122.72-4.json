@@ -85,7 +85,7 @@
   "freshness_inputs": {
     "source_sha256": "8582cb9061173ed154d2d450fcc941958170e5c84a1bd4aa6b7fb558bd85209c",
     "interpretation_sha256": "a9afd4f3a1c9434da7097bba28d021538dde68157709a318b01e0a1b561adecf",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "b71d355101bcfa2b300fb024b94ee79471421f5047f9fd6b1663cd20aeaea9b5"
   },
@@ -158,5 +158,5 @@
     "dependencies": [],
     "expected_scope": "The ordered schedule is July and October of the given taxation year, then January of the following year."
   },
-  "envelope_id": "cc7537542dfdc146c6c36a6d71294a9f208e97b50f6fd21c923cfc57bd41a37d"
+  "envelope_id": "472b2de3bf5ec4143aae04b9187e137d2db5f644753514fd8dabefcc5768f47c"
 }

@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "be7ca3ba2388682552159673116ff4c946c1d7f92e4b4ea476eaf78289fac3f5",
     "interpretation_sha256": "91f2ae014465e19d2cb450fc3a8a799cb9fd1936f7d2783991f9d46c8e49213e",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "fc66dc40116b4fb8da3b1736db29f49a7baeb6aaf14a4ec0f0d34c9d47944ec5"
   },
@@ -152,5 +152,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 244(1) (CC-244-1). Typed condition before overrides. Test: dischargesFirearmAtPerson&(intendsToWoundMaimOrDisfigure|intendsToEndangerLife|intendsToPreventArrestOrDetention)."
   },
-  "envelope_id": "bfa1cf6386d594f9df3f54f13211955ef95403e77c50c694365fee3fd747b3be"
+  "envelope_id": "d5334a42635a885209d0279487f54fc3b21aa3bf0ba1c82b31a583df632bf3f6"
 }

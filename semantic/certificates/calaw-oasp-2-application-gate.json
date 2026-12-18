@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "84a7f42e3b8c42a539e7953b4ca13665e0a7536d80331b78699fc73b409677d9",
     "interpretation_sha256": "a13ebf4b3904373b57ff0094db95c7c34c626d7f78c65b2620abed9c77ebed6b",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "e541c61b799bd0451be4bd898ba70a945b9e9fc29e58ff157612bf87c5f1e910"
   },
@@ -150,5 +150,5 @@
     "dependencies": [],
     "expected_scope": "Old Age Security Act s. 2 (OASP-2-APPLICATION). English-only defined term. The French text is pinned for context. Test: applicationMade & forBenefit."
   },
-  "envelope_id": "95df365d6c76225ed0001191f09d3d9eabaa4fef8eb8c8ce96773ad0a3735422"
+  "envelope_id": "2685e68924a25df01e5fca7f93fd1d792bbef2b7a5dc7c207cc7b6963dca523b"
 }

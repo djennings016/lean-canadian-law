@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "97455593bae585644844f330e034b485e433bc553b8a5f561fce55de8bb25bdb",
     "interpretation_sha256": "6622bad8f722f0a6f0499d9b292dd13058fa6a2cfb6ad2825608f879a6cbfabf",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "1a837ecb4a6446cfe716880dcd229753b233a0a5a3e440f04151fd6a085b1b23"
   },
@@ -157,5 +157,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code s. 7(3.73) (CC-7-3.73). Declared-finding interpretation of the definition before overrides. Test: foreignFinancingConduct & (canadianShip | canadianAircraft | citizen | statelessResident | laterPresent | coveredCompulsionPurpose | coveredFacilityPurpose | coveredCanadaOrCitizenPurpose)."
   },
-  "envelope_id": "633b352cb6f0bf7f4975a6a65e36ea44923d45b23de0f1b407d2b0d5687a8b5b"
+  "envelope_id": "906a5d0f27baa7b6d64b2220ed88e3bede67753c28d21c3c84d8c1d4ff13c833"
 }

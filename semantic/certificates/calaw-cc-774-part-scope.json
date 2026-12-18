@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "c983acb51a15471873916d87ca805465d9e73d2e90738915179467aa2481a20f",
     "interpretation_sha256": "b885bc44bf825a4f490244684456a15d9ed62c66d5f942de23b4502934cc9e2b",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "ccb70b75c4c2bbd486a98fa00ab404232fa5543b76aef191ce7886d02d7a757e"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Section 774's stated scope on a declared criminal-matter finding and one recorded route. Not whether Part XXVI reaches any other proceeding."
   },
-  "envelope_id": "c22ddb4af5418f80286cd5c4dcb68217f5064b90558f9c9113c9db3bbdb0c3d4"
+  "envelope_id": "374f6a06ef25e6fec896a1366cde6f91e84b16ed5a52f31918e8bbd9275335d9"
 }

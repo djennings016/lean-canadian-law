@@ -84,7 +84,7 @@
   "freshness_inputs": {
     "source_sha256": "2cd37b426c2b72ea81bc13dd8398f127a99e665e3bf098cac27c4fefe482c7dd",
     "interpretation_sha256": "5cb75a10f7ff39a8ea7bb7b14538f37b55adb137bce777300058c54455953fce",
-    "declaration_fingerprint": "cc269340f43e3e260b0e99afe44c1d7c3c609350781fc0b4456e494f6acbe1d0",
+    "declaration_fingerprint": "797b241341cae9af5d946658ffa4fafd9165ffcdc9731363f9936b5c4ca15c67",
     "toolchain": "leanprover/lean4:v4.23.0",
     "binding_sha256": "7c03ed05d0133167aa210a9543ef8c458dcf37336deca59037234acc3454cb30"
   },
@@ -149,5 +149,5 @@
     "dependencies": [],
     "expected_scope": "Criminal Code 672.61(2) (CC-672.61-2-PSYCHOSURGERY). Declared findings for definition before overrides. Test: brainAccess&(tissueInterruption|coveredImplant)."
   },
-  "envelope_id": "45cdbe1b3e666ea58489790165ef9be0a5fb6dfbfbb026051a648d425a6f96fe"
+  "envelope_id": "7194bc31f0c032b90584c508bc216b53f34a67992ff33a57afc1700005ed77fd"
 }
