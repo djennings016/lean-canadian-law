@@ -1747,3 +1747,19 @@ entité »), so the two wordings are distinct in the same section.
 Check: partly mechanical. Flag any rule whose source uses "such a" or
 "such an" (« un tel », « une telle ») where the rule uses "that" for
 the same noun, then read both official texts.
+
+### 103. A negative deeming rule classified as a saving because it contains an exception
+
+A rule that deems an amount not to have been paid is classified as
+`kind="saving"` because it contains an internal exception, even though
+the provision preserves no right, power, status, or liability. Instance:
+Income Tax Act s. 122.72(3)(b) (`CWB-122.72-3b` in `ita-cwb`, Finding
+#623, fixed in PR #624), which deems subsequent-month advance amounts
+not to have been paid to the extent they are included in the amount
+consolidated for the particular month. The phrase "except for the
+purpose of this subsection" limits that deeming rule; it does not turn
+the rule into a saving. Check: no complete mechanical form. Compare the
+operative effect of each rule with its `kind` in both official texts;
+for a provision containing an exception and a deeming, check separately
+whether the exception preserves a right, power, status, or liability or
+merely limits the scope of the deeming.
