@@ -4482,25 +4482,38 @@
       "claimIssue": 1653,
       "claimedOn": null,
       "landedOn": null,
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "statementHash": "stmt-4fa0e5e3",
       "dependsOn": [
-        "pilot-cc"
+        "pilot-cc",
+        "cc-appeals-supreme-court",
+        "cc-jury-prior-convictions-jurisdiction",
+        "cc-jury-qualifications-empanelling",
+        "cc-preliminary-inquiry-jurisdiction",
+        "cc-jury-indictment-preferral"
       ],
       "comparators": "not-applicable",
       "boundary": "not-applicable",
       "properties": "not-applicable",
       "verifications": [
         {
+          "layer": "second-reading",
+          "who": "Separate OpenAI Codex GPT-6 Steward reader, bilingual source-first",
           "date": "2026-12-18",
-          "model": "google/gemini-4-neon",
-          "family": "google",
-          "kind": "second-reading",
-          "verdict": "pass",
-          "artifact": "verifications/cc-trial-re-election-consequences/google-gemini-4-neon-2026-12-18.md"
+          "sourceVersion": "Justice Canada C-46 EN/FR, 855cdfc65207a6906c414e09a77d7f93267c5356, point-in-time July 18, 2026, current to July 21, 2026",
+          "scope": "Original 11-record review and all eight fields of five revised records and one new record, with six records unchanged.",
+          "found": "Clear after correction of scoped deemings and requirements, exact bilingual source checks, and landed provider closure.",
+          "artifact": "verifications/cc-trial-re-election-consequences/steward-corrective-reread.md",
+          "artifactSha256": "88419d588e17381d5d8951aa4d711f551492449959d0afe0fc60366080ac64b6",
+          "notChecked": [
+            "Case-specific applicability at predecessor and savings boundaries",
+            "Independent cross-family credit"
+          ],
+          "statementHash": "stmt-4fa0e5e3",
+          "clearsJudgementQueue": false
         }
       ],
-      "notes": "11 rules across Criminal Code Part XIX ss. 563, 563.1, and 565 (pinned XML 2026-07-18 / current-date 2026-07-21; repealed s. 564 and s. 565(1.1) excluded and noted), 6 body-anchored override edges (2 internal Nunavut displacement exceptions on s. 563.1(2) targeting 563(a)/(b), 2 subjectTo amendment edges on ss. 563(a)/563.1(1)(a), and 2 deeming edges on ss. 565(1)/565(2)), 4 encoded definition links (CC-2-PROVINCIAL-COURT-JUDGE, CC-2-JUSTICE, CC-2-CLERK, CC-2-IND), and 2 Lean combination theorems. Preserves EN/FR bilingual wording differences in ss. 565(3) and 565(4). Standard top-level rule array exported to results/cc-trial-re-election-consequences-rules.json (sha256:63499dbaacf22a3a). Independent blind bilingual second reading (google/gemini-4-neon) passed 11/11 rules and 88/88 fields with 0 defects. Statement hash: stmt-4fa0e5e3 (Steward-approved child split recorded on #1342, Ref #975; filed in claim #1653)."
+      "notes": "12 rules across Part XIX ss. 563, 563.1 and 565, seven override edges, 13 definition-link uses to four landed provider IDs, three Lean combination theorems, and 20 prose conditions. Repeals at s. 564 and s. 565(1.1) are scoped source metadata. Paired Justice Canada XML verification, two discrete s. 565(2) deeming effects with conditional nonrequest and independent re-election permission, and the scoped 2019 commencement and savings are recorded. The original Gemini receipt remains historical. Rule export SHA-256 3c4793ccf21269f0344f4b717bef05033726d1fdd00f4298fe29b6c8dc12645e. Retained #1342 and #975. Statement hash stmt-4fa0e5e3, claim #1653."
     },
     {
       "act": "Criminal Code (C-46)",
