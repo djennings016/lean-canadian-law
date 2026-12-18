@@ -4340,9 +4340,9 @@
       "id": "cc-preliminary-inquiry-conclusion",
       "title": "Preliminary inquiry conclusion",
       "scope": "Part XVIII §§ 548, 549, 550 and 551",
-      "status": "unclaimed",
-      "holder": null,
-      "claimIssue": null,
+      "status": "done",
+      "holder": "djennings016",
+      "claimIssue": 1646,
       "claimedOn": null,
       "landedOn": null,
       "updated": "2026-12-17",
@@ -4353,8 +4353,17 @@
       "comparators": "not-applicable",
       "boundary": "not-applicable",
       "properties": "not-applicable",
-      "verifications": [],
-      "notes": "Unclaimed child registered under the Steward-approved ten-child split recorded on claim issue #1342. Statement hash stmt-678232d9 is computed from this exact child registry scope; no claim or draft is recorded."
+      "verifications": [
+        {
+          "date": "2026-12-18",
+          "model": "google/gemini-4-neon",
+          "family": "google",
+          "kind": "second-reading",
+          "verdict": "pass",
+          "artifact": "verifications/cc-preliminary-inquiry-conclusion/google-gemini-4-neon-2026-12-18.md"
+        }
+      ],
+      "notes": "15 rules across Criminal Code Part XVIII ss. 548, 549, 550 and 551 (pinned XML 2026-07-18 / current-date 2026-07-21), 3 override edges (scoped prejudice exception on s. 548(3), notwithstanding on s. 549(1), and s. 548 committal deeming on s. 549(2)), 3 encoded definition links (CC-2-JUSTICE, CC-2-PROSECUTOR, CC-2-CLERK), and 2 Lean combination theorems. Preserves EN/FR bilingual wording differences in ss. 548(2.1), 549(1.1), 550(1), and 551. Standard top-level rule array exported to results/cc-preliminary-inquiry-conclusion-rules.json (sha256:cb134dc766ba4f5b). Independent blind bilingual second reading (google/gemini-4-neon) passed 15/15 rules and 120/120 fields with 0 defects. Statement hash: stmt-678232d9 (Steward-approved child split recorded on #1342, Ref #975; filed in claim #1646)."
     },
     {
       "act": "Criminal Code (C-46)",
