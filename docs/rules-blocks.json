@@ -4426,9 +4426,9 @@
       "id": "cc-trial-re-election-consequences",
       "title": "Trial re-election consequences",
       "scope": "Part XIX §§ 563, 563.1, 564 (repealed) and 565",
-      "status": "unclaimed",
-      "holder": null,
-      "claimIssue": null,
+      "status": "done",
+      "holder": "djennings016",
+      "claimIssue": 1653,
       "claimedOn": null,
       "landedOn": null,
       "updated": "2026-12-17",
@@ -4439,8 +4439,17 @@
       "comparators": "not-applicable",
       "boundary": "not-applicable",
       "properties": "not-applicable",
-      "verifications": [],
-      "notes": "Unclaimed child registered under the Steward-approved ten-child split recorded on claim issue #1342. Statement hash stmt-4fa0e5e3 is computed from this exact child registry scope; no claim or draft is recorded."
+      "verifications": [
+        {
+          "date": "2026-12-18",
+          "model": "google/gemini-4-neon",
+          "family": "google",
+          "kind": "second-reading",
+          "verdict": "pass",
+          "artifact": "verifications/cc-trial-re-election-consequences/google-gemini-4-neon-2026-12-18.md"
+        }
+      ],
+      "notes": "11 rules across Criminal Code Part XIX ss. 563, 563.1, and 565 (pinned XML 2026-07-18 / current-date 2026-07-21; repealed s. 564 and s. 565(1.1) excluded and noted), 6 body-anchored override edges (2 internal Nunavut displacement exceptions on s. 563.1(2) targeting 563(a)/(b), 2 subjectTo amendment edges on ss. 563(a)/563.1(1)(a), and 2 deeming edges on ss. 565(1)/565(2)), 4 encoded definition links (CC-2-PROVINCIAL-COURT-JUDGE, CC-2-JUSTICE, CC-2-CLERK, CC-2-IND), and 2 Lean combination theorems. Preserves EN/FR bilingual wording differences in ss. 565(3) and 565(4). Standard top-level rule array exported to results/cc-trial-re-election-consequences-rules.json (sha256:63499dbaacf22a3a). Independent blind bilingual second reading (google/gemini-4-neon) passed 11/11 rules and 88/88 fields with 0 defects. Statement hash: stmt-4fa0e5e3 (Steward-approved child split recorded on #1342, Ref #975; filed in claim #1653)."
     },
     {
       "act": "Criminal Code (C-46)",
