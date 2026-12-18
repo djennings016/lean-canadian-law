@@ -339,5 +339,8 @@
   },
   "cc-jury-prior-convictions-jurisdiction": {
     "C-46": ["2", "716", "730", "785"]
+  },
+  "cc-trial-re-election-consequences": {
+    "C-46": ["2", "536", "536.1", "552", "561", "561.1", "567", "567.1", "577", "578"]
   }
 }

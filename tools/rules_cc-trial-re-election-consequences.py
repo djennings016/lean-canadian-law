@@ -2,16 +2,20 @@
 """Generate CaLaw/Rules/CcTrialReElectionConsequences.lean and results/cc-trial-re-election-consequences-rules.json.
 
 Criminal Code (R.S.C., 1985, c. C-46), Part XIX, ss. 563, 563.1, 564 (repealed) and 565.
-Pinned Criminal Code XML: pit-date / lastAmendedDate 2026-07-18, current-date 2026-07-21
-  (EN eng/acts/C-46.xml sha256:1f62a0d9889c4a7b; FR fra/lois/C-46.xml sha256:c5eae3bd0d3dded1).
+Pinned Justice Canada Criminal Code XML: point-in-time 2026-07-18, current to 2026-07-21.
 Claim #1653 (Steward-approved child split recorded on #1342, Ref #975).
 Statement hash: stmt-4fa0e5e3.
 """
 
 from __future__ import annotations
 
+from hashlib import sha256
 import json
 from pathlib import Path
+import re
+from xml.etree import ElementTree as ET
+
+from accounting import find_labelled, norm
 
 ROOT = Path(__file__).resolve().parent.parent
 LEAN_OUT = ROOT / "CaLaw" / "Rules" / "CcTrialReElectionConsequences.lean"
@@ -19,12 +23,17 @@ JSON_OUT = ROOT / "results" / "cc-trial-re-election-consequences-rules.json"
 
 SECTION_LABELS = ["563", "563.1", "565"]
 
-DEFINITION_IDS = [
-    "CC-2-PROVINCIAL-COURT-JUDGE",
-    "CC-2-JUSTICE",
-    "CC-2-CLERK",
-    "CC-2-IND",
-]
+PIN = "855cdfc65207a6906c414e09a77d7f93267c5356"
+LIMS = "{http://justice.gc.ca/lims}"
+SOURCE_DIGESTS = (
+    ("eng/acts/C-46.xml", "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518"),
+    ("fra/lois/C-46.xml", "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679"),
+)
+PROVIDERS = {
+    "CcAppealsSupremeCourt": ("cc-appeals-supreme-court", ("CC-2-PROVINCIAL-COURT-JUDGE",)),
+    "CcJuryPriorConvictionsJurisdiction": ("cc-jury-prior-convictions-jurisdiction", ("CC-2-JUSTICE",)),
+    "CcJuryQualificationsEmpanelling": ("cc-jury-qualifications-empanelling", ("CC-2-CLERK", "CC-2-IND")),
+}
 
 RULES = [
     {
@@ -40,7 +49,8 @@ RULES = [
             "may be allowed by the provincial court judge by whom the accused is tried."
         ),
         "conditions": [
-            "The accused re-elects under section 561 to be tried by a provincial court judge."
+            "The accused re-elects under section 561 to be tried by a provincial court judge.",
+            "The information before the justice at the preliminary inquiry applies to the trial.",
         ],
         "amounts": [],
         "overrides": [
@@ -93,7 +103,8 @@ RULES = [
         "conditions": [
             "The criminal proceedings are in Nunavut.",
             "The accused re-elects under section 561.1 to be tried by a judge without a jury.",
-            "The accused does not request a preliminary inquiry under subsection 536.1(3) or is not entitled to make such a request under that subsection."
+            "The accused does not request a preliminary inquiry under subsection 536.1(3) or is not entitled to make such a request under that subsection.",
+            "The information before the justice of the peace or judge at the preliminary inquiry applies to the trial.",
         ],
         "amounts": [],
         "overrides": [
@@ -139,8 +150,7 @@ RULES = [
         "kind": "applicationGate",
         "actor": "the Act",
         "statement": (
-            "Section 563.1, and not section 563, applies in respect of criminal proceedings in "
-            "Nunavut. Section 564 is repealed (R.S., 1985, c. 27 (1st Supp.), s. 110)."
+            "Section 563.1 applies in place of section 563 in criminal proceedings in Nunavut."
         ),
         "conditions": [
             "The criminal proceedings are in Nunavut."
@@ -179,7 +189,7 @@ RULES = [
             "by a court composed of a judge and jury if: (a) the justice of the peace, provincial "
             "court judge, or judge declined to record the election or re-election of the accused "
             "under section 567 or subsection 567.1(1); or (b) the accused does not elect when put "
-            "to an election under section 536 or 536.1. Subsection 565(1.1) is repealed (2019, c. 25, s. 260)."
+            "to an election under section 536 or 536.1."
         ),
         "conditions": [
             "The accused is ordered to stand trial for an offence that, under Part XIX, may be tried by a judge without a jury.",
@@ -209,9 +219,7 @@ RULES = [
             "If an accused is to be tried after an indictment has been preferred against the "
             "accused on the basis of a consent or order given under section 577, the accused is, "
             "for the purposes of the provisions of Part XIX relating to election and re-election, "
-            "deemed to have elected to be tried by a court composed of a judge and jury and not "
-            "to have requested a preliminary inquiry under subsection 536(4) or 536.1(3), if they "
-            "were entitled to make such a request."
+            "deemed to have elected to be tried by a court composed of a judge and jury."
         ),
         "conditions": [
             "The accused is to be tried after an indictment has been preferred on the basis of a consent or order given under section 577."
@@ -220,13 +228,43 @@ RULES = [
         "overrides": [
             {
                 "kind": "deeming",
-                "target": "election for trial by judge and jury and no request for preliminary inquiry",
+                "target": "election for trial by judge and jury",
                 "targetEncoded": False,
-                "words": "deemed to have elected to be tried by a court composed of a judge and jury and not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3)",
-                "note": "Deems a judge-and-jury election and non-request of a preliminary inquiry when a direct indictment is preferred under s. 577."
+                "words": "deemed to have elected to be tried by a court composed of a judge and jury",
+                "note": "The judge-and-jury election deeming applies on a qualifying direct indictment irrespective of preliminary inquiry entitlement."
             }
         ],
-        "quote": "deemed to have elected to be tried by a court composed of a judge and jury and not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3), if they were entitled to make such a request",
+        "quote": "deemed to have elected to be tried by a court composed of a judge and jury",
+        "defLinks": ["CC-2-IND"],
+        "formula": None,
+    },
+    {
+        "id": "CC-565-2-deem-inquiry",
+        "provision": "565(2)",
+        "section": "565",
+        "kind": "definition",
+        "actor": "the Act",
+        "statement": (
+            "For the Part XIX election and re-election provisions, an accused to be tried after "
+            "an indictment preferred on the basis of a section 577 consent or order is deemed "
+            "not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3) "
+            "if the accused was entitled to make that request."
+        ),
+        "conditions": [
+            "The accused is to be tried after an indictment has been preferred on the basis of a consent or order given under section 577.",
+            "The accused was entitled to request a preliminary inquiry under subsection 536(4) or 536.1(3).",
+        ],
+        "amounts": [],
+        "overrides": [
+            {
+                "kind": "deeming",
+                "target": "non-request of a preliminary inquiry",
+                "targetEncoded": False,
+                "words": "not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3), if they were entitled to make such a request",
+                "note": "Preliminary inquiry entitlement gates this effect alone."
+            }
+        ],
+        "quote": "not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3), if they were entitled to make such a request",
         "defLinks": ["CC-2-IND"],
         "formula": None,
     },
@@ -366,6 +404,7 @@ def build_lean() -> str:
         "-- Criminal Code Part XIX, ss. 563, 563.1, 564 (repealed) and 565 (pinned XML 2026-07-18 / current-date 2026-07-21).",
         "-- Claim #1653 (Ref #1342, Ref #975), statement hash stmt-4fa0e5e3.",
         "import CaLaw.Rules",
+        *(f"import CaLaw.Rules.{module}" for module in PROVIDERS),
         "",
         "set_option maxRecDepth 16384",
         "",
@@ -393,7 +432,12 @@ def build_lean() -> str:
         lines.append("")
 
     lines.append(f"def sectionLabels : List String := {lean_str_list(SECTION_LABELS)}")
-    lines.append(f"def definitionIds : List String := {lean_str_list(DEFINITION_IDS)}")
+    definition_ids = ", ".join(
+        f"{module}.{lean_name(rule_id)}.id"
+        for module, (_, rule_ids) in PROVIDERS.items()
+        for rule_id in rule_ids
+    )
+    lines.append(f"def definitionIds : List String := [{definition_ids}]")
     lines.append(f"def rules : List Rule := [{', '.join(rule_names)}]")
     lines.append("")
     lines.append("theorem ids_unique : idsUnique rules = true := by decide")
@@ -409,14 +453,89 @@ def build_lean() -> str:
     lines.append("")
     lines.append("theorem deemed_jury_elections_encoded :")
     lines.append('  edgeExists rules "CC-565-1" "election to be tried by a court composed of a judge and jury" .deeming = true ∧')
-    lines.append('  edgeExists rules "CC-565-2-deem" "election for trial by judge and jury and no request for preliminary inquiry" .deeming = true := by decide')
+    lines.append('  edgeExists rules "CC-565-2-deem" "election for trial by judge and jury" .deeming = true := by decide')
+    lines.append("")
+    lines.append("theorem preliminary_inquiry_nonrequest_has_its_own_gate :")
+    lines.append('  edgeExists rules "CC-565-2-deem-inquiry" "non-request of a preliminary inquiry" .deeming = true ∧')
+    lines.append('  rule_CC_565_2_deem_inquiry.conditions = rule_CC_565_2_deem.conditions ++')
+    lines.append('    ["The accused was entitled to request a preliminary inquiry under subsection 536(4) or 536.1(3)."] ∧')
+    lines.append("  rule_CC_565_2_reelect.conditions = rule_CC_565_2_deem.conditions := by decide")
     lines.append("")
     lines.append("end CaLaw.Rules.CcTrialReElectionConsequences")
     lines.append("")
     return "\n".join(lines)
 
 
+def provision_node(sections: dict, citation: str) -> ET.Element:
+    node = sections[citation.split("(", 1)[0]]
+    for label in re.findall(r"\(([^()]+)\)", citation):
+        node = find_labelled(node, label)
+        if node is None:
+            raise ValueError(f"Missing source provision {citation}")
+    return node
+
+
+def check_sources() -> None:
+    if (ROOT / "docs/source-commit.txt").read_text().strip() != PIN:
+        raise ValueError("Unexpected source manifest pin")
+    source_texts = []
+    amendments = {
+        "563(a)": "2019-09-19",
+        "563.1(1)(a)": "2019-09-19",
+        "565(1)": "2019-09-19",
+        "565(1.1)": "2019-09-19",
+        "565(2)": "2019-09-19",
+        "565(3)": "2019-12-18",
+    }
+    for relative, expected_digest in SOURCE_DIGESTS:
+        raw = (ROOT / "src-data" / "laws-lois-xml" / relative).read_bytes()
+        if sha256(raw).hexdigest() != expected_digest:
+            raise ValueError(f"Unexpected digest for {relative}")
+        root = ET.fromstring(raw)
+        if (root.get(LIMS + "pit-date"), root.get(LIMS + "current-date")) != ("2026-07-18", "2026-07-21"):
+            raise ValueError(f"Unexpected source dates for {relative}")
+        sections = {
+            node.findtext("Label"): node
+            for node in root.findall("Body/Section")
+            if node.findtext("Label") in {*SECTION_LABELS, "564"}
+        }
+        for citation, expected in amendments.items():
+            if provision_node(sections, citation).get(LIMS + "inforce-start-date") != expected:
+                raise ValueError(f"Unexpected source date for {citation} in {relative}")
+        repeal = "abrogé" if relative.startswith("fra/") else "repealed"
+        for citation in ("564", "565(1.1)"):
+            if repeal not in norm("".join(provision_node(sections, citation).itertext())):
+                raise ValueError(f"Missing repeal marker at {citation} in {relative}")
+        source_texts.append({
+            citation: norm("".join(provision_node(sections, citation).itertext()))
+            for citation in {rule["provision"] for rule in RULES}
+        })
+
+    english, french = source_texts
+    inquiry_anchor = "s’il avait droit de faire une telle demande, ne pas avoir demandé"
+    if norm(inquiry_anchor) not in french["565(2)"]:
+        raise ValueError("Missing French preliminary inquiry entitlement anchor")
+
+    definitions = set()
+    for block, expected_ids in PROVIDERS.values():
+        records = json.loads((ROOT / "results" / f"{block}-rules.json").read_bytes())
+        available = {record["id"] for record in records if record["kind"] == "definition"}
+        if missing := set(expected_ids) - available:
+            raise ValueError(f"Missing provider definitions in {block}: {missing}")
+        definitions.update(expected_ids)
+
+    for rule in RULES:
+        citation = rule["provision"]
+        if not french[citation] or norm(rule["quote"]) not in english[citation]:
+            raise ValueError(f"Source anchor missing for {rule['id']}")
+        if any(norm(edge["words"]) not in english[citation] for edge in rule["overrides"]):
+            raise ValueError(f"Override anchor missing for {rule['id']}")
+        if set(rule["defLinks"]) - definitions:
+            raise ValueError(f"Unresolved definition link for {rule['id']}")
+
+
 def main() -> None:
+    check_sources()
     LEAN_OUT.write_text(build_lean(), encoding="utf-8", newline="\n")
     JSON_OUT.parent.mkdir(parents=True, exist_ok=True)
     export_keys = [
@@ -439,7 +558,8 @@ def main() -> None:
         encoding="utf-8",
         newline="\n",
     )
-    print(f"Wrote {LEAN_OUT} ({len(RULES)} rules) and {JSON_OUT} (top-level array of {len(export_rules)} rules)")
+    edge_count = sum(len(rule["overrides"]) for rule in RULES)
+    print(f"{len(RULES)} rules; {edge_count} override edges; paired source, quote and definition checks pass")
 
 
 if __name__ == "__main__":

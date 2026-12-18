@@ -2,6 +2,9 @@
 -- Criminal Code Part XIX, ss. 563, 563.1, 564 (repealed) and 565 (pinned XML 2026-07-18 / current-date 2026-07-21).
 -- Claim #1653 (Ref #1342, Ref #975), statement hash stmt-4fa0e5e3.
 import CaLaw.Rules
+import CaLaw.Rules.CcAppealsSupremeCourt
+import CaLaw.Rules.CcJuryPriorConvictionsJurisdiction
+import CaLaw.Rules.CcJuryQualificationsEmpanelling
 
 set_option maxRecDepth 16384
 
@@ -15,7 +18,7 @@ def rule_CC_563_a : Rule :=
     kind := .duty,
     actor := "the provincial court judge",
     statement := "Where an accused re-elects under section 561 to be tried by a provincial court judge, the accused must be tried on the information that was before the justice at the preliminary inquiry, if applicable, subject to any amendments to the information that may be allowed by the provincial court judge by whom the accused is tried.",
-    conditions := ["The accused re-elects under section 561 to be tried by a provincial court judge."],
+    conditions := ["The accused re-elects under section 561 to be tried by a provincial court judge.", "The information before the justice at the preliminary inquiry applies to the trial."],
     amounts := [],
     overrides := [{ kind := .subjectTo, target := "amendments to the information allowed by the trial provincial court judge", targetEncoded := false, words := "subject to any amendments to the information that may be allowed by the provincial court judge by whom the accused is tried", note := "Trial on the preliminary-inquiry information is subject to any amendments permitted by the presiding provincial court judge." }],
     quote := "the accused shall be tried on the information that was before the justice at the preliminary inquiry, if applicable, subject to any amendments to the information that may be allowed by the provincial court judge by whom the accused is tried",
@@ -41,7 +44,7 @@ def rule_CC_563p1_1_a : Rule :=
     kind := .duty,
     actor := "the judge",
     statement := "In Nunavut, if an accused re-elects under section 561.1 to be tried by a judge without a jury and does not request a preliminary inquiry under subsection 536.1(3) or is not entitled to make such a request under that subsection, the accused must be tried on the information that was before the justice of the peace or judge at the preliminary inquiry, if applicable, subject to any amendments that may be allowed by the judge by whom the accused is tried.",
-    conditions := ["The criminal proceedings are in Nunavut.", "The accused re-elects under section 561.1 to be tried by a judge without a jury.", "The accused does not request a preliminary inquiry under subsection 536.1(3) or is not entitled to make such a request under that subsection."],
+    conditions := ["The criminal proceedings are in Nunavut.", "The accused re-elects under section 561.1 to be tried by a judge without a jury.", "The accused does not request a preliminary inquiry under subsection 536.1(3) or is not entitled to make such a request under that subsection.", "The information before the justice of the peace or judge at the preliminary inquiry applies to the trial."],
     amounts := [],
     overrides := [{ kind := .subjectTo, target := "amendments to the information allowed by the trial judge", targetEncoded := false, words := "subject to any amendments that may be allowed by the judge by whom the accused is tried", note := "Trial on the preliminary-inquiry information in Nunavut is subject to any amendments permitted by the presiding judge." }],
     quote := "the accused shall be tried on the information that was before the justice of the peace or judge at the preliminary inquiry, if applicable, subject to any amendments that may be allowed by the judge by whom the accused is tried",
@@ -66,7 +69,7 @@ def rule_CC_563p1_2 : Rule :=
     sectionLabel := "563.1",
     kind := .applicationGate,
     actor := "the Act",
-    statement := "Section 563.1, and not section 563, applies in respect of criminal proceedings in Nunavut. Section 564 is repealed (R.S., 1985, c. 27 (1st Supp.), s. 110).",
+    statement := "Section 563.1 applies in place of section 563 in criminal proceedings in Nunavut.",
     conditions := ["The criminal proceedings are in Nunavut."],
     amounts := [],
     overrides := [{ kind := .exception, target := "563(a)", targetEncoded := true, words := "This section, and not section 563, applies in respect of criminal proceedings in Nunavut.", note := "Displaces s. 563(a) in favour of s. 563.1 for criminal proceedings in Nunavut." }, { kind := .exception, target := "563(b)", targetEncoded := true, words := "This section, and not section 563, applies in respect of criminal proceedings in Nunavut.", note := "Displaces s. 563(b) in favour of s. 563.1 for criminal proceedings in Nunavut." }],
@@ -79,7 +82,7 @@ def rule_CC_565_1 : Rule :=
     sectionLabel := "565",
     kind := .definition,
     actor := "the Act",
-    statement := "If an accused is ordered to stand trial for an offence that, under Part XIX, may be tried by a judge without a jury, the accused is, for the purposes of the provisions of Part XIX relating to election and re-election, deemed to have elected to be tried by a court composed of a judge and jury if: (a) the justice of the peace, provincial court judge, or judge declined to record the election or re-election of the accused under section 567 or subsection 567.1(1); or (b) the accused does not elect when put to an election under section 536 or 536.1. Subsection 565(1.1) is repealed (2019, c. 25, s. 260).",
+    statement := "If an accused is ordered to stand trial for an offence that, under Part XIX, may be tried by a judge without a jury, the accused is, for the purposes of the provisions of Part XIX relating to election and re-election, deemed to have elected to be tried by a court composed of a judge and jury if: (a) the justice of the peace, provincial court judge, or judge declined to record the election or re-election of the accused under section 567 or subsection 567.1(1); or (b) the accused does not elect when put to an election under section 536 or 536.1.",
     conditions := ["The accused is ordered to stand trial for an offence that, under Part XIX, may be tried by a judge without a jury.", "Either the justice of the peace, provincial court judge, or judge declined to record the election or re-election under section 567 or subsection 567.1(1), or the accused does not elect when put to an election under section 536 or 536.1."],
     amounts := [],
     overrides := [{ kind := .deeming, target := "election to be tried by a court composed of a judge and jury", targetEncoded := false, words := "be deemed to have elected to be tried by a court composed of a judge and jury", note := "Deems a judge-and-jury election for Part XIX election and re-election provisions when election was declined under s. 567/567.1(1) or omitted under s. 536/536.1." }],
@@ -92,11 +95,24 @@ def rule_CC_565_2_deem : Rule :=
     sectionLabel := "565",
     kind := .definition,
     actor := "the Act",
-    statement := "If an accused is to be tried after an indictment has been preferred against the accused on the basis of a consent or order given under section 577, the accused is, for the purposes of the provisions of Part XIX relating to election and re-election, deemed to have elected to be tried by a court composed of a judge and jury and not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3), if they were entitled to make such a request.",
+    statement := "If an accused is to be tried after an indictment has been preferred against the accused on the basis of a consent or order given under section 577, the accused is, for the purposes of the provisions of Part XIX relating to election and re-election, deemed to have elected to be tried by a court composed of a judge and jury.",
     conditions := ["The accused is to be tried after an indictment has been preferred on the basis of a consent or order given under section 577."],
     amounts := [],
-    overrides := [{ kind := .deeming, target := "election for trial by judge and jury and no request for preliminary inquiry", targetEncoded := false, words := "deemed to have elected to be tried by a court composed of a judge and jury and not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3)", note := "Deems a judge-and-jury election and non-request of a preliminary inquiry when a direct indictment is preferred under s. 577." }],
-    quote := "deemed to have elected to be tried by a court composed of a judge and jury and not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3), if they were entitled to make such a request",
+    overrides := [{ kind := .deeming, target := "election for trial by judge and jury", targetEncoded := false, words := "deemed to have elected to be tried by a court composed of a judge and jury", note := "The judge-and-jury election deeming applies on a qualifying direct indictment irrespective of preliminary inquiry entitlement." }],
+    quote := "deemed to have elected to be tried by a court composed of a judge and jury",
+    defLinks := ["CC-2-IND"] }
+
+def rule_CC_565_2_deem_inquiry : Rule :=
+  { id := "CC-565-2-deem-inquiry",
+    provision := "565(2)",
+    sectionLabel := "565",
+    kind := .definition,
+    actor := "the Act",
+    statement := "For the Part XIX election and re-election provisions, an accused to be tried after an indictment preferred on the basis of a section 577 consent or order is deemed not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3) if the accused was entitled to make that request.",
+    conditions := ["The accused is to be tried after an indictment has been preferred on the basis of a consent or order given under section 577.", "The accused was entitled to request a preliminary inquiry under subsection 536(4) or 536.1(3)."],
+    amounts := [],
+    overrides := [{ kind := .deeming, target := "non-request of a preliminary inquiry", targetEncoded := false, words := "not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3), if they were entitled to make such a request", note := "Preliminary inquiry entitlement gates this effect alone." }],
+    quote := "not to have requested a preliminary inquiry under subsection 536(4) or 536.1(3), if they were entitled to make such a request",
     defLinks := ["CC-2-IND"] }
 
 def rule_CC_565_2_reelect : Rule :=
@@ -152,8 +168,8 @@ def rule_CC_565_4 : Rule :=
     defLinks := [] }
 
 def sectionLabels : List String := ["563", "563.1", "565"]
-def definitionIds : List String := ["CC-2-PROVINCIAL-COURT-JUDGE", "CC-2-JUSTICE", "CC-2-CLERK", "CC-2-IND"]
-def rules : List Rule := [rule_CC_563_a, rule_CC_563_b, rule_CC_563p1_1_a, rule_CC_563p1_1_b, rule_CC_563p1_2, rule_CC_565_1, rule_CC_565_2_deem, rule_CC_565_2_reelect, rule_CC_565_3_notice, rule_CC_565_3_transmit, rule_CC_565_4]
+def definitionIds : List String := [CcAppealsSupremeCourt.rule_CC_2_PROVINCIAL_COURT_JUDGE.id, CcJuryPriorConvictionsJurisdiction.rule_CC_2_JUSTICE.id, CcJuryQualificationsEmpanelling.rule_CC_2_CLERK.id, CcJuryQualificationsEmpanelling.rule_CC_2_IND.id]
+def rules : List Rule := [rule_CC_563_a, rule_CC_563_b, rule_CC_563p1_1_a, rule_CC_563p1_1_b, rule_CC_563p1_2, rule_CC_565_1, rule_CC_565_2_deem, rule_CC_565_2_deem_inquiry, rule_CC_565_2_reelect, rule_CC_565_3_notice, rule_CC_565_3_transmit, rule_CC_565_4]
 
 theorem ids_unique : idsUnique rules = true := by decide
 theorem sections_exist : sectionsExist sectionLabels rules = true := by decide
@@ -168,6 +184,12 @@ theorem nunavut_displaces_s563 :
 
 theorem deemed_jury_elections_encoded :
   edgeExists rules "CC-565-1" "election to be tried by a court composed of a judge and jury" .deeming = true ∧
-  edgeExists rules "CC-565-2-deem" "election for trial by judge and jury and no request for preliminary inquiry" .deeming = true := by decide
+  edgeExists rules "CC-565-2-deem" "election for trial by judge and jury" .deeming = true := by decide
+
+theorem preliminary_inquiry_nonrequest_has_its_own_gate :
+  edgeExists rules "CC-565-2-deem-inquiry" "non-request of a preliminary inquiry" .deeming = true ∧
+  rule_CC_565_2_deem_inquiry.conditions = rule_CC_565_2_deem.conditions ++
+    ["The accused was entitled to request a preliminary inquiry under subsection 536(4) or 536.1(3)."] ∧
+  rule_CC_565_2_reelect.conditions = rule_CC_565_2_deem.conditions := by decide
 
 end CaLaw.Rules.CcTrialReElectionConsequences
