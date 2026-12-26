@@ -14921,6 +14921,25 @@
             "versions after the pinned date"
           ],
           "statementHash": "stmt-302b8f43 (verify in docs/rules-blocks.json)"
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of semantic pilot / OpenAI Codex draft; operated by @djennings016",
+          "date": "2026-12-26",
+          "sourceVersion": "Justice Canada laws-lois-xml L-2 English SHA-256 91159c8df7dadc1815582a3349893dbc4c01a5c56aaf665c67a331d6379ad73e and French SHA-256 c46ef8c6be95a93f27050b9efca6ca62a8a55ccc92a18ce4264ec048ac8418e4, PIT 2026-10-20, current 2026-10-29.",
+          "scope": "All 4 rules (32 core fields, 44 combined fields) across Canada Labour Code s. 230(1), (1.1), (2.2) and (3) at Lean LF SHA-256 6919780e36581b55 and export JSON LF SHA-256 03149881cff3730a (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "FAIL_WITH_FINDINGS: 23/32 core fields ok, 26/44 combined fields ok, 2 wrong (CLC-230-2.2 non-statutory valid-route condition; CLC-230-3 non-statutory independent-termination trigger), 7 missing (CLC-230-3 regulatory carve-out override; CLC-230-1.1 14 tier amounts; CLC-230-2.2 two-week amount; s. 166 defLinks on all 4 rules), 9 contestable. 4/4 Lean-JSON parity. Bilingual: 2 agree, 2 diverge-shared-meaning (CLC-230-1, CLC-230-2.2), 0 diverge-escalate.",
+          "artifact": "verifications/clc-termination/google-gemini-4-neon-2026-12-26.md",
+          "artifactSha256": "43155bf8182c7731542574bc057818fcccca656c9e6ab26276dcd8480a7f5f3f",
+          "notChecked": [
+            "Lean compilation / lake build execution and CaLaw/Rules.lean schema definitions",
+            "Generator script tools/semantics/labour.py and pilot evaluator code (CaLaw/Lifts/ClcTermination.lean, CaLaw/Semantics/Labour.lean)",
+            "Adjacent Division X / s. 230 subsections outside the 4-subsection scope (s. 229.1, s. 230(1.01), (2), (2.1), ss. 231-234, s. 189)",
+            "Canada Labour Standards Regulations (C.R.C., c. 986), Part III coverage/exemptions (s. 167), and Federal Court case law",
+            "Prior verification files, docs/rules-blocks.json, and git history (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": false,
+          "statementHash": "stmt-302b8f43"
         }
       ]
     },
