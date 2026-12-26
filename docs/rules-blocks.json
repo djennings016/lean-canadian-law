@@ -4527,6 +4527,25 @@
             "versions after the pinned date"
           ],
           "statementHash": "stmt-7f28dbe9"
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of Anthropic Claude draft; operated by @djennings016",
+          "date": "2026-12-26",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, PIT 2026-07-18, current 2026-07-21.",
+          "scope": "All 33 rules (264 core fields, 363 combined fields) across Criminal Code Part XXIII ss. 735-737.1 at Lean LF SHA-256 f316b89074dfe732 and export JSON LF SHA-256 1f327a9baf0f816e (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "PASS: 264/264 core fields ok, 362/363 combined fields ok (0 wrong, 0 missing, 1 non-blocking contestable auxiliary deduplication on CC-736-1-b.amounts), 33/33 exact Lean-JSON parity, 33/33 verbatim quotes, 35/35 override edges, and exact amounts/formula verified. Bilingual: 29 agree, 4 diverge-shared-meaning (CC-737-2.2, CC-737-4, CC-737-5, CC-737-8), 0 diverge-escalate.",
+          "artifact": "verifications/cc-sentencing-dispositions-surcharges/google-gemini-4-neon-2026-12-26.md",
+          "artifactSha256": "57db4155a7f7273c279b26dd8c717d46dbb2e0a8677a862b1d9158381fd78e71",
+          "notChecked": [
+            "lake build / Lean compiler verification of CaLaw/Rules/SentencingSurcharges.lean and CaLaw/Rules.lean",
+            "Generator script tools/rules_cc-sentencing-dispositions-surcharges.py and SentencingSurchargesProperties.lean",
+            "Cross-block target verification for targetEncoded: false references (ss. 734-734.8, 730, 738, 739, Form 34.1)",
+            "External statutes (Controlled Drugs and Substances Act, Cannabis Act, provincial LGIC orders) and judicial decisions (e.g., R. v. Boudreault)",
+            "verifications/, docs/rules-blocks.json, git history, and prior reviews (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": true,
+          "statementHash": "stmt-7f28dbe9"
         }
       ],
       "dependsOn": [
