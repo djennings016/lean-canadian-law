@@ -13487,6 +13487,25 @@
             "versions after the pinned date"
           ],
           "bilingual": true
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of OpenAI Codex draft; operated by @djennings016",
+          "date": "2026-12-26",
+          "sourceVersion": "Justice Canada laws-lois-xml E-15 English SHA-256 a7177f17c66f30b37dc47c9bc38f672540840dd3fb86714b90cecaf49c9fbbac and French SHA-256 442c23e426c2eba8989870e11078136c0960f623043de1c950cb065cbe192c61, PIT 2026-10-29, current 2026-10-29.",
+          "scope": "All 49 rules (392 core fields, 539 combined fields) across Excise Tax Act Part IX Div. VIII Subdiv. D ss. 296-300.1 at Lean LF SHA-256 944377df7281236d and export JSON LF SHA-256 692b535f319ae776 (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "FAIL_WITH_FINDINGS: 373/392 core fields ok, 520/539 combined fields ok, 0 wrong, 2 missing (ETA-298-1-G omits s. 298(1) chapeau subjectTo override; ETA-298-3 omits 298(1) from its exception override), 17 contestable (range targets, deeming/subjectTo edges, kind on ETA-298-2), plus stale cc-offences-person header comment in EtaAdminAssessments.lean lines 2-3. 49/49 Lean-JSON parity, 49/49 verbatim quotes, 20/20 numeric amounts verified. Bilingual: 46 agree, 3 diverge-shared-meaning (ETA-298-1-G, ETA-298-5, ETA-298-6), 0 diverge-escalate.",
+          "artifact": "verifications/eta-admin-assessments/google-gemini-4-neon-2026-12-26.md",
+          "artifactSha256": "6c1636cc6d80a2cfe4dd4d7d0a83d0e6bd50da30d577d0be422f7e48bc26c75d",
+          "notChecked": [
+            "External cross-block definitions (RF-123-REPORTING-PERIOD, RF-225-1) and imported Lean modules (CaLaw.Rules.Properties, CaLaw.Rules.EtaRegistrationFiling)",
+            "Live Lean compiler execution (lake build / lean) of EtaAdminAssessments.lean",
+            "Cross-referenced ETA provisions outside ss. 296-300.1 and external statutes (Income Tax Act, Federal-Provincial Fiscal Arrangements Act s. 8.3)",
+            "Historical/unconsolidated amending Acts (2014, c. 20, s. 51; 2006, c. 4, s. 152)",
+            "Prior verification files, docs/rules-blocks.json, tools/rules_eta-admin-assessments.py, and git history (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": false,
+          "statementHash": "stmt-d6370077"
         }
       ],
       "boundary": "suite-passing",
