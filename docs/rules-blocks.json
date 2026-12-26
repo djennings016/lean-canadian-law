@@ -3808,6 +3808,24 @@
           ],
           "statementHash": "stmt-671411fd",
           "clearsJudgementQueue": false
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of OpenAI Codex GPT-6 draft; operated by @djennings016",
+          "date": "2026-12-25",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, PIT 2026-07-18, current 2026-07-21.",
+          "scope": "All 21 rules (168 core fields, 231 combined fields) across Criminal Code Part XI ss. 433, 434, 434.1, 435, 436, 436.1 and 437 at Lean LF SHA-256 11dc22c406be0342 and export JSON LF SHA-256 861b5a337f340526 (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "FAIL_WITH_FINDINGS: 168/168 core fields ok, 224/231 combined fields ok, 0 wrong, 6 missing (empty amounts on all 6 numeric indictable imprisonment caps: CC-434-PENALTY 14y, CC-434.1-PENALTY 14y, CC-435-1-a 10y, CC-436-1-a 5y, CC-436.1-a 5y, CC-437-a 2y), 1 contestable (CC-436.1 defLinks omits s. 2 explosive substance). 21/21 Lean-JSON parity, 21/21 quotes verified verbatim. Bilingual: 17 agree, 4 diverge-shared-meaning (all 4 properly reconciled and reserved), 0 diverge-escalate.",
+          "artifact": "verifications/cc-arson-false-alarms/google-gemini-4-neon-2026-12-25.md",
+          "artifactSha256": "371c46d848e65b2a9972c8e2c7a84818ae36bf664f1eaae257cebf0b151a4c7a",
+          "notChecked": [
+            "CaLaw.Rules schema/type definitions and live lake build compilation of CcArsonFalseAlarms.lean",
+            "Global definitions registry (whether a landed s. 2 explosive substance definition ID exists)",
+            "Generator script tools/rules_cc-arson-false-alarms.py, docs/rules-blocks.json, verifications/, and git history (excluded per strict blindness)",
+            "Cross-block references (s. 429(2) colour of right, s. 787(1) summary penalty, Interpretation Act s. 34(1)(a)) and judicial case law"
+          ],
+          "clearsJudgementQueue": false,
+          "statementHash": "stmt-025a0ec2"
         }
       ],
       "dependsOn": [
