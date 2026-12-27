@@ -9969,6 +9969,25 @@
           ],
           "statementHash": "stmt-f38e170c",
           "clearsJudgementQueue": false
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of OpenAI Codex draft; operated by @djennings016",
+          "date": "2026-12-27",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, PIT 2026-07-18, current 2026-07-21.",
+          "scope": "All 17 rules (136 core fields) across Criminal Code Part XXVII ss. 804-809 (including s. 805 repeal marker) at Lean LF SHA-256 e1537e16b46d26c8 and export JSON LF SHA-256 c39c40bf591e2927 (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "PASS: 136/136 core fields ok, 0 wrong, 0 missing, 0 contestable, 17/17 exact Lean-JSON parity, 17/17 verbatim quotes, 1/1 override edge (CC-809-3-DEEMING), 17/17 amounts/defLinks/formula and summaryAdjudicationCond verified. Bilingual: 16 agree, 1 diverge-shared-meaning (CC-806-1-MINUTE FR sans frais, properly captured), 0 diverge-escalate.",
+          "artifact": "verifications/cc-summary-conviction-adjudication/google-gemini-4-neon-2026-12-27.md",
+          "artifactSha256": "f8b55b02b29827fcda9c895ad7c575fa5e4de655a35e6b503a5f5b6ceb8f45df",
+          "notChecked": [
+            "Lean compilation / lake build and kernel verification of proofs in CcSummaryConvictionAdjudication.lean",
+            "Internal implementation of SummaryAdjudicationCase and SummaryAdjudicationCond.eval in CaLaw/Rules.lean",
+            "External Lean definitions (CC-2-CLERK, CC-2-PERSON, CC-785-*) and cross-referenced provisions (ss. 528, 730, 840, Forms 21/22/35/36)",
+            "verifications/, docs/rules-blocks.json, tools/rules_cc-summary-conviction-adjudication.py, and git history (excluded per strict blindness)",
+            "Case law interpreting ss. 804-809 beyond the statutory text"
+          ],
+          "clearsJudgementQueue": true,
+          "statementHash": "stmt-f38e170c"
         }
       ],
       "dependsOn": [
