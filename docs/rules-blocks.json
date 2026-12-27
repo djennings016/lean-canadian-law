@@ -8235,6 +8235,25 @@
           "statementHash": "stmt-1ef89170",
           "statementHashBrief": "stmt-7b1017f3",
           "clearsJudgementQueue": false
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of OpenAI Codex draft; operated by @djennings016",
+          "date": "2026-12-27",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, PIT 2026-07-18, current 2026-07-21.",
+          "scope": "All 15 rules (120 core fields, 165 combined fields) across Criminal Code Part XX.1 ss. 672.9-672.95 at Lean LF SHA-256 1707207c566e1fee and export JSON LF SHA-256 fb33944d089f10e1 (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "FAIL_WITH_FINDINGS: 114/120 core fields ok, 152/165 combined fields ok, 2 wrong (CC-672.91 misdescribes narrower FR condition-only complement; CC-672.92-3 hallucinates disposition/decision caveat absent from s. 672.92(3)), 8 missing (CC-672.92-2 missing exception override to 672.92(1); CC-672.92-3/4/5 missing 24-hour amounts; CC-672.92-2, 672.93-1.1, 672.93-2, 672.93-2-NOTICE missing CC-672.1-COURT defLinks), 3 contestable (CC-672.94-DUTY misses FR permissive peut exercer vs. EN shall perform; CC-672.93-1/2 false justice/juge de paix caveats). Bilingual: 6 agree, 6 diverge-shared-meaning, 3 diverge-escalate.",
+          "artifact": "verifications/cc-mental-disorder-enforcement/google-gemini-4-neon-2026-12-27.md",
+          "artifactSha256": "d624d60d676187cf0278c29ef3c90ae9a7181a227e0969763d2a111911b1f847",
+          "notChecked": [
+            "Lean compilation / lake build proof verification (read-only audit)",
+            "CaLaw.Rules schema definitions and CcMentalDisorderDefinitions.lean (outside 4-file packet)",
+            "Substantive text of cross-referenced sections outside ss. 672.9-672.95 (ss. 672.5, 672.54(b)/(c), 672.81-672.83)",
+            "Case law interpreting ss. 672.9-672.95 and regulations under s. 672.95",
+            "verifications/, docs/rules-blocks.json, git log, and prior reviews/notes (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": false,
+          "statementHash": "stmt-1ef89170"
         }
       ],
       "dependsOn": [
