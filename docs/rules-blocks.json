@@ -2487,6 +2487,25 @@
             "versions after the pinned date"
           ],
           "bilingual": true
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of OpenAI Codex draft; operated by @djennings016",
+          "date": "2026-12-29",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, PIT 2026-07-18, current 2026-07-21.",
+          "scope": "All 30 rules (240 core fields) across Criminal Code Part VIII ss. 271-275 at Lean LF SHA-256 76aa70c77171ed00 and export JSON LF SHA-256 9ae80ecbf18ab1eb (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "PASS: 237/240 core fields ok (0 wrong, 0 missing, 3 non-blocking contestable on CC-273.2 kind/actor and CC-275 kind), 30/30 exact Lean-JSON parity, 30/30 verbatim quotes, 4/4 override edges, and 30/30 amounts/defLinks/formula verified (plus minor stale cc-assaults header comment in CcSexualOffences.lean lines 2-3). Bilingual: 25 agree, 3 diverge-shared-meaning (CC-273.3-1-A/B/C), 2 diverge-escalate (CC-272-3, CC-273-3 exact 10-year boundary, both transparently flagged in encoded statements).",
+          "artifact": "verifications/cc-sexual-offences/google-gemini-4-neon-2026-12-29.md",
+          "artifactSha256": "25fc14f37c34be02dc79fe2c5fbb4a55fd3516b6b53c6243effe6a0fa8b6db48",
+          "notChecked": [
+            "Lean build / kernel proof checking (lake build)",
+            "External imported definitions (CC-2-COMP, CC-2-BH, CC-2-WPN, CC-467.1-CO) and external override target s. 265(3)",
+            "CaLaw/Rules.lean schema definitions",
+            "Charter / constitutional invalidity of mandatory minimum punishments (s. 12 jurisprudence) and case law",
+            "verifications/, docs/rules-blocks.json, prior reviews, and git log (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": true,
+          "statementHash": "stmt-fc509f1b"
         }
       ],
       "dependsOn": [
