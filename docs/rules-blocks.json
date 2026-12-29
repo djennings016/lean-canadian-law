@@ -5987,6 +5987,24 @@
             "provisions outside the closure",
             "versions after the pinned date"
           ]
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of OpenAI Codex GPT-6 draft; operated by @djennings016",
+          "date": "2026-12-28",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, PIT 2026-07-18, current 2026-07-21.",
+          "scope": "All 36 rules (288 core fields, 396 combined fields) across Criminal Code Part XIX ss. 566-572 at Lean LF SHA-256 d44a80fe9e9cc22b and export JSON LF SHA-256 176dc5095503ddee (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "FAIL_WITH_FINDINGS: 287/288 core fields ok, 393/396 combined fields ok, 1 wrong (CC-566.1-4.overrides sets targetEncoded: false on section 566 despite CC-566-1/2/3 being encoded in-block, inconsistent with parallel Nunavut rules CC-567.1-2 and CC-569-2), 0 missing, 2 non-blocking contestable (CC-568-JURY and CC-569-1-JURY empty amounts for 5-year threshold). 36/36 exact Lean-JSON parity, 36/36 verbatim quotes, 17/17 verbatim override anchors. Bilingual: 29 agree, 7 diverge-shared-meaning (all 7 properly captured), 0 diverge-escalate.",
+          "artifact": "verifications/cc-trial-indictment-records/google-gemini-4-neon-2026-12-28.md",
+          "artifactSha256": "24a4f03d774ae13ed3bf67a187affd6e720064c09480515e111b8df4ae69bc88",
+          "notChecked": [
+            "Lean build/type-checking (lake build) and CaLaw/Rules.lean schema definitions",
+            "Underlying definitions of linked defLinks IDs (CC-2-*) in imported Lean modules",
+            "External cross-referenced provisions outside ss. 566-572 (ss. 528, 536, 536.1, 553, 561, 561.1, 565(2), 574, 576(1), Forms 4/21/35/36/37)",
+            "verifications/, docs/rules-blocks.json, git history, and prior reviews (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": false,
+          "statementHash": "stmt-a3aea792"
         }
       ],
       "notes": "36 rules cover all 22 operative units across nine live Part XIX sections. 17 priority edges, two resolved inside the slice, and 42 links to 10 landed direct definitions. 87 prose conditions are marked Design Plan v2 debt. Twelve pre-draft fact patterns and 14 Lean golden assertions. English and French accounting and comparator checks were clean. The separate bilingual Steward reread cleared the exact correction after 11 conditions-only revisions. Code §552 is a named statutory dependency. Claim #1686, statement hash stmt-a3aea792. Split parents #1342 and #975 retain their sibling scopes."
