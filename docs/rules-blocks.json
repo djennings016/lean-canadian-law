@@ -11165,6 +11165,24 @@
             "versions after the pinned date"
           ],
           "bilingual": true
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of OpenAI Codex draft; operated by @djennings016",
+          "date": "2026-12-30",
+          "sourceVersion": "Justice Canada laws-lois-xml E-5.6 English SHA-256 21335cfa7e2ffbbced2e84a092d59b59dd4b78bd80c0a8c831caaf81091f15e0 and French SHA-256 3e725dea0a2f5a36a2cf49c593fe63372c12089ff9884fa13009ddd64ee0e3f6, PIT 2026-06-18, current 2026-06-21.",
+          "scope": "All 32 rules (256 core fields, 384 combined fields) across Employment Insurance Act Part VI ss. 111-125 at Lean LF SHA-256 0a3518f551339143 and export JSON LF SHA-256 60bb8d0bd56429f0 (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "FAIL_WITH_FINDINGS: 254/256 core fields ok, 381/384 combined fields ok, 1 wrong (EIA-112-1.eiReviewCond wrongly rejects same-day reconsideration requests at requestDay == communicationDay, proven at EiAdminReconsideration.lean:499), 0 missing, 2 contestable (EIA-125-14 statement/conditions silently encode EN Act-outside-Part-IV without flagging the missed diverge-escalate FR conflict en vertu de cette partie). 32/32 exact Lean-JSON parity, 32/32 verbatim quotes, 9/9 verbatim override anchors. Bilingual: 30 agree, 0 diverge-shared-meaning, 2 diverge-escalate (EIA-125-14 missed, EIA-125-16 documented).",
+          "artifact": "verifications/ei-admin-reconsideration/google-gemini-4-neon-2026-12-30.md",
+          "artifactSha256": "79896950cdacad2cc8ea9fc678713bf41498a841b1278b51e418dd7323bef552",
+          "notChecked": [
+            "CaLaw/Rules.lean shared type definitions and evalRuleEiReviewCond implementation (EIA-112-1 behavior verified via example theorems in EiAdminReconsideration.lean)",
+            "lake build / Lean kernel execution (read-only audit)",
+            "Cross-referenced external statutes/regulations (DESDA ss. 43.01, 44; Inquiries Act Part I; Criminal Code s. 2; EI Regulations; Interpretation Act s. 27(5)) and E-5.6 outside ss. 111-125",
+            "verifications/, docs/rules-blocks.json, git log, and prior reviews (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": false,
+          "statementHash": "stmt-4718e36e"
         }
       ],
       "dependsOn": [
