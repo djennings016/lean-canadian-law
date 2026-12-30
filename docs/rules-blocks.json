@@ -2412,6 +2412,24 @@
             "provisions outside the closure",
             "versions after the pinned date"
           ]
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge; operated by @djennings016",
+          "date": "2026-12-30",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, PIT 2026-07-18, current 2026-07-21.",
+          "scope": "All 40 rules (320 core fields, 480 combined fields) across Criminal Code Part VIII ss. 264.1-270.1 plus 4 supporting s. 2 definitions at Lean LF SHA-256 4e5163a4a74d7c12 and export JSON LF SHA-256 f253377f4414a70b (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "PASS: 319/320 core fields ok (0 wrong, 0 missing, 1 non-blocking contestable on CC-267.kind), 159/160 auxiliary fields ok (1 minor auxiliary omission on CC-2-COMP.defLinks for imported CC-2-VICTIM), 40/40 exact Lean-JSON parity across all 13 fields, 40/40 verbatim quotes, 6/6 override edges, 12/12 numeric amounts, and 3/3 typed assaultCond predicates verified. Bilingual: 33 agree, 7 diverge-shared-meaning (all resolved to shared meaning), 0 diverge-escalate.",
+          "artifact": "verifications/cc-assaults/google-gemini-4-neon-2026-12-30.md",
+          "artifactSha256": "433dec842c556d7d41b2b37e9d1faa8204757715ede5727107a16faf64f023d9",
+          "notChecked": [
+            "Lean type-checking / lake build execution and proof-kernel verification",
+            "Definitions in imported external modules (CaLaw.Rules, FoundationsGeneral, PartiesDefences, SentencingPrinciples, AssaultCond.eval)",
+            "Cross-referenced statutory provisions outside ss. 264.1-270.1 (s. 445.01(4), s. 787, ss. 271-273, external Acts in s. 2) and common-law jurisprudence",
+            "verifications/, docs/rules-blocks.json, git log, and prior reviews (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": true,
+          "statementHash": "stmt-fc509f1b"
         }
       ],
       "dependsOn": [
