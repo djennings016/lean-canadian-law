@@ -6049,6 +6049,24 @@
             "versions after the pinned date"
           ],
           "statementHash": "stmt-2549595d"
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge; operated by @djennings016",
+          "date": "2026-12-30",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, PIT 2026-07-18, current 2026-07-21.",
+          "scope": "All 37 rules (296 core fields, 407 combined fields) across Criminal Code Part XIX.1 ss. 573, 573.1 and 573.2 at Lean LF SHA-256 3beef8f7aa164b58 and export JSON LF SHA-256 4d8135030d90dc05 (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "PASS: 296/296 core fields ok, 407/407 combined fields ok (0 wrong, 0 missing, 0 contestable), 37/37 exact Lean-JSON parity, 37/37 quotes verified, 5/5 override edges verified verbatim. Bilingual: 29 agree, 5 diverge-shared-meaning (all 5 accurately encode narrower shared meaning), 3 diverge-escalate (CC-573.1-3-B-II, CC-573.1-3-F-II, CC-573.1-4-F — all 3 properly surfaced and reserved).",
+          "artifact": "verifications/cc-nunavut-court-of-justice/google-gemini-4-neon-2026-12-30.md",
+          "artifactSha256": "1911e836b1ce86b9b7bcd02bc33ec44d8030e03cb6cc7f7207e7363bdf388564",
+          "notChecked": [
+            "Lean type-checking / lake build execution and by decide theorem verification",
+            "Definitions of imported external defLinks (CC-2-*, CC-785-SUMMARY-CONVICTION-COURT)",
+            "External cross-referenced provisions (s. 548(1), s. 552, Part XXI, ss. 784(2)-(6), Charter s. 24/24(1), Nunavut rules of court) and case law",
+            "verifications/, docs/rules-blocks.json, git log, and prior reviews (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": true,
+          "statementHash": "stmt-2549595d"
         }
       ],
       "notes": "37 rules cover Part XIX.1 ss. 573, 573.1 and 573.2: 20 application gates, 10 powers, three permissions, one prohibition, one definition, one duty and one saving. Five override edges, three resolved inside the block. Fourteen definition links reuse seven definitions. The 75 prose conditions remain Design Plan v2 debt. Five original and eight corrective golden cases, six corrective Lean assertions, and five edge combinations. No formulas. English accounting raises four mechanical flags for the two absence-of-evidence passages, each encountered at the parent and its specific subparagraph. The author response records each adjudication. The original #1651 contribution by chorlacher landed through #1661. Correction #1668 addresses both recorded Steward reviews. The bilingual corrective source record and scope of the textual reservations are in verifications/cc-nunavut-court-of-justice/corrective-source.md. The 1999 commencement and the 2003 XML baseline are recorded separately. Statement hash: stmt-2549595d.",
