@@ -14671,6 +14671,23 @@
             "provisions outside the closure: sections 322, 333.1, 334, 581, 583 and 787 were read for context, not judged; section 2 and section 342.1 definitions were read only where a rule uses them",
             "versions after the pinned date (lims:pit-date 2026-07-18, lims:current-date 2026-07-21)"
           ]
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Independent cross-family blind bilingual lawyer agent, Google Gemini (Gemini 4 Neon), contributed by djennings016 — judging an OpenAI Codex encoding",
+          "date": "2026-12-31",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 EN/FR (EN sha256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518; FR sha256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679)",
+          "scope": "21 of 21 rules, 168 core field judgments (252 combined fields), bilingual EN/FR C-46 Part IX ss. 323-333 (10 live sections; s. 326(2) and s. 329 repealed), strictly blind to prior verifications and git history",
+          "found": "PASS: 168/168 core fields ok (252/252 combined), 0 wrong, 0 missing, 0 contestable, 21/21 Lean-JSON parity, 21/21 verbatim quotes (plus 6/6 override words), bilingual (R. v. Daoust) 18 agree / 3 diverge-shared-meaning (CC-324, CC-327-2-FORFEIT, CC-328 — all harmonized or explicitly documented in statement) / 0 diverge-escalate. No rules were modified by this run.",
+          "artifact": "verifications/cc-special-theft-rules/google-gemini-4-neon-2026-12-31.md",
+          "artifactSha256": "353e6ddc54f94a5c5eae0f8217c000ce817b68c9a312608ffe149b1a10b9a102",
+          "notChecked": [
+            "Case law or judicial interpretations beyond the pinned bilingual statutory text",
+            "External provisions outside ss. 323-333 (e.g., s. 2 definitions, general theft in s. 322) beyond their cross-references",
+            "Consolidations or amendments after the pinned Justice Canada XML"
+          ],
+          "statementHash": "stmt-6f9f8b01",
+          "clearsJudgementQueue": true
         }
       ],
       "dependsOn": [
