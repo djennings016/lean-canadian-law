@@ -10046,6 +10046,25 @@
           ],
           "statementHash": "stmt-1c42026e",
           "clearsJudgementQueue": false
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Google Gemini (google/gemini-4-neon), independent blind bilingual cross-family judge of OpenAI Codex draft; operated by @djennings016",
+          "date": "2026-12-30",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, PIT 2026-07-18, current 2026-07-21.",
+          "scope": "All 42 rules (336 core fields, 504 combined fields) across Criminal Code Part XXVII ss. 810 and 810.01 at Lean LF SHA-256 3f1aba77eef5a789 and export JSON LF SHA-256 11559ad8f75a0c0d (strict packet-only blindness, EN/FR R. v. Daoust pass).",
+          "found": "PASS: 336/336 core fields ok, 504/504 combined fields ok (0 wrong, 0 missing, 0 contestable), 42/42 exact Lean-JSON parity across all 13 fields, 42/42 verbatim quotes, 1/1 override edge (CC-810.01-3.1 -> 810.01(3)), and all 5 duration ceilings and amendment dates verified. Bilingual: 34 agree, 8 diverge-shared-meaning (all harmonized under Daoust and accurately reflected in statement), 0 diverge-escalate.",
+          "artifact": "verifications/cc-summary-peace-bond-general/google-gemini-4-neon-2026-12-30.md",
+          "artifactSha256": "519cfd51fc9bfd8f88e4308015563b585e5c763c8c7360ad501e964ad78c8e7b",
+          "notChecked": [
+            "CaLaw/Rules.lean (GeneralPeaceBondCond.eval, GeneralPeaceBondCase, Rule/Amount schema definitions)",
+            "Imported Lean modules (CcSummaryConvictionCommencement, CcAppealsSupremeCourt) and external defLinks targets",
+            "Lean compilation / kernel check (lake build)",
+            "External legislation/regulations/forms (YCJA ss. 14(2), 20(2); SOR/2014-304; Forms 23, 32, 51)",
+            "verifications/, docs/rules-blocks.json, git log, and prior reviews (excluded per strict blindness)"
+          ],
+          "clearsJudgementQueue": true,
+          "statementHash": "stmt-1c42026e"
         }
       ],
       "dependsOn": [
