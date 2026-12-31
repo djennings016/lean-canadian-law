@@ -4457,6 +4457,23 @@
             "provisions outside the closure",
             "versions after the pinned date"
           ]
+        },
+        {
+          "layer": "cross-family-judge",
+          "who": "Independent cross-family blind bilingual lawyer agent, Google Gemini (Gemini 4 Neon), contributed by djennings016 — judging an Anthropic Claude encoding",
+          "date": "2026-12-31",
+          "sourceVersion": "Justice Canada laws-lois-xml 855cdfc65207a6906c414e09a77d7f93267c5356, C-46 EN/FR (EN sha256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518; FR sha256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679)",
+          "scope": "38 of 38 rules, 304 core field judgments (456 combined fields), bilingual EN/FR C-46 Part XXIII ss. 734-734.8, strictly blind to prior verifications and git history",
+          "found": "FAIL_WITH_FINDINGS: 302/304 core fields ok (454/456 combined), 0 wrong, 1 missing, 1 contestable, 38/38 Lean-JSON parity, 38/38 verbatim quotes, bilingual (R. v. Daoust) 30 agree / 8 diverge-shared-meaning / 0 diverge-escalate. Missing (1): CC-734.3-READ.overrides omits 734.6(2) and 734(6) from its enumerated deeming targets despite explicit references to an order within ss. 734 and 734.6. Contestable (1): CC-734-8-EXC.conditions[0] narrows operative any Act of Parliament to other than the Criminal Code based on the marginal note, creating asymmetry with CC-734-8. No rules were modified by this run.",
+          "artifact": "verifications/cc-sentencing-dispositions-fines/google-gemini-4-neon-2026-12-31.md",
+          "artifactSha256": "8ae64509d0d2ab76ee42854db93318a825c0675db4e122026ca5949e778e148f",
+          "notChecked": [
+            "Case law, sentencing discretion, or judicial interpretations beyond the pinned bilingual statutory text",
+            "External provisions outside ss. 734-734.8 (e.g., ss. 482, 482.1, 736, 737, Parts XVI/XVIII) beyond their cross-references",
+            "Consolidations or amendments after the pinned Justice Canada XML"
+          ],
+          "statementHash": "stmt-7f28dbe9",
+          "clearsJudgementQueue": false
         }
       ],
       "dependsOn": [
