@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Drafter: OpenAI Codex GPT-6
-# Independent bilingual reviews recorded in verifications/cc-property-sentencing-gates/.
+# Drafter: Google Gemini 4 Neon (condition lift; rules drafted by OpenAI Codex GPT-6)
+# Reader: Google Gemini 4 Neon (independent blind second reading of the lift)
 """Criminal Code ss. 334.1, 346.1 and 348.1. Claim #1817, parent #976
 (statement hash stmt-6f9f8b01). Supplemental partition approved on #976.
 
@@ -120,6 +120,12 @@ COMBOS = [
     ("CC-334.1-1", "718.2", "forGreaterCertainty"),
     ("CC-334.1-2", "718.2", "forGreaterCertainty"),
 ]
+LIFTED = {
+    "CC-334.1-1": "retailResaleAggravator",
+    "CC-334.1-2": "essentialInfrastructureAggravator",
+    "CC-346.1": "consecutiveWithArson",
+    "CC-348.1": "occupiedDwellingAggravator",
+}
 GOLDEN = [
     ("stolen_property_selling_aggravator", "rule_CC_334_1_1.kind = .duty"),
     ("infrastructure_aggravator", "rule_CC_334_1_2.kind = .duty"),
@@ -218,7 +224,10 @@ def render(rules, labels, definition_ids, path):
         )
         lines.append(f"    amounts := [{amts}],")
         links = ", ".join(lean_str(x) for x in r["defLinks"])
-        lines.append(f"    defLinks := [{links}] }}")
+        lines.append(f"    defLinks := [{links}],")
+        lines.append(
+            f"    propertySentencingGatesCond := some .{r['propertySentencingGatesCond']} }}"
+        )
         lines.append("")
     lines.append(f"def rules : List Rule := [{', '.join(names)}]")
     lines.append("")
@@ -251,6 +260,66 @@ def render(rules, labels, definition_ids, path):
     for name, stmt in GOLDEN:
         lines.append(f"theorem {name} : {stmt} := by decide")
     lines.append("")
+    lines.extend("""private def theftResaleCase : PropertySentencingGatesCase :=
+  { offence := .s322, imposingSentence := true, intentToSellOrBarterStolenProperty := true }
+
+example : PropertySentencingGatesCond.eval theftResaleCase .retailResaleAggravator = true := by decide
+example : PropertySentencingGatesCond.eval theftResaleCase .essentialInfrastructureAggravator = false := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s430, imposingSentence := true, intentToSellOrBarterStolenProperty := true }
+    .retailResaleAggravator = false := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s354, imposingSentence := true, intentToFraudulentlyReturnToRetailMerchant := true }
+    .retailResaleAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s430, imposingSentence := true,
+      interferedWithEssentialInfrastructureAccessOrFunctioning := true }
+    .essentialInfrastructureAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s343, imposingSentence := true,
+      causedEssentialInfrastructureUnsafeOrUnfit := true }
+    .essentialInfrastructureAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s348, imposingSentence := true,
+      causedEssentialInfrastructureUnsafeOrUnfit := true }
+    .essentialInfrastructureAggravator = false := by decide
+
+private def consecutiveArsonCase : PropertySentencingGatesCase :=
+  { offence := .s346, imposingSentence := true,
+    section346CommittedOnOrAfter2026_07_15 := true,
+    otherSentenceUnder433To436SameEvent := true }
+
+example : PropertySentencingGatesCond.eval consecutiveArsonCase .consecutiveWithArson = true := by decide
+example : PropertySentencingGatesCond.eval
+    { consecutiveArsonCase with section346CommittedOnOrAfter2026_07_15 := false }
+    .consecutiveWithArson = false := by decide
+example : PropertySentencingGatesCond.eval
+    { consecutiveArsonCase with otherSentenceUnder433To436SameEvent := false }
+    .consecutiveWithArson = false := by decide
+
+private def occupiedDwellingCase : PropertySentencingGatesCase :=
+  { offence := .s348, imposingSentence := true,
+    inRelationToDwellingHouse := true, dwellingHouseOccupiedAtOffence := true,
+    knewOccupied := true, usedViolenceOrThreatsToPersonOrProperty := true }
+
+example : PropertySentencingGatesCond.eval occupiedDwellingCase .occupiedDwellingAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { occupiedDwellingCase with knewOccupied := false, recklessAsToOccupancy := true }
+    .occupiedDwellingAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { occupiedDwellingCase with knewOccupied := false, recklessAsToOccupancy := false }
+    .occupiedDwellingAggravator = false := by decide
+example : PropertySentencingGatesCond.eval
+    { occupiedDwellingCase with usedViolenceOrThreatsToPersonOrProperty := false }
+    .occupiedDwellingAggravator = false := by decide
+example : rule_CC_334_1_1.propertySentencingGatesCond.any
+    (PropertySentencingGatesCond.eval theftResaleCase) = true := by decide
+example : rule_CC_346_1.propertySentencingGatesCond.any
+    (PropertySentencingGatesCond.eval consecutiveArsonCase) = true := by decide
+example : rule_CC_348_1.propertySentencingGatesCond.any
+    (PropertySentencingGatesCond.eval occupiedDwellingCase) = true := by decide
+""".splitlines())
+    lines.append("")
     lines.append("end CaLaw.Rules.PropertySentencingGates")
     lines.append("")
     with open(path, "w", encoding="utf-8") as f:
@@ -264,7 +333,7 @@ def main():
         "fra/lois/C-46.xml": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
     }
     for rel, expected in source_hashes.items():
-        actual = hashlib.sha256(open(os.path.join(ROOT, "src-data", "laws-lois-xml", rel), "rb").read()).hexdigest()
+        actual = hashlib.sha256(open(os.path.join(ROOT, "src-data", "laws-lois-xml", rel), "rb").read().replace(b"\r\n", b"\n")).hexdigest()
         if actual != expected:
             raise ValueError(f"source digest mismatch for {rel}: {actual}")
     cache = json.load(open(CACHE))
@@ -273,7 +342,9 @@ def main():
     labels = [s["label"] for s in inst["sections"] if s["ctx"] == "body" and s["label"] in {"334.1", "346.1", "348.1"}]
     texts = section_texts(os.path.join(XML_DIR, inst["file"]))
     texts = {k: re.sub(r" +([,;:.])", r"\1", v) for k, v in texts.items()}
-    rules = DATA
+    rules = [
+        dict(rule, propertySentencingGatesCond=LIFTED[rule["id"]]) for rule in DATA
+    ]
     failures = []
     ids = [r["id"] for r in rules]
     if len(ids) != len(set(ids)):

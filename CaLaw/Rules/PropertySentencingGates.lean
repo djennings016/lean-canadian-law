@@ -27,7 +27,8 @@ def rule_CC_334_1_1 : Rule :=
     quote := "Without limiting the generality of section 718.2, when a court imposes a sentence for an offence referred to in section 322, 343, 348, 351 or 354, it shall consider as an aggravating circumstance the fact that the offence was committed with intent to sell or barter the stolen property or to fraudulently return it to a retail merchant.",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-PROP"] }
+    defLinks := ["CC-2-PROP"],
+    propertySentencingGatesCond := some .retailResaleAggravator }
 
 def rule_CC_334_1_2 : Rule :=
   { id := "CC-334.1-2",
@@ -43,7 +44,8 @@ def rule_CC_334_1_2 : Rule :=
     quote := "Without limiting the generality of section 718.2, when a court imposes a sentence for an offence referred to in section 322, 343 or 430, it shall consider as an aggravating circumstance the fact that the offence interfered with the access to or functioning of an essential infrastructure, as defined in subsection 52.1(2), or caused it to be unsafe or unfit for use.",
     formula := none,
     amounts := [],
-    defLinks := [] }
+    defLinks := [],
+    propertySentencingGatesCond := some .essentialInfrastructureAggravator }
 
 def rule_CC_346_1 : Rule :=
   { id := "CC-346.1",
@@ -57,7 +59,8 @@ def rule_CC_346_1 : Rule :=
     quote := "A sentence imposed on a person for an offence under section 346 shall be served consecutively to any other sentence imposed on the person for an offence under any of sections 433 to 436 arising out of the same event or series of events.",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-PERSON"] }
+    defLinks := ["CC-2-PERSON"],
+    propertySentencingGatesCond := some .consecutiveWithArson }
 
 def rule_CC_348_1 : Rule :=
   { id := "CC-348.1",
@@ -71,7 +74,8 @@ def rule_CC_348_1 : Rule :=
     quote := "If a person is convicted of an offence under section 98 or 98.1, subsection 279(2) or section 343, 346 or 348 in relation to a dwelling-house, the court imposing the sentence on the person shall consider as an aggravating circumstance the fact that the dwelling-house was occupied at the time of the commission of the offence and that the person, in committing the offence, (a) knew that or was reckless as to whether the dwelling-house was occupied; and (b) used violence or threats of violence to a person or property.",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-PERSON", "CC-2-PROP"] }
+    defLinks := ["CC-2-PERSON", "CC-2-PROP"],
+    propertySentencingGatesCond := some .occupiedDwellingAggravator }
 
 def rules : List Rule := [rule_CC_334_1_1, rule_CC_334_1_2, rule_CC_346_1, rule_CC_348_1]
 
@@ -88,5 +92,64 @@ theorem stolen_property_selling_aggravator : rule_CC_334_1_1.kind = .duty := by 
 theorem infrastructure_aggravator : rule_CC_334_1_2.kind = .duty := by decide
 theorem consecutive_sentences : rule_CC_346_1.kind = .duty := by decide
 theorem occupied_dwelling_aggravator : rule_CC_348_1.kind = .duty := by decide
+
+private def theftResaleCase : PropertySentencingGatesCase :=
+  { offence := .s322, imposingSentence := true, intentToSellOrBarterStolenProperty := true }
+
+example : PropertySentencingGatesCond.eval theftResaleCase .retailResaleAggravator = true := by decide
+example : PropertySentencingGatesCond.eval theftResaleCase .essentialInfrastructureAggravator = false := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s430, imposingSentence := true, intentToSellOrBarterStolenProperty := true }
+    .retailResaleAggravator = false := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s354, imposingSentence := true, intentToFraudulentlyReturnToRetailMerchant := true }
+    .retailResaleAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s430, imposingSentence := true,
+      interferedWithEssentialInfrastructureAccessOrFunctioning := true }
+    .essentialInfrastructureAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s343, imposingSentence := true,
+      causedEssentialInfrastructureUnsafeOrUnfit := true }
+    .essentialInfrastructureAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { offence := .s348, imposingSentence := true,
+      causedEssentialInfrastructureUnsafeOrUnfit := true }
+    .essentialInfrastructureAggravator = false := by decide
+
+private def consecutiveArsonCase : PropertySentencingGatesCase :=
+  { offence := .s346, imposingSentence := true,
+    section346CommittedOnOrAfter2026_07_15 := true,
+    otherSentenceUnder433To436SameEvent := true }
+
+example : PropertySentencingGatesCond.eval consecutiveArsonCase .consecutiveWithArson = true := by decide
+example : PropertySentencingGatesCond.eval
+    { consecutiveArsonCase with section346CommittedOnOrAfter2026_07_15 := false }
+    .consecutiveWithArson = false := by decide
+example : PropertySentencingGatesCond.eval
+    { consecutiveArsonCase with otherSentenceUnder433To436SameEvent := false }
+    .consecutiveWithArson = false := by decide
+
+private def occupiedDwellingCase : PropertySentencingGatesCase :=
+  { offence := .s348, imposingSentence := true,
+    inRelationToDwellingHouse := true, dwellingHouseOccupiedAtOffence := true,
+    knewOccupied := true, usedViolenceOrThreatsToPersonOrProperty := true }
+
+example : PropertySentencingGatesCond.eval occupiedDwellingCase .occupiedDwellingAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { occupiedDwellingCase with knewOccupied := false, recklessAsToOccupancy := true }
+    .occupiedDwellingAggravator = true := by decide
+example : PropertySentencingGatesCond.eval
+    { occupiedDwellingCase with knewOccupied := false, recklessAsToOccupancy := false }
+    .occupiedDwellingAggravator = false := by decide
+example : PropertySentencingGatesCond.eval
+    { occupiedDwellingCase with usedViolenceOrThreatsToPersonOrProperty := false }
+    .occupiedDwellingAggravator = false := by decide
+example : rule_CC_334_1_1.propertySentencingGatesCond.any
+    (PropertySentencingGatesCond.eval theftResaleCase) = true := by decide
+example : rule_CC_346_1.propertySentencingGatesCond.any
+    (PropertySentencingGatesCond.eval consecutiveArsonCase) = true := by decide
+example : rule_CC_348_1.propertySentencingGatesCond.any
+    (PropertySentencingGatesCond.eval occupiedDwellingCase) = true := by decide
 
 end CaLaw.Rules.PropertySentencingGates

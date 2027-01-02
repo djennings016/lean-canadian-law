@@ -11386,6 +11386,62 @@ def MailPropertyCond.eval (c : MailPropertyCase) (reading : MailKeyCopyReading) 
   | .fraudulentRedirection => c.fraudulentRedirection
   | .valueNeedNotBeProved => c.proceedingsUnderSection356
 
+/-- Qualifying offence sections referenced by ss. 334.1, 346.1, and 348.1. -/
+inductive PropertySentencingOffence where
+  | s98 | s98_1 | s279_2 | s322 | s343 | s346 | s348 | s351 | s354 | s430 | other
+  deriving DecidableEq, BEq, Repr, Inhabited
+
+/-- Established sentencing facts for ss. 334.1, 346.1, and 348.1. External
+definitions (essential infrastructure under s. 52.1(2), dwelling-house under
+s. 2), underlying convictions, and s. 718.2 general factors remain external. -/
+structure PropertySentencingGatesCase where
+  offence : PropertySentencingOffence := .other
+  imposingSentence : Bool := false
+  intentToSellOrBarterStolenProperty : Bool := false
+  intentToFraudulentlyReturnToRetailMerchant : Bool := false
+  interferedWithEssentialInfrastructureAccessOrFunctioning : Bool := false
+  causedEssentialInfrastructureUnsafeOrUnfit : Bool := false
+  /-- S.C. 2026, c. 11, s. 58(1): s. 346.1 applies to s. 346 offences committed
+  on or after July 15, 2026. -/
+  section346CommittedOnOrAfter2026_07_15 : Bool := false
+  otherSentenceUnder433To436SameEvent : Bool := false
+  inRelationToDwellingHouse : Bool := false
+  dwellingHouseOccupiedAtOffence : Bool := false
+  knewOccupied : Bool := false
+  recklessAsToOccupancy : Bool := false
+  usedViolenceOrThreatsToPersonOrProperty : Bool := false
+  deriving Repr, Inhabited
+
+inductive PropertySentencingGatesCond where
+  | retailResaleAggravator
+  | essentialInfrastructureAggravator
+  | consecutiveWithArson
+  | occupiedDwellingAggravator
+  deriving DecidableEq, BEq, Repr, Inhabited
+
+def PropertySentencingGatesCond.eval (c : PropertySentencingGatesCase) :
+    PropertySentencingGatesCond → Bool
+  | .retailResaleAggravator =>
+    c.imposingSentence &&
+      (c.offence == .s322 || c.offence == .s343 || c.offence == .s348 ||
+        c.offence == .s351 || c.offence == .s354) &&
+      (c.intentToSellOrBarterStolenProperty || c.intentToFraudulentlyReturnToRetailMerchant)
+  | .essentialInfrastructureAggravator =>
+    c.imposingSentence &&
+      (c.offence == .s322 || c.offence == .s343 || c.offence == .s430) &&
+      (c.interferedWithEssentialInfrastructureAccessOrFunctioning ||
+        c.causedEssentialInfrastructureUnsafeOrUnfit)
+  | .consecutiveWithArson =>
+    c.section346CommittedOnOrAfter2026_07_15 && c.imposingSentence &&
+      c.offence == .s346 && c.otherSentenceUnder433To436SameEvent
+  | .occupiedDwellingAggravator =>
+    c.imposingSentence &&
+      (c.offence == .s98 || c.offence == .s98_1 || c.offence == .s279_2 ||
+        c.offence == .s343 || c.offence == .s346 || c.offence == .s348) &&
+      c.inRelationToDwellingHouse && c.dwellingHouseOccupiedAtOffence &&
+      (c.knewOccupied || c.recklessAsToOccupancy) &&
+      c.usedViolenceOrThreatsToPersonOrProperty
+
 structure Rule where
   id : String
   provision : String
@@ -11477,6 +11533,7 @@ structure Rule where
   personalInjuryBondCond : Option (PersonalInjuryBondRoute × PersonalInjuryBondCond) := none
   miscarriageReviewCond : Option MiscarriageReviewCond := none
   mailPropertyCond : Option MailPropertyCond := none
+  propertySentencingGatesCond : Option PropertySentencingGatesCond := none
   commissionEstablishmentCond : Option CommissionEstablishmentCond := none
   commissionEvidenceCond : Option CommissionEvidenceCond := none
   ccBhtCond : Option CcBhtCond := none

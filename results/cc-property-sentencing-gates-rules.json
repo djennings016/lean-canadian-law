@@ -24,7 +24,8 @@
   "amounts": [],
   "defLinks": [
    "CC-2-PROP"
-  ]
+  ],
+  "propertySentencingGatesCond": "retailResaleAggravator"
  },
  {
   "id": "CC-334.1-2",
@@ -49,7 +50,8 @@
   "quote": "Without limiting the generality of section 718.2, when a court imposes a sentence for an offence referred to in section 322, 343 or 430, it shall consider as an aggravating circumstance the fact that the offence interfered with the access to or functioning of an essential infrastructure, as defined in subsection 52.1(2), or caused it to be unsafe or unfit for use.",
   "formula": null,
   "amounts": [],
-  "defLinks": []
+  "defLinks": [],
+  "propertySentencingGatesCond": "essentialInfrastructureAggravator"
  },
  {
   "id": "CC-346.1",
@@ -69,7 +71,8 @@
   "amounts": [],
   "defLinks": [
    "CC-2-PERSON"
-  ]
+  ],
+  "propertySentencingGatesCond": "consecutiveWithArson"
  },
  {
   "id": "CC-348.1",
@@ -91,6 +94,7 @@
   "defLinks": [
    "CC-2-PERSON",
    "CC-2-PROP"
-  ]
+  ],
+  "propertySentencingGatesCond": "occupiedDwellingAggravator"
  }
 ]
