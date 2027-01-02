@@ -39,7 +39,8 @@ def rule_CC_355_2 : Rule :=
     quote := "Everyone commits an offence who traffics in any property or thing or any proceeds of any property or thing knowing that all or part of the property, thing or proceeds was obtained by or derived directly or indirectly from (a) the commission in Canada of an offence punishable by indictment; or (b) an act or omission anywhere that, if it had occurred in Canada, would have constituted an offence punishable by indictment.",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-PERSON", "CC-2-PROP", "CC-355.1"] }
+    defLinks := ["CC-2-PERSON", "CC-2-PROP", "CC-355.1"],
+    traffickingStolenPropertyCond := some .traffickingOffence }
 
 def rule_CC_355_3 : Rule :=
   { id := "CC-355.3",
@@ -53,7 +54,8 @@ def rule_CC_355_3 : Rule :=
     quote := "The importation into Canada or exportation from Canada of any property or thing or any proceeds of any property or thing is prohibited if all or part of the property, thing or proceeds was obtained by or derived directly or indirectly from (a) the commission in Canada of an offence punishable by indictment; or (b) an act or omission anywhere that, if it had occurred in Canada, would have constituted an offence punishable by indictment.",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-PROP"] }
+    defLinks := ["CC-2-PROP"],
+    traffickingStolenPropertyCond := some .inRemBorderProhibition }
 
 def rule_CC_355_4 : Rule :=
   { id := "CC-355.4",
@@ -67,7 +69,8 @@ def rule_CC_355_4 : Rule :=
     quote := "Everyone commits an offence who has in their possession, for the purpose of trafficking, any property or thing or any proceeds of any property or thing knowing that all or part of the property, thing or proceeds was obtained by or derived directly or indirectly from (a) the commission in Canada of an offence punishable by indictment; or (b) an act or omission anywhere that, if it had occurred in Canada, would have constituted an offence punishable by indictment.",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-PERSON", "CC-2-PROP", "CC-4-3", "CC-355.1"] }
+    defLinks := ["CC-2-PERSON", "CC-2-PROP", "CC-4-3", "CC-355.1"],
+    traffickingStolenPropertyCond := some .possessionForTraffickingOffence }
 
 def rule_CC_355_5_A : Rule :=
   { id := "CC-355.5-A",
@@ -81,7 +84,8 @@ def rule_CC_355_5_A : Rule :=
     quote := "Everyone who commits an offence under section 355.2 or 355.4 (a) is, if the value of the subject matter of the offence is more than $5,000, guilty of an indictable offence and liable to imprisonment for a term of not more than 14 years;",
     formula := none,
     amounts := [("maximum term of imprisonment on indictment, years", ⟨14, 1⟩)],
-    defLinks := ["CC-2-PERSON"] }
+    defLinks := ["CC-2-PERSON"],
+    traffickingStolenPropertyCond := some .punishmentOver5000 }
 
 def rule_CC_355_5_B : Rule :=
   { id := "CC-355.5-B",
@@ -95,7 +99,8 @@ def rule_CC_355_5_B : Rule :=
     quote := "(b) is, if the value of the subject matter of the offence is not more than $5,000, (i) guilty of an indictable offence and liable to imprisonment for a term of not more than five years, or (ii) guilty of an offence punishable on summary conviction.",
     formula := none,
     amounts := [("maximum term of imprisonment on indictment, years", ⟨5, 1⟩)],
-    defLinks := ["CC-2-PERSON"] }
+    defLinks := ["CC-2-PERSON"],
+    traffickingStolenPropertyCond := some .punishmentNotOver5000 }
 
 def rule_CC_357_OFF : Rule :=
   { id := "CC-357-OFF",
@@ -109,7 +114,8 @@ def rule_CC_357_OFF : Rule :=
     quote := "Every person who brings into or has in Canada anything that they have obtained outside Canada by an act that, if it had been committed in Canada, would have been the offence of theft or an offence under section 342 or 354 is guilty of (a) an indictable offence and liable to imprisonment for a term of not more than 10 years; or (b) an offence punishable on summary conviction.",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-PERSON"] }
+    defLinks := ["CC-2-PERSON"],
+    traffickingStolenPropertyCond := some .bringingIntoCanadaOffence }
 
 def rule_CC_357_PEN : Rule :=
   { id := "CC-357-PEN",
@@ -123,7 +129,8 @@ def rule_CC_357_PEN : Rule :=
     quote := "Every person who brings into or has in Canada anything that they have obtained outside Canada by an act that, if it had been committed in Canada, would have been the offence of theft or an offence under section 342 or 354 is guilty of (a) an indictable offence and liable to imprisonment for a term of not more than 10 years; or (b) an offence punishable on summary conviction.",
     formula := none,
     amounts := [("maximum term of imprisonment on indictment, years", ⟨10, 1⟩)],
-    defLinks := ["CC-2-PERSON"] }
+    defLinks := ["CC-2-PERSON"],
+    traffickingStolenPropertyCond := some .bringingIntoCanadaOffence }
 
 def rule_CC_358 : Rule :=
   { id := "CC-358",
@@ -137,7 +144,8 @@ def rule_CC_358 : Rule :=
     quote := "For the purposes of sections 342 and 354 and paragraph 356(1)(b), the offence of having in possession is complete when a person has, alone or jointly with another person, possession of or control over anything mentioned in those sections or when he aids in concealing or disposing of it, as the case may be.",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-PERSON", "CC-4-3"] }
+    defLinks := ["CC-2-PERSON", "CC-4-3"],
+    traffickingStolenPropertyCond := some .possessionComplete }
 
 def rules : List Rule := [rule_CC_355_1, rule_CC_355_2, rule_CC_355_3, rule_CC_355_4, rule_CC_355_5_A, rule_CC_355_5_B, rule_CC_357_OFF, rule_CC_357_PEN, rule_CC_358]
 
@@ -160,5 +168,60 @@ theorem bringing_into_canada_offence_is_prohibition : rule_CC_357_OFF.kind = .pr
 theorem bringing_into_canada_penalty_is_penalty : rule_CC_357_PEN.kind = .penalty := by decide
 theorem possession_complete_is_definition : rule_CC_358.kind = .definition := by decide
 theorem possession_complete_links_possession : rule_CC_358.defLinks.contains "CC-4-3" = true := by decide
+
+private def traffickingOver5000Case : TraffickingStolenPropertyCase :=
+  { trafficsInPropertyOrProceeds := true, knowsProceedsOfIndictableOrigin := true,
+    subjectMatterValueDollars := 8000 }
+
+example : TraffickingStolenPropertyCond.eval traffickingOver5000Case .traffickingOffence = true := by decide
+example : TraffickingStolenPropertyCond.eval traffickingOver5000Case .punishmentOver5000 = true := by decide
+example : TraffickingStolenPropertyCond.eval traffickingOver5000Case .punishmentNotOver5000 = false := by decide
+example : TraffickingStolenPropertyCond.eval
+    { traffickingOver5000Case with knowsProceedsOfIndictableOrigin := false }
+    .traffickingOffence = false := by decide
+
+private def possessionExactly5000Case : TraffickingStolenPropertyCase :=
+  { hasPossessionOfPropertyOrProceeds := true, forPurposeOfTrafficking := true,
+    knowsProceedsOfIndictableOrigin := true, subjectMatterValueDollars := 5000 }
+
+example : TraffickingStolenPropertyCond.eval possessionExactly5000Case .possessionForTraffickingOffence = true := by decide
+example : TraffickingStolenPropertyCond.eval possessionExactly5000Case .punishmentOver5000 = false := by decide
+example : TraffickingStolenPropertyCond.eval possessionExactly5000Case .punishmentNotOver5000 = true := by decide
+example : TraffickingStolenPropertyCond.eval
+    { possessionExactly5000Case with forPurposeOfTrafficking := false }
+    .possessionForTraffickingOffence = false := by decide
+
+private def inRemExportNoKnowledge : TraffickingStolenPropertyCase :=
+  { importedIntoOrExportedFromCanada := true, proceedsOfIndictableOrigin := true,
+    knowsProceedsOfIndictableOrigin := false, subjectMatterValueDollars := 10000 }
+
+example : TraffickingStolenPropertyCond.eval inRemExportNoKnowledge .inRemBorderProhibition = true := by decide
+example : TraffickingStolenPropertyCond.eval inRemExportNoKnowledge .traffickingOffence = false := by decide
+example : TraffickingStolenPropertyCond.eval inRemExportNoKnowledge .punishmentOver5000 = false := by decide
+
+private def stolenAbroadCase : TraffickingStolenPropertyCase :=
+  { bringsIntoOrHasInCanada := true, obtainedOutsideCanadaByTheftOr342Or354 := true }
+
+example : TraffickingStolenPropertyCond.eval stolenAbroadCase .bringingIntoCanadaOffence = true := by decide
+example : TraffickingStolenPropertyCond.eval
+    { stolenAbroadCase with bringsIntoOrHasInCanada := false }
+    .bringingIntoCanadaOffence = false := by decide
+
+example : TraffickingStolenPropertyCond.eval
+    { scope358 := .s354, aidsInConcealingOrDisposing := true }
+    .possessionComplete = true := by decide
+example : TraffickingStolenPropertyCond.eval
+    { scope358 := .s356_1_b, hasPossessionOrControlAloneOrJointly := true }
+    .possessionComplete = true := by decide
+example : TraffickingStolenPropertyCond.eval
+    { scope358 := .other, aidsInConcealingOrDisposing := true }
+    .possessionComplete = false := by decide
+example : rule_CC_355_1.traffickingStolenPropertyCond = none := by decide
+example : rule_CC_355_5_A.traffickingStolenPropertyCond.any
+    (TraffickingStolenPropertyCond.eval traffickingOver5000Case) = true := by decide
+example : rule_CC_355_5_B.traffickingStolenPropertyCond.any
+    (TraffickingStolenPropertyCond.eval possessionExactly5000Case) = true := by decide
+example : rule_CC_357_PEN.traffickingStolenPropertyCond.any
+    (TraffickingStolenPropertyCond.eval stolenAbroadCase) = true := by decide
 
 end CaLaw.Rules.CcTraffickingStolenProperty

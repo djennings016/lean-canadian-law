@@ -11386,6 +11386,66 @@ def MailPropertyCond.eval (c : MailPropertyCase) (reading : MailKeyCopyReading) 
   | .fraudulentRedirection => c.fraudulentRedirection
   | .valueNeedNotBeProved => c.proceedingsUnderSection356
 
+/-- Statutory sections explicitly governed by s. 358 (excluding ss. 355.4 and 357). -/
+inductive PossessionCompleteScope where
+  | s342 | s354 | s356_1_b | other
+  deriving DecidableEq, BEq, Repr, Inhabited
+
+/-- Established facts for ss. 355.1-355.5, 357, and 358. Underlying predicate
+offences (theft, s. 342, s. 354, indictable offences), s. 355.1 trafficking
+acts, and summary/indictable prosecution election remain external. -/
+structure TraffickingStolenPropertyCase where
+  trafficsInPropertyOrProceeds : Bool := false
+  hasPossessionOfPropertyOrProceeds : Bool := false
+  forPurposeOfTrafficking : Bool := false
+  importedIntoOrExportedFromCanada : Bool := false
+  /-- All or part of property, thing, or proceeds obtained by or derived
+  directly or indirectly from (a) Canadian indictable offence or (b) foreign
+  act/omission that would constitute an indictable offence in Canada. -/
+  proceedsOfIndictableOrigin : Bool := false
+  knowsProceedsOfIndictableOrigin : Bool := false
+  subjectMatterValueDollars : Nat := 0
+  bringsIntoOrHasInCanada : Bool := false
+  obtainedOutsideCanadaByTheftOr342Or354 : Bool := false
+  scope358 : PossessionCompleteScope := .other
+  hasPossessionOrControlAloneOrJointly : Bool := false
+  aidsInConcealingOrDisposing : Bool := false
+  deriving Repr, Inhabited
+
+inductive TraffickingStolenPropertyCond where
+  | traffickingOffence
+  | inRemBorderProhibition
+  | possessionForTraffickingOffence
+  | punishmentOver5000
+  | punishmentNotOver5000
+  | bringingIntoCanadaOffence
+  | possessionComplete
+  deriving DecidableEq, BEq, Repr, Inhabited
+
+def TraffickingStolenPropertyCase.s355_2Or355_4Offence (c : TraffickingStolenPropertyCase) : Bool :=
+  (c.trafficsInPropertyOrProceeds && c.knowsProceedsOfIndictableOrigin) ||
+    (c.hasPossessionOfPropertyOrProceeds && c.forPurposeOfTrafficking &&
+      c.knowsProceedsOfIndictableOrigin)
+
+def TraffickingStolenPropertyCond.eval (c : TraffickingStolenPropertyCase) :
+    TraffickingStolenPropertyCond → Bool
+  | .traffickingOffence =>
+    c.trafficsInPropertyOrProceeds && c.knowsProceedsOfIndictableOrigin
+  | .inRemBorderProhibition =>
+    c.importedIntoOrExportedFromCanada && c.proceedsOfIndictableOrigin
+  | .possessionForTraffickingOffence =>
+    c.hasPossessionOfPropertyOrProceeds && c.forPurposeOfTrafficking &&
+      c.knowsProceedsOfIndictableOrigin
+  | .punishmentOver5000 =>
+    c.s355_2Or355_4Offence && decide (c.subjectMatterValueDollars > 5000)
+  | .punishmentNotOver5000 =>
+    c.s355_2Or355_4Offence && decide (c.subjectMatterValueDollars ≤ 5000)
+  | .bringingIntoCanadaOffence =>
+    c.bringsIntoOrHasInCanada && c.obtainedOutsideCanadaByTheftOr342Or354
+  | .possessionComplete =>
+    (c.scope358 == .s342 || c.scope358 == .s354 || c.scope358 == .s356_1_b) &&
+      (c.hasPossessionOrControlAloneOrJointly || c.aidsInConcealingOrDisposing)
+
 structure Rule where
   id : String
   provision : String
@@ -11477,6 +11537,7 @@ structure Rule where
   personalInjuryBondCond : Option (PersonalInjuryBondRoute × PersonalInjuryBondCond) := none
   miscarriageReviewCond : Option MiscarriageReviewCond := none
   mailPropertyCond : Option MailPropertyCond := none
+  traffickingStolenPropertyCond : Option TraffickingStolenPropertyCond := none
   commissionEstablishmentCond : Option CommissionEstablishmentCond := none
   commissionEvidenceCond : Option CommissionEvidenceCond := none
   ccBhtCond : Option CcBhtCond := none

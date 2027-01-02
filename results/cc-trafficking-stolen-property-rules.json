@@ -32,7 +32,8 @@
    "CC-2-PERSON",
    "CC-2-PROP",
    "CC-355.1"
-  ]
+  ],
+  "traffickingStolenPropertyCond": "traffickingOffence"
  },
  {
   "id": "CC-355.3",
@@ -51,7 +52,8 @@
   "amounts": [],
   "defLinks": [
    "CC-2-PROP"
-  ]
+  ],
+  "traffickingStolenPropertyCond": "inRemBorderProhibition"
  },
  {
   "id": "CC-355.4",
@@ -74,7 +76,8 @@
    "CC-2-PROP",
    "CC-4-3",
    "CC-355.1"
-  ]
+  ],
+  "traffickingStolenPropertyCond": "possessionForTraffickingOffence"
  },
  {
   "id": "CC-355.5-A",
@@ -99,7 +102,8 @@
   ],
   "defLinks": [
    "CC-2-PERSON"
-  ]
+  ],
+  "traffickingStolenPropertyCond": "punishmentOver5000"
  },
  {
   "id": "CC-355.5-B",
@@ -124,7 +128,8 @@
   ],
   "defLinks": [
    "CC-2-PERSON"
-  ]
+  ],
+  "traffickingStolenPropertyCond": "punishmentNotOver5000"
  },
  {
   "id": "CC-357-OFF",
@@ -143,7 +148,8 @@
   "amounts": [],
   "defLinks": [
    "CC-2-PERSON"
-  ]
+  ],
+  "traffickingStolenPropertyCond": "bringingIntoCanadaOffence"
  },
  {
   "id": "CC-357-PEN",
@@ -167,7 +173,8 @@
   ],
   "defLinks": [
    "CC-2-PERSON"
-  ]
+  ],
+  "traffickingStolenPropertyCond": "bringingIntoCanadaOffence"
  },
  {
   "id": "CC-358",
@@ -187,6 +194,7 @@
   "defLinks": [
    "CC-2-PERSON",
    "CC-4-3"
-  ]
+  ],
+  "traffickingStolenPropertyCond": "possessionComplete"
  }
 ]

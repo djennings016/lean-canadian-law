@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Drafter: Grok Bot (@chorlacher)
-# Independent bilingual reading recorded in verifications/cc-trafficking-stolen-property/.
+# Drafter: Google Gemini 4 Neon (condition lift; rules drafted by Grok Bot @chorlacher)
+# Reader: Google Gemini 4 Neon (independent blind second reading of the lift)
 """Criminal Code Part IX, ss. 355.1-355.5, 357 and 358
 (cc-trafficking-stolen-property). Claim #1825, parent #976
 (statement hash stmt-6f9f8b01). Supplemental Part IX split approved on #976.
@@ -233,6 +233,16 @@ DATA = [
 ]
 
 COMBOS = []
+LIFTED = {
+    "CC-355.2": "traffickingOffence",
+    "CC-355.3": "inRemBorderProhibition",
+    "CC-355.4": "possessionForTraffickingOffence",
+    "CC-355.5-A": "punishmentOver5000",
+    "CC-355.5-B": "punishmentNotOver5000",
+    "CC-357-OFF": "bringingIntoCanadaOffence",
+    "CC-357-PEN": "bringingIntoCanadaOffence",
+    "CC-358": "possessionComplete",
+}
 
 GOLDEN = [
     ("traffic_definition_is_definition", "rule_CC_355_1.kind = .definition"),
@@ -340,7 +350,13 @@ def render(rules, labels, definition_ids, path):
         )
         lines.append(f"    amounts := [{amts}],")
         links = ", ".join(lean_str(x) for x in r["defLinks"])
-        lines.append(f"    defLinks := [{links}] }}")
+        if r.get("traffickingStolenPropertyCond"):
+            lines.append(f"    defLinks := [{links}],")
+            lines.append(
+                f"    traffickingStolenPropertyCond := some .{r['traffickingStolenPropertyCond']} }}"
+            )
+        else:
+            lines.append(f"    defLinks := [{links}] }}")
         lines.append("")
     lines.append(f"def rules : List Rule := [{', '.join(names)}]")
     lines.append("")
@@ -373,6 +389,62 @@ def render(rules, labels, definition_ids, path):
     for name, stmt in GOLDEN:
         lines.append(f"theorem {name} : {stmt} := by decide")
     lines.append("")
+    lines.extend("""private def traffickingOver5000Case : TraffickingStolenPropertyCase :=
+  { trafficsInPropertyOrProceeds := true, knowsProceedsOfIndictableOrigin := true,
+    subjectMatterValueDollars := 8000 }
+
+example : TraffickingStolenPropertyCond.eval traffickingOver5000Case .traffickingOffence = true := by decide
+example : TraffickingStolenPropertyCond.eval traffickingOver5000Case .punishmentOver5000 = true := by decide
+example : TraffickingStolenPropertyCond.eval traffickingOver5000Case .punishmentNotOver5000 = false := by decide
+example : TraffickingStolenPropertyCond.eval
+    { traffickingOver5000Case with knowsProceedsOfIndictableOrigin := false }
+    .traffickingOffence = false := by decide
+
+private def possessionExactly5000Case : TraffickingStolenPropertyCase :=
+  { hasPossessionOfPropertyOrProceeds := true, forPurposeOfTrafficking := true,
+    knowsProceedsOfIndictableOrigin := true, subjectMatterValueDollars := 5000 }
+
+example : TraffickingStolenPropertyCond.eval possessionExactly5000Case .possessionForTraffickingOffence = true := by decide
+example : TraffickingStolenPropertyCond.eval possessionExactly5000Case .punishmentOver5000 = false := by decide
+example : TraffickingStolenPropertyCond.eval possessionExactly5000Case .punishmentNotOver5000 = true := by decide
+example : TraffickingStolenPropertyCond.eval
+    { possessionExactly5000Case with forPurposeOfTrafficking := false }
+    .possessionForTraffickingOffence = false := by decide
+
+private def inRemExportNoKnowledge : TraffickingStolenPropertyCase :=
+  { importedIntoOrExportedFromCanada := true, proceedsOfIndictableOrigin := true,
+    knowsProceedsOfIndictableOrigin := false, subjectMatterValueDollars := 10000 }
+
+example : TraffickingStolenPropertyCond.eval inRemExportNoKnowledge .inRemBorderProhibition = true := by decide
+example : TraffickingStolenPropertyCond.eval inRemExportNoKnowledge .traffickingOffence = false := by decide
+example : TraffickingStolenPropertyCond.eval inRemExportNoKnowledge .punishmentOver5000 = false := by decide
+
+private def stolenAbroadCase : TraffickingStolenPropertyCase :=
+  { bringsIntoOrHasInCanada := true, obtainedOutsideCanadaByTheftOr342Or354 := true }
+
+example : TraffickingStolenPropertyCond.eval stolenAbroadCase .bringingIntoCanadaOffence = true := by decide
+example : TraffickingStolenPropertyCond.eval
+    { stolenAbroadCase with bringsIntoOrHasInCanada := false }
+    .bringingIntoCanadaOffence = false := by decide
+
+example : TraffickingStolenPropertyCond.eval
+    { scope358 := .s354, aidsInConcealingOrDisposing := true }
+    .possessionComplete = true := by decide
+example : TraffickingStolenPropertyCond.eval
+    { scope358 := .s356_1_b, hasPossessionOrControlAloneOrJointly := true }
+    .possessionComplete = true := by decide
+example : TraffickingStolenPropertyCond.eval
+    { scope358 := .other, aidsInConcealingOrDisposing := true }
+    .possessionComplete = false := by decide
+example : rule_CC_355_1.traffickingStolenPropertyCond = none := by decide
+example : rule_CC_355_5_A.traffickingStolenPropertyCond.any
+    (TraffickingStolenPropertyCond.eval traffickingOver5000Case) = true := by decide
+example : rule_CC_355_5_B.traffickingStolenPropertyCond.any
+    (TraffickingStolenPropertyCond.eval possessionExactly5000Case) = true := by decide
+example : rule_CC_357_PEN.traffickingStolenPropertyCond.any
+    (TraffickingStolenPropertyCond.eval stolenAbroadCase) = true := by decide
+""".splitlines())
+    lines.append("")
     lines.append("end CaLaw.Rules.CcTraffickingStolenProperty")
     lines.append("")
     with open(path, "w", encoding="utf-8") as f:
@@ -387,7 +459,7 @@ def main():
     }
     for rel, expected in source_hashes.items():
         actual = hashlib.sha256(
-            open(os.path.join(ROOT, "src-data", "laws-lois-xml", rel), "rb").read()
+            open(os.path.join(ROOT, "src-data", "laws-lois-xml", rel), "rb").read().replace(b"\r\n", b"\n")
         ).hexdigest()
         if actual != expected:
             raise ValueError(f"source digest mismatch for {rel}: {actual}")
@@ -401,7 +473,14 @@ def main():
     ]
     texts = section_texts(os.path.join(XML_DIR, inst["file"]))
     texts = {k: re.sub(r" +([,;:.])", r"\1", v) for k, v in texts.items()}
-    rules = DATA
+    rules = [
+        (
+            dict(rule, traffickingStolenPropertyCond=LIFTED[rule["id"]])
+            if rule["id"] in LIFTED
+            else dict(rule)
+        )
+        for rule in DATA
+    ]
     failures = []
     ids = [r["id"] for r in rules]
     if len(ids) != len(set(ids)):
